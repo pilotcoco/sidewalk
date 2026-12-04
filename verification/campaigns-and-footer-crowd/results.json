@@ -1,0 +1,189 @@
+{
+  "footer1280": {
+    "crowd": [
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 576.01416015625,
+          "height": 96,
+          "left": 171.13719177246094,
+          "right": 219.13719177246097,
+          "top": 480.01416015625,
+          "width": 48,
+          "x": 171.13719177246094,
+          "y": 480.01416015625
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 562.4061889648438,
+          "height": 96,
+          "left": 265.69512939453125,
+          "right": 313.69512939453125,
+          "top": 466.40618896484375,
+          "width": 48,
+          "x": 265.69512939453125,
+          "y": 466.40618896484375
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 588.3153076171875,
+          "height": 95.99996948242188,
+          "left": 358.3316650390625,
+          "right": 406.3316650390625,
+          "top": 492.3153381347656,
+          "width": 48,
+          "x": 358.3316650390625,
+          "y": 492.3153381347656
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 569.2730102539062,
+          "height": 96,
+          "left": 455.1623229980469,
+          "right": 503.1623229980469,
+          "top": 473.27301025390625,
+          "width": 48,
+          "x": 455.1623229980469,
+          "y": 473.27301025390625
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 556.8230590820312,
+          "height": 95.99996948242188,
+          "left": 546.71044921875,
+          "right": 594.71044921875,
+          "top": 460.8230895996094,
+          "width": 48,
+          "x": 546.71044921875,
+          "y": 460.8230895996094
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 577.015625,
+          "height": 96,
+          "left": 645.1328125,
+          "right": 693.1328125,
+          "top": 481.015625,
+          "width": 48,
+          "x": 645.1328125,
+          "y": 481.015625
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 563.015625,
+          "height": 96,
+          "left": 738.1328125,
+          "right": 786.1328125,
+          "top": 467.015625,
+          "width": 48,
+          "x": 738.1328125,
+          "y": 467.015625
+        }
+      },
+      {
+        "motion": "footer-stroll",
+        "rect": {
+          "bottom": 585.4146728515625,
+          "height": 96,
+          "left": 827.7290649414062,
+          "right": 875.7290649414062,
+          "top": 489.4146728515625,
+          "width": 48,
+          "x": 827.7290649414062,
+          "y": 489.4146728515625
+        }
+      }
+    ],
+    "footerTop": 159.015625,
+    "overflow": 0,
+    "railLeft": 1190.3984375,
+    "textBottom": 410.015625,
+    "user": {
+      "animation": "none",
+      "frame": "0%",
+      "gaze": "left",
+      "motion": "idle",
+      "profile": "block",
+      "rect": {
+        "bottom": 696.09375,
+        "height": 151.09375,
+        "left": 1203.1953125,
+        "right": 1267.1953125,
+        "top": 545,
+        "width": 64,
+        "x": 1203.1953125,
+        "y": 545
+      },
+      "transform": "matrix(1, 0, 0, 1, -32, 181)"
+    },
+    "viewport": [
+      1280,
+      720
+    ]
+  },
+  "checks": {
+    "campaigns": 4,
+    "originalFilesCopied": true,
+    "chapterLogosHeight": 48,
+    "centeredEntryStoreIds": [
+      "store-01",
+      "store-02",
+      "store-04"
+    ],
+    "squareCircleDisplay": [
+      620,
+      800
+    ],
+    "squareCircleNatural": [
+      1178,
+      1520
+    ],
+    "squareCircleRatioError": 0,
+    "mediumWellBackground": "#FFFFFF",
+    "mediumWellPatternSize": "350px auto",
+    "mediumWellPatternRepeat": "repeat",
+    "footer795": {
+      "count": 8,
+      "overlap": false,
+      "overflow": 0,
+      "userRemainsInRail": true,
+      "gaze": "left"
+    },
+    "reverseScrollGaze": "forward",
+    "idleGazeHeld": "left",
+    "reducedMotion": {
+      "crowdAnimations": "none",
+      "pixelAnimations": "none",
+      "gaze": "left"
+    },
+    "consoleWarningsAndErrors": [],
+    "rarelyAlikeFinalImage": {
+      "natural": [
+        2458,
+        1652
+      ],
+      "declared": [
+        2458,
+        1652
+      ],
+      "display": [
+        597,
+        401
+      ],
+      "fit": "contain",
+      "viewportWidth": 771
+    }
+  }
+}

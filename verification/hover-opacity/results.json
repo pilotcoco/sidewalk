@@ -1,0 +1,8 @@
+{
+  "allCards": 72,
+  "allWhite85": true,
+  "controlOpacity": "1",
+  "hover": true,
+  "targetBackground": "rgba(255, 255, 255, 0.85)",
+  "targetOpacity": "1"
+}

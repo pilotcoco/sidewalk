@@ -1,0 +1,46 @@
+{
+  "fade": [
+    {
+      "exists": true,
+      "opacity": "1",
+      "phase": "shown",
+      "transition": "0.3s"
+    },
+    {
+      "exists": true,
+      "fading": "true",
+      "inert": true,
+      "opacity": "0.0920692",
+      "phase": "around-four-seconds"
+    },
+    {
+      "exists": false,
+      "phase": "after-fade"
+    }
+  ],
+  "position": {
+    "unit": "28pt",
+    "pixels": 37.3333333333,
+    "oldHousesTopAt1019": 481.4375,
+    "newHousesTopAt1019": 444.1015625,
+    "oldWalkerTopAt1019": 667.5625,
+    "newWalkerTopAt1019": 630.2266235351562
+  },
+  "navigation": {
+    "left": 12,
+    "fontWeight": 600,
+    "allTextFitsAtWidths": [
+      1019,
+      795
+    ]
+  },
+  "labels": [
+    "Roaringwild",
+    "Rarely alike",
+    "Medium well",
+    "Cdou",
+    "Square circle",
+    "Square circle"
+  ],
+  "sampleColorsFile": "src/data/heroHousePresentation.json"
+}

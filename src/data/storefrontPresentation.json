@@ -1,0 +1,60 @@
+{
+  "roaringwild": {
+    "backgroundColor": "#6A5750",
+    "foregroundColor": "#FFFFFF",
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/roaringwild.png",
+      "width": 1448,
+      "height": 704,
+      "alt": "ROARINGWILD AW2026 \u2014 The Line Holder campaign"
+    }
+  },
+  "rarely-alike": {
+    "backgroundColor": "#002132",
+    "foregroundColor": "#FFFFFF",
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/rarely-alike.png",
+      "width": 2458,
+      "height": 1652,
+      "alt": "Rarely Alike campaign, navy and white on a blue carpet"
+    }
+  },
+  "square-circle": {
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/square-circle.png",
+      "width": 1178,
+      "height": 1520,
+      "alt": "SQUARE CIRCLE leather jacket campaign"
+    },
+    "textLogo": true
+  },
+  "medium-well": {
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#40453D",
+    "backgroundPattern": "/assets/campaigns/medium-well-pattern.png",
+    "campaignImage": {
+      "src": "/assets/campaigns/medium-well.png",
+      "width": 1194,
+      "height": 1082,
+      "alt": "Roaming Home by Medium Well, Shenzhen opening poster"
+    },
+    "centeredEntry": true,
+    "backgroundPatternOpacity": 0.5
+  },
+  "cdou": {
+    "backgroundColor": "#FFFFFF",
+    "foregroundColor": "#454A3E",
+    "backgroundPattern": "/assets/campaigns/cdou-denim-placeholder.svg",
+    "backgroundPatternSize": "96px auto",
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/cdou.png",
+      "width": 1282,
+      "height": 1616,
+      "alt": "CDOU Modern Wild West collection campaign in pink and cream"
+    }
+  }
+}

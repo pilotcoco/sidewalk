@@ -1,0 +1,304 @@
+[
+  {
+    "id": "footer-visitor-1",
+    "label": "Cobalt tailoring with lime accents",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/warm.png",
+        "label": "Base"
+      },
+      {
+        "slot": "top",
+        "src": "/assets/avatars/tops/store-05-02.png",
+        "label": "Acid green top"
+      },
+      {
+        "slot": "bottom",
+        "src": "/assets/avatars/bottoms/store-02-01.png",
+        "label": "Blue bottom"
+      },
+      {
+        "slot": "outerwear",
+        "src": "/assets/avatars/outerwear/store-02-01.png",
+        "label": "Blue outerwear"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-05-02.png",
+        "label": "Acid green shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/crop.png",
+        "label": "Hair"
+      },
+      {
+        "slot": "headwear",
+        "src": "/assets/avatars/hats/store-05-02.png",
+        "label": "Acid green hat"
+      }
+    ],
+    "duration": 7.0,
+    "delay": 0.0,
+    "offset": 18
+  },
+  {
+    "id": "footer-visitor-2",
+    "label": "Red dress with blue shoes",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/light.png",
+        "label": "Base"
+      },
+      {
+        "slot": "dress",
+        "src": "/assets/avatars/dresses/store-02-02.png",
+        "label": "Red dress"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-02-01.png",
+        "label": "Blue shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/auburn.png",
+        "label": "Hair"
+      }
+    ],
+    "duration": 7.8,
+    "delay": -1.3,
+    "offset": 4
+  },
+  {
+    "id": "footer-visitor-3",
+    "label": "Pink suit and red hat",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/body.png",
+        "label": "Base"
+      },
+      {
+        "slot": "top",
+        "src": "/assets/avatars/tops/store-05-02.png",
+        "label": "Acid green top"
+      },
+      {
+        "slot": "bottom",
+        "src": "/assets/avatars/bottoms/store-06-01.png",
+        "label": "Dusty pink bottom"
+      },
+      {
+        "slot": "outerwear",
+        "src": "/assets/avatars/outerwear/store-06-01.png",
+        "label": "Dusty pink outerwear"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-06-01.png",
+        "label": "Dusty pink shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/default.png",
+        "label": "Hair"
+      },
+      {
+        "slot": "headwear",
+        "src": "/assets/avatars/hats/store-02-02.png",
+        "label": "Red hat"
+      }
+    ],
+    "duration": 8.6,
+    "delay": -2.6,
+    "offset": 30
+  },
+  {
+    "id": "footer-visitor-4",
+    "label": "Lime dress and cobalt hat",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/warm.png",
+        "label": "Base"
+      },
+      {
+        "slot": "dress",
+        "src": "/assets/avatars/dresses/store-05-02.png",
+        "label": "Acid green dress"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-02-02.png",
+        "label": "Red shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/crop.png",
+        "label": "Hair"
+      },
+      {
+        "slot": "headwear",
+        "src": "/assets/avatars/hats/store-05-01.png",
+        "label": "Cobalt hat"
+      }
+    ],
+    "duration": 9.4,
+    "delay": -3.9000000000000004,
+    "offset": 10
+  },
+  {
+    "id": "footer-visitor-5",
+    "label": "Sage coat over red trousers",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/light.png",
+        "label": "Base"
+      },
+      {
+        "slot": "top",
+        "src": "/assets/avatars/tops/store-06-02.png",
+        "label": "Sage top"
+      },
+      {
+        "slot": "bottom",
+        "src": "/assets/avatars/bottoms/store-02-02.png",
+        "label": "Red bottom"
+      },
+      {
+        "slot": "outerwear",
+        "src": "/assets/avatars/outerwear/store-06-02.png",
+        "label": "Sage outerwear"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-05-01.png",
+        "label": "Cobalt shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/auburn.png",
+        "label": "Hair"
+      }
+    ],
+    "duration": 10.2,
+    "delay": -5.2,
+    "offset": 0
+  },
+  {
+    "id": "footer-visitor-6",
+    "label": "Blue dress with pink accessories",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/body.png",
+        "label": "Base"
+      },
+      {
+        "slot": "dress",
+        "src": "/assets/avatars/dresses/store-02-01.png",
+        "label": "Blue dress"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-06-01.png",
+        "label": "Dusty pink shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/default.png",
+        "label": "Hair"
+      },
+      {
+        "slot": "headwear",
+        "src": "/assets/avatars/hats/store-06-01.png",
+        "label": "Dusty pink hat"
+      }
+    ],
+    "duration": 11.0,
+    "delay": -6.5,
+    "offset": 22
+  },
+  {
+    "id": "footer-visitor-7",
+    "label": "Red jacket and lime trousers",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/warm.png",
+        "label": "Base"
+      },
+      {
+        "slot": "top",
+        "src": "/assets/avatars/tops/store-06-01.png",
+        "label": "Dusty pink top"
+      },
+      {
+        "slot": "bottom",
+        "src": "/assets/avatars/bottoms/store-05-02.png",
+        "label": "Acid green bottom"
+      },
+      {
+        "slot": "outerwear",
+        "src": "/assets/avatars/outerwear/store-02-02.png",
+        "label": "Red outerwear"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-02-01.png",
+        "label": "Blue shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/crop.png",
+        "label": "Hair"
+      }
+    ],
+    "duration": 11.8,
+    "delay": -7.800000000000001,
+    "offset": 8
+  },
+  {
+    "id": "footer-visitor-8",
+    "label": "Pink dress and a cobalt coat",
+    "layers": [
+      {
+        "slot": "body",
+        "src": "/assets/avatars/base/light.png",
+        "label": "Base"
+      },
+      {
+        "slot": "dress",
+        "src": "/assets/avatars/dresses/store-06-01.png",
+        "label": "Dusty pink dress"
+      },
+      {
+        "slot": "outerwear",
+        "src": "/assets/avatars/outerwear/store-05-01.png",
+        "label": "Cobalt outerwear"
+      },
+      {
+        "slot": "shoes",
+        "src": "/assets/avatars/shoes/store-05-02.png",
+        "label": "Acid green shoes"
+      },
+      {
+        "slot": "hair",
+        "src": "/assets/avatars/hair/auburn.png",
+        "label": "Hair"
+      },
+      {
+        "slot": "headwear",
+        "src": "/assets/avatars/hats/store-06-02.png",
+        "label": "Sage hat"
+      }
+    ],
+    "duration": 12.600000000000001,
+    "delay": -9.1,
+    "offset": 26
+  }
+]

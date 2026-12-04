@@ -1,0 +1,19 @@
+{
+  "beforeAvatarReset": {
+    "bag": "Bag (1)",
+    "outfit": "Your avatar wearing Charcoal shorts, Ink Folded cotton shirt, Ink Open-seam jacket, Basic sneakers"
+  },
+  "afterAvatarReset": {
+    "bag": "Bag (1)",
+    "buttonAboveAvatar": true,
+    "buttonText": "",
+    "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+    "pointerEvents": "auto",
+    "wornSkuCount": 0
+  },
+  "reloadedAvatarReset": {
+    "bag": "Bag (1)",
+    "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+    "wornSkuCount": 0
+  }
+}

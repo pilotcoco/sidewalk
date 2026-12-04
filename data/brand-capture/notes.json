@@ -1,0 +1,3601 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-12-03T06:39:13.136727+00:00",
+  "brands": [
+    {
+      "id": "medium-well",
+      "name": "Medium Well",
+      "description": "在不完美中表达完美\n\n@MEDIUM Wearer",
+      "descriptionOrigin": "source",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "descriptionSourceUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "avatar": {
+        "sourceUrl": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31dr3tvtf0m005nrkj880bo19ig7154o?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "localPath": "/assets/brands/medium-well/avatar.webp"
+      },
+      "avatarKind": "official-profile-avatar"
+    },
+    {
+      "id": "cdou",
+      "name": "CDOU",
+      "description": "城中穿梭 向外探索\nCity Dressing Outward Journey\n\n线下空间 @CDOU select 上海\n搭配分享 @CDOU好朋友",
+      "descriptionOrigin": "source",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "descriptionSourceUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "avatar": {
+        "sourceUrl": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo322mb7pu77k005pib8md0u82vuai6oeg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+        "localPath": "/assets/brands/cdou/avatar.webp"
+      },
+      "avatarKind": "official-profile-avatar"
+    }
+  ],
+  "products": [
+    {
+      "id": "medium-well-6ab2144800000000310111eb",
+      "brandId": "medium-well",
+      "sourceId": "6ab2144800000000310111eb",
+      "title": "Heirloom Belted Wool Jacket",
+      "titleOrigin": "generated",
+      "sourceTitle": "旧日庄园双排扣毛呢外套",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ab2144800000000310111eb",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "一件从旧日衣橱里留下的珍藏，被重新带回冬天。\n\t\n经典双排扣延续熟悉的秩序感，叠式围领可翻可立，为传统轮廓添入更现代的变化；短款剪裁搭配同料腰带，收放之间轻松调整穿着状态。羊毛混纺毛呢温暖而挺括，领口与袖口以蓬松柔润的刷毛面料作细节收束，让熟悉的经典轮廓，多了一点柔软。\n\t\nHeirloom Wool Coat 旧日庄园毛呢外套\n现已上市\n\t\n#MediumWell\n#秋冬新品\n#旧日庄园毛呢外套",
+      "price": 1690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/093251fc4df03c04ca2864a879b4bfaf/notes_pre_post/1040g3k8325dj4qqfkqag5nrkj880bo19hpc8iao!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/ff99562af55ba6c4f469c46b73ae384f/notes_pre_post/1040g3k8325dj4qqfkq7g5nrkj880bo19lrshd00!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/220e11e06f5e6c60accc810dfadc565f/notes_pre_post/1040g3k8325dj4qqfkq805nrkj880bo19sh5thb0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/4ed4c8cca8d1ac14e85b911f94fa3309/notes_pre_post/1040g3k8325dj4qqfkq8g5nrkj880bo19f7p6390!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/dc105b2d6aca2265ad5064b669939ad3/notes_pre_post/1040g3k8325dj4qqfkq905nrkj880bo19ku6c9bg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/d9902f14744eddbfcd32b89d8c721f1e/notes_pre_post/1040g3k8325dj4qqfkq9g5nrkj880bo19tb4gdq0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/2633c509c631e0ed85a293ad843dc640/notes_pre_post/1040g3k8325dj4qqfkqa05nrkj880bo19tjvsqdg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab2144800000000310111eb-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:26:27.019Z"
+    },
+    {
+      "id": "medium-well-6a8bb1530000000033022f58",
+      "brandId": "medium-well",
+      "sourceId": "6a8bb1530000000033022f58",
+      "title": "Patrol Waxed Tie-Waist Jacket",
+      "titleOrigin": "generated",
+      "sourceTitle": "Patrol Coated Jacket 巡游蜡感PU夹克",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a8bb1530000000033022f58",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "立领、斜向口袋与分割线，为衣身建立起清晰的结构，宽松的落肩廓形则将这种结构稍稍放开，使轮廓在利落之外保留舒展的余量。腰侧延伸出的飘带成为衣身比例的一部分。\n\t\n自然垂落时，打破原有的对称；系结之后，腰部随之收束，形成另一种轮廓。蜡感 PU 与棉、金属丝交织，赋予面料微妙的光泽与柔韧度。材质的张力、结构的秩序，以及穿着过程中不断变化的形态，共同构成这件夹克。\n\t\nPatrol Coated Jacket 巡游蜡感PU夹克\n8月24日正式上线\n\t\n#mediumWell\n#2026早秋\n#MW城市游走\n#CityStrolling\n#巡游夹克",
+      "price": 1290,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/62ed4a265e80248a3ad34108b166775a/notes_pre_post/1040g3k832483d14m7ka05nrkj880bo195bm8208!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/d1de89d043012df9c323d74ac1ce1e0c/notes_pre_post/1040g3k832483d14m7kag5nrkj880bo196vtqc20!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/4b9ae981d8cdd620f2693ca169399bed/notes_pre_post/1040g3k832483d14m7kb05nrkj880bo199uq9ck8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/3a1c72f24adac08b95901a1ffb371236/notes_pre_post/1040g3k832483d14m7kdg5nrkj880bo19ge7ameg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/37b14f53d3f41fc2c5977fe73e61af24/notes_pre_post/1040g3k832483d14m7ke05nrkj880bo19r4me17g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/fabce02516eb4c6d5568feaf8de59167/notes_pre_post/1040g3k832483d14m7kcg5nrkj880bo191l92dco!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/008655fc32eda2d916ba61f758ce8cc2/notes_pre_post/1040g3k832483d14m7kd05nrkj880bo193ollr80!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8bb1530000000033022f58-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:26:28.042Z"
+    },
+    {
+      "id": "medium-well-6a8829860000000016008170",
+      "brandId": "medium-well",
+      "sourceId": "6a8829860000000016008170",
+      "title": "City Stroll Drawstring Trench",
+      "titleOrigin": "generated",
+      "sourceTitle": "City Stroll Trench 城市散步风衣",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a8829860000000016008170",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "宽松落肩的工装廓形，为身体留出舒展的空间。大翻领可随意翻折或立起，腰间隐藏的抽绳则改变整件风衣的比例。松开时，衣身保持宽阔而笔直的线条；收束之后，量感在腰部自然聚拢，形成另一种更清晰的轮廓。立体口袋与高密面料为这一廓形增加恰当的结构感，让风衣在行走、停留之间，始终保持利落而松弛的状态。\n\t\nCity Stroll Trench｜城市散步风衣\n预览现已发布｜8月24日正式上线\n\t\n#mediumWell\n#2026早秋\n#MW城市游走\n#CityStrolling",
+      "price": 1590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/ac442cbc382cb81d61793f59a77e9a80/notes_pre_post/1040g3k03244l6rtcga305nrkj880bo19v2v1em0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8829860000000016008170-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/001c50d814c8e5ebfdefc2ae88529dd3/notes_pre_post/1040g3k03244l6rtcga3g5nrkj880bo19711ka50!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8829860000000016008170-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/a1ff6dae4c8fa64a4c1098882d2211c1/notes_pre_post/1040g3k03244l6rtcga405nrkj880bo1916n4mb0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8829860000000016008170-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/47d157874af91146d00b78bde9865c68/notes_pre_post/1040g3k03244l6rtcga4g5nrkj880bo19sgusiu8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8829860000000016008170-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/ddba5fa34a8e9b31fa6ce71380cd47d8/notes_pre_post/1040g3k03244l6rtcga505nrkj880bo1933eajn8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8829860000000016008170-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:26:29.238Z"
+    },
+    {
+      "id": "medium-well-6a8553af000000002402e050",
+      "brandId": "medium-well",
+      "sourceId": "6a8553af000000002402e050",
+      "title": "Roaming Layered Stripe Tee",
+      "titleOrigin": "generated",
+      "sourceTitle": "MW 漫游条纹Tee",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a8553af000000002402e050",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "松弛地穿，自带层次。\n\t\n一字领与微落肩廓形自然舒展，条纹与白色长袖叠接成一体，醋酸混纺袖口带来细腻的光泽变化。羊毛天丝混纺面料柔软垂坠，轻盈而有质感。无需刻意搭配，一件足以。\n\t\n#mediumWell\n#2026早秋\n#MW城市游走\n#漫游条纹Tee\n#新品上市",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/1965d5874cce9ff2cc63a34cc5863afa/notes_pre_post/1040g3k83241psf98go205nrkj880bo190m7re4o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8553af000000002402e050-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/1109a747b2ffd2cedb7f045d202f3516/notes_pre_post/1040g3k83241psf98go2g5nrkj880bo19mkoe2tg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8553af000000002402e050-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/10129915e5fd4f335a5ebc388bda9e83/notes_pre_post/1040g3k83241psf98go305nrkj880bo19pra175g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8553af000000002402e050-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/0b1e65acc2960fc1f7f54c376f5b0b4b/notes_pre_post/1040g3k83241psf98go3g5nrkj880bo19p64ro2g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8553af000000002402e050-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:26:30.362Z"
+    },
+    {
+      "id": "medium-well-6a7d855a0000000008012d8d",
+      "brandId": "medium-well",
+      "sourceId": "6a7d855a0000000008012d8d",
+      "title": "Equinox Cashmere Knit Twinset",
+      "titleOrigin": "generated",
+      "sourceTitle": "Equinox Knit 昼夜羊绒针织套装",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a7d855a0000000008012d8d",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "随一天的温度与光线变化，自然切换穿着方式。\n\t\n内搭圆领针织背心，以贴合身体的收腰轮廓轻轻收束腰线；外层开衫则以宽松落肩向外舒展，深 V 领沿门襟形成利落的斜向线条，领缘的镂空细节在叠穿时露出细微的层次变化。单独穿着时各自成立，组合之后，又形成完整的纵向比例。羊绒棉混纺纱线带来柔软、轻盈的触感，让具有结构感的剪裁依然保持自然的穿着状态。\n\t\nFrom day to night, in eﬀortless balance.\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品上市\n#昼夜针织套装",
+      "price": 1390,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/69733eb6dfe96993054baca3f90a51aa/notes_pre_post/1040g3k8323q8jk3iga805nrkj880bo1933knt1g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/747c4f5fcb8156e5c15c55c5ef32363e/notes_pre_post/1040g3k8323q8jk3iga8g5nrkj880bo19lai9r18!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/5313ab4c42e78928e0a4b560b54c341d/notes_pre_post/1040g3k8323q8jk3iga905nrkj880bo19sjmuqo8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/4a8648e9326e12a444ab407e2f05be22/notes_pre_post/1040g3k8323q8jk3iga9g5nrkj880bo193iq6kj8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/47f0bd27ed49e1a2f4af99494caaad7f/notes_pre_post/1040g3k8323q8jk3igaa05nrkj880bo19vhu73c0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031426/e8f43f68c7f2a8078e3a5d85c0f537e8/notes_pre_post/1040g3k8323q8jk3igaag5nrkj880bo19jl1u1oo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d855a0000000008012d8d-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:26:31.616Z"
+    },
+    {
+      "id": "medium-well-6a7d849c000000000502bf61",
+      "brandId": "medium-well",
+      "sourceId": "6a7d849c000000000502bf61",
+      "title": "Urban Motion Pleated Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "Urban Motion Trousers 城市漫游西裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a7d849c000000000502bf61",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "西裤线条跟身体一起移动。\n\t\n双褶从腰间展开，为宽阔的裤身留下充足的空间。行走时，褶线与裤腿随身体自然起伏；停下来时，微阔的直筒轮廓又重新收拢成清晰的线条。羊毛混纺面料挺括而有垂坠感，褶位被保留在恰好的位置。侧缝加入细腻的 PU 皮口袋，  打破西装面料的单一质感。\n\t\n一点正式，一点随意。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品上市\n#城市漫游西裤",
+      "price": 890,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2f582994050925f51315d548b23646a8/notes_pre_post/1040g3k0323q2ucgf0o605nrkj880bo19gnrmjq8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d849c000000000502bf61-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/646f002522fb37f675a9426077b67b1b/notes_pre_post/1040g3k0323q2ucgf0o6g5nrkj880bo19dqsfm50!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d849c000000000502bf61-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/80a92ba160735739ec01fe03361b7429/notes_pre_post/1040g3k8323q8jk3iga705nrkj880bo19j404vro!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d849c000000000502bf61-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/1dd4615cff2290e2d556952486bda929/notes_pre_post/1040g3k8323q8jk3iga7g5nrkj880bo19jqti748!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7d849c000000000502bf61-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:44.854Z"
+    },
+    {
+      "id": "medium-well-6a7065ce000000000502a0be",
+      "brandId": "medium-well",
+      "sourceId": "6a7065ce000000000502a0be",
+      "title": "Center Pleats Silk-Blend Top",
+      "titleOrigin": "generated",
+      "sourceTitle": "Center Pleats Top 焦点褶皱V领衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a7065ce000000000502a0be",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "桑蚕丝与天丝混纺，柔软亲肤，细腻柔光随着光线轻轻流动。小 V 领自然修饰颈部线条，胸前立体褶皱随着身体形成自然起伏，让一件日常打底，多了一点变化，也依旧足够简单。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#焦点褶皱v领衫\n#新品上市",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/1bd6fc7934a096a1734cdba974bf3989/c/notes_pre_post/1040g3k0323d1mmr3nu2g5nrkj880bo19os4frjg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7065ce000000000502a0be-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/3c9483cf6f3591a7731eb7527fe77d8e/c/notes_pre_post/1040g3k0323d1mmr3nu305nrkj880bo19h83vks0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7065ce000000000502a0be-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/06556fd812d7221eb2e8bd40ff3515c9/c/notes_pre_post/1040g3k0323d1mmr3nu3g5nrkj880bo19vb777b8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7065ce000000000502a0be-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/a2d9531c6c1816a948775c95da24a9c7/c/notes_pre_post/1040g3k0323d1mmr3nu405nrkj880bo19ogeec88!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7065ce000000000502a0be-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2b0598c9c7f6db56f7c67ac80ca19610/c/notes_pre_post/1040g3k0323d1mmr3nu4g5nrkj880bo19imtbr08!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a7065ce000000000502a0be-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:46.186Z"
+    },
+    {
+      "id": "medium-well-6a6ffbc4000000002403f612",
+      "brandId": "medium-well",
+      "sourceId": "6a6ffbc4000000002403f612",
+      "title": "Gallery Sculpted Merino Pullover",
+      "titleOrigin": "generated",
+      "sourceTitle": "Gallery Knit 画廊针织套头衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a6ffbc4000000002403f612",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "站在画框前，衣服成为安静的背景。\n\t\n高支超细美利奴羊毛，柔软亲肤，布面泛着一层极柔和的哑光微绒。前侧顺着衣身多做了一块解构衣片——扣上时收出利落腰线，解开时是不规则的自然垂坠。没有多余的装饰，版型本身就是细节。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品上市\n#画廊针织套头衫",
+      "price": 890,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/eee7eb3897ae0d2ea8ec5b8cd4d69d55/notes_pre_post/1040g3k0323d1mmr3nu005nrkj880bo19t9it0n8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6ffbc4000000002403f612-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/a1c410b37ca78c2033caf2a43ed3d809/notes_pre_post/1040g3k0323d1mmr3nu0g5nrkj880bo197j8ef5g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6ffbc4000000002403f612-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/99130b222ea5a22d8a3641874f1698c3/notes_pre_post/1040g3k0323d1mmr3nu105nrkj880bo19ke79fjg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6ffbc4000000002403f612-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2b9caf3817b12207373d6173067af22c/notes_pre_post/1040g3k0323d1mmr3nu1g5nrkj880bo19gugibjg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6ffbc4000000002403f612-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/5d568a31f61792dbe45f387b76951616/notes_pre_post/1040g3k0323d1mmr3nu205nrkj880bo19ajdlkq0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6ffbc4000000002403f612-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:47.485Z"
+    },
+    {
+      "id": "medium-well-6a698fdb0000000001033f76",
+      "brandId": "medium-well",
+      "sourceId": "6a698fdb0000000001033f76",
+      "title": "Sculpture Leather-Clasp Blouse",
+      "titleOrigin": "generated",
+      "sourceTitle": "雕塑感皮扣罩衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a698fdb0000000001033f76",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "轻盈，也可以拥有立体的轮廓。\n\t\n朵丽丝®桑蚕丝天丝混纺自然垂坠、微微透光，随着身体移动形成流畅的线条。皮扣轻轻收束腰线，衣身便呈现出雕塑般的轮廓；松开后，又回到宽松舒展的状态。一件罩衫，也拥有了更多穿着的可能。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品上市\n#雕塑感罩衫",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/48fa45944577864007cf234a5dab728b/notes_pre_post/1040g3k83236l6sbknucg5nrkj880bo19oonjgv0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a698fdb0000000001033f76-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/dfedad39c0b71e79ec8f28cbf558079b/notes_pre_post/1040g3k83236l6sbknud05nrkj880bo1925es2co!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a698fdb0000000001033f76-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/f5a91e0f7e706d97e15791ccab6ad282/notes_pre_post/1040g3k83236l6sbknudg5nrkj880bo19nl6lc3o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a698fdb0000000001033f76-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/9710e4658896d2e6d8c8ffc5ecacc462/notes_pre_post/1040g3k03236p1a4qnk005nrkj880bo19orjcoag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a698fdb0000000001033f76-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:48.830Z"
+    },
+    {
+      "id": "medium-well-6a6086c9000000000101e14b",
+      "brandId": "medium-well",
+      "sourceId": "6a6086c9000000000101e14b",
+      "title": "Greenhouse Stand-Collar Cardigan",
+      "titleOrigin": "generated",
+      "sourceTitle": "Greenhouse Knit 温室立领开衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a6086c9000000000101e14b",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "空调房里可以随手拿起的一件针织衫。\n\t\n柔软的棉羊毛混纺，小高领与双层门襟带来轻盈的包裹感，宽松廓形与侧扣细节，让穿着多了几分随性与变化。在室内与户外之间，自然切换。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品预览\n#温室开衫",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/cb12851bcb1fb0570ee995c47232bfed/notes_pre_post/1040g3k0322tue1de7k505nrkj880bo19seil5mg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/461faab757d83da60e16f1cb0ee0a604/notes_pre_post/1040g3k0322tue1de7k5g5nrkj880bo19artfs68!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2a97c494561a0dca664872516afcdf33/1040g008322tlvqfig2205nrkj880bo19l37qibg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/368fa284447f1480a6a78f509605ab08/notes_pre_post/1040g3k0322tue1de7k6g5nrkj880bo19qe8c1vo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/84ab7886d4de1ae6549eb5d19d9d9264/1040g008322tlvqfig22g5nrkj880bo19efef810!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/fb6e9dbe1769b878111d1427e6a0ff1a/notes_pre_post/1040g3k0322tulicrnk0g5nrkj880bo193lgaqlo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/ac34f05e881cf8ef6c4c9054990c93e4/notes_pre_post/1040g3k0322tulicrnk105nrkj880bo19fs71k30!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/19dad301089730f664dc986b30bd9f6e/notes_pre_post/1040g3k0322tulicrnk1g5nrkj880bo19352tu18!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a6086c9000000000101e14b-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:50.183Z"
+    },
+    {
+      "id": "medium-well-6a60864d000000000401fda2",
+      "brandId": "medium-well",
+      "sourceId": "6a60864d000000000401fda2",
+      "title": "Sunday Merino Henley",
+      "titleOrigin": "generated",
+      "sourceTitle": "Sunday Henley Tee 周日亨利衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a60864d000000000401fda2",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "一个没有计划的早晨，不需要思考，随手套上一件亨利衫，度过一个慵懒的周日。\n\t\n甄选 100% 超细美利奴羊毛，搭配经典亨利领与半开襟设计，轻松应对一天不同的节奏。\n\t\n#MediumWell\n#2026早秋\n#MW城市游走\n#新品预览\n#周日亨利衫",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/062d1786f3631739cf330c66d56cb0ab/notes_pre_post/1040g3k83234b78v602l05nrkj880bo193fl89b8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/9a723c716a654ea28f2c93ae08c894cb/1040g008322tlvqfig21g5nrkj880bo199bjh9u0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/4122b0145d04f069c43abab1e094a398/notes_pre_post/1040g3k0322tue1de7k4g5nrkj880bo19s1g4fp0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/6d5f5e233cb3e0f6d79476f1741c45b9/notes_pre_post/1040g3k0322tue1de7k205nrkj880bo190c71ht0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/03d9efc633baad13125d8f02fc858778/1040g008322tlvqfig2005nrkj880bo19ugmp33g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/e7498abd32809886bd57e2c30ff3cf44/1040g008322tlvqfig20g5nrkj880bo1902ouj18!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a60864d000000000401fda2-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:51.604Z"
+    },
+    {
+      "id": "medium-well-6a1964f10000000038023513",
+      "brandId": "medium-well",
+      "sourceId": "6a1964f10000000038023513",
+      "title": "Lustre Lace Wide-Leg Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "光泽蕾丝西裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a1964f10000000038023513",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "轻盈面料垂落于身体，\n形成松弛而稳定的轮廓。\n\t\n醋酸、亚麻与真丝混纺面料带来柔和光泽，\n光线经过时，表面呈现细微变化。既保留垂坠感，\n也保留空气流经身体的空间。\n\t\n身体在移动，\n衣物也以自己的方式回应。\n\t\n#MediumWell\n#easeinmotion\n#Softcore\n#新品上市",
+      "price": 890,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/cab47b9ad4d83131a6dc8f4b52220d49/notes_pre_post/1040g3k8320ofkvjlm29g5nrkj880bo19ner7hfg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a1964f10000000038023513-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/4754f7d9d401f997cdd956be14cd4457/notes_pre_post/1040g3k8320ofkvjlm2a05nrkj880bo19grdu90o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a1964f10000000038023513-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/443c59310389bdb26643c5b654510048/notes_pre_post/1040g3k8320ofkvjlm2ag5nrkj880bo19ki8jp1g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a1964f10000000038023513-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:53.034Z"
+    },
+    {
+      "id": "medium-well-6b07ff4a000000002a02811d",
+      "brandId": "medium-well",
+      "sourceId": "6b07ff4a000000002a02811d",
+      "title": "Tuck Panel Silk-Wool Wrap Skirt",
+      "titleOrigin": "generated",
+      "sourceTitle": "Tuck Panel Skirt 塔克褶围裹半裙",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b07ff4a000000002a02811d",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "围裹式裙装以灵活的衣料结构与层叠形态，成为裙装设计中经典的表达之一。\n\t\n延续这一穿着语言，本次以不规则叠片构成裙摆层次，搭配侧边细密塔克褶，让裙身在行走间呈现自然起伏。桑蚕丝与羊毛交织出细腻柔滑的质地，哑光光泽为冬日着装添上一笔灵动优雅的表达。\n\t\n「塔克褶围裹半裙」现已上线\n\t\n#MediumWell\n#秋冬新品",
+      "price": 990,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/907cb40839c3c7d11cb3aa7115cf2277/notes_pre_post/1040g3k03281g2k326q005nrkj880bo19l9t0dj0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6b07ff4a000000002a02811d-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/0ae0deba51da8433b783cf02cde4c727/notes_pre_post/1040g3k03281g2k326q0g5nrkj880bo19qnvbam8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6b07ff4a000000002a02811d-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/182f185823060baecf07603934a87b8a/notes_pre_post/1040g3k03281g2k326q105nrkj880bo196276130!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6b07ff4a000000002a02811d-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2b5783f1c3b478fc9092f73a31f9b938/notes_pre_post/1040g3k03281g2k326q1g5nrkj880bo19jjf398g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6b07ff4a000000002a02811d-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/ccf93581e04ce41027b0978fc2ff5014/notes_pre_post/1040g3k03281g2k326q205nrkj880bo19nk90c28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6b07ff4a000000002a02811d-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:54.100Z"
+    },
+    {
+      "id": "medium-well-6ae471e5000000002602768a",
+      "brandId": "medium-well",
+      "sourceId": "6ae471e5000000002602768a",
+      "title": "Reworked Frayed Wide-Leg Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "复古牛仔的新意",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae471e5000000002602768a",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "牛仔裤的经典魅力，往往藏在廓形与细节的变化中。\n\t\n复古破坏牛仔裤以宽松阔腿直筒版型为基础，在经典牛仔轮廓中融入立体剪裁与复古细节，呈现出更鲜明的穿着风格。前片采用双活褶设计，通过立体剪裁丰富裤身结构，搭配宽松直筒裤管，保留舒展自在的穿着空间。正面斜插口袋与后方双贴袋兼顾实用性，也延续了牛仔裤简洁利落的设计线条。裤脚以自然毛边收尾，后侧加入对称破洞细节，为整体增添随性不羁的气息。\n\t\n「复古破坏牛仔裤」预览现已上线\n11.3正式开售\n\t\n#MediumWell\n#MW城市游走\n#秋冬新品",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/ab79025d952b540e4e1841ee09beda86/notes_pre_post/1040g3k0326up1aohn8305nrkj880bo19ltv7208!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae471e5000000002602768a-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/25523930cc921a4e0e4597aa64e8cecf/notes_pre_post/1040g3k0326up1aohn83g5nrkj880bo19q9pr3i8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae471e5000000002602768a-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2c3ba837e4abf7b00785bcaf8af7ed51/notes_pre_post/1040g3k0326up1aohn8405nrkj880bo19s2djhhg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae471e5000000002602768a-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/63c2498d8f822b5756ca0b537b13455c/notes_pre_post/1040g3k0326up1aohn84g5nrkj880bo199crcom0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae471e5000000002602768a-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/2e841ef4e5d630ac326da635ae352a3a/notes_pre_post/1040g3k0326up1aohn8505nrkj880bo19eimjg0g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae471e5000000002602768a-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:55.439Z"
+    },
+    {
+      "id": "medium-well-6ae47169000000001a020c2b",
+      "brandId": "medium-well",
+      "sourceId": "6ae47169000000001a020c2b",
+      "title": "Contour Half-Zip Melange Knit",
+      "titleOrigin": "generated",
+      "sourceTitle": "针织轮廓",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae47169000000001a020c2b",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "半拉链花纱毛衫以宽松的倒 T 型廓形，为针织毛衫带来舒展而鲜明的轮廓。半拉链高领延续简洁的结构线条，领口开合之间保有不同的穿着变化，也为整体造型增添细节。\n\t\n面料选用 79.7% 绵羊毛与 20.3% 桑蚕丝混纺，以特细美利奴羊毛纱线交织成花纱。不同纤维交织形成细小的杂点肌理，在深色底调之上呈现朦胧而自然的视觉变化；羊毛与真丝的组合，则赋予织物软糯厚实的触感。\n\t\n从廓形结构到纱线肌理，以简洁的设计承载丰富的材质细节，呈现出兼具舒展感与细腻质感的针织表达。\n\t\n「半拉链花纱毛衫」预览现已上线\n11.3正式开售\n\t\n#MediumWell\n#MW城市游走\n#秋冬新品",
+      "price": 1090,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/ba3c6ad514c628df057573fe566d399a/notes_pre_post/1040g3k0326up1aohn8005nrkj880bo194k7vv9g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/e5f6c8b6e67d7f3fc359e53fcaf25490/notes_pre_post/1040g3k0326up1aohn80g5nrkj880bo19ebua870!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/c2fbd4396c42f89caa04a71832d13f18/notes_pre_post/1040g3k0326up1aohn8105nrkj880bo19hoba76g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/ae88301ccd40d5a274d11d803ecdb401/notes_pre_post/1040g3k0326up1aohn81g5nrkj880bo19pakjkgo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/e2358ad83d1b511385d072106e06ec16/notes_pre_post/1040g3k0326up1aohn8205nrkj880bo192c3gao0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031427/f9b7cd05ccb6d60ca5aa2752fa508aae/notes_pre_post/1040g3k0326up1aohn82g5nrkj880bo19v44cpi8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae47169000000001a020c2b-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:27:56.726Z"
+    },
+    {
+      "id": "medium-well-6acef30c0000000014001f7d",
+      "brandId": "medium-well",
+      "sourceId": "6acef30c0000000014001f7d",
+      "title": "Fur Hunter Down Denim Jacket",
+      "titleOrigin": "generated",
+      "sourceTitle": "猎户山羊绒毛领夹克",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6acef30c0000000014001f7d",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "冬日的另一种质地藏在材质的选择与组合之中。双层植绒云锦牛仔，让熟悉的牛仔外套有了更丰厚的肌理。内里填充 90 白鹅绒，轻盈蓬松，为冬日穿着留住温暖；山羊绒毛领带来柔软丰厚的触感，也为整体增添一层自然的质感变化。工装口袋与可调节腰带延续利落的结构，让丰厚材质与日常穿着之间保持恰到好处的平衡。\n\t\nFur Hunter 猎户山羊绒毛领夹克\n预览现已上线\n10.15正式开售\n\t\n#MediumWell\n#MW城市游走\n#秋冬新品",
+      "price": 2290,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/9eb9f2a290a3e85943e39393da5b9bdf/notes_pre_post/1040g3k83269nljji4e705nrkj880bo19hatpsh8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/8907639009cb69b8606ae7d6a92e398b/notes_pre_post/1040g3k83269nljji4e7g5nrkj880bo196j0kbmg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f30564fbed3f89ce0a05718c5f917be6/notes_pre_post/1040g3k83269nljji4e805nrkj880bo19nclghno!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/20ea330a499ddbf706a44a1b3587551e/notes_pre_post/1040g3k83269nljji4e8g5nrkj880bo19acvc6po!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1ab2d4ce28c55720e4c320d05453e466/notes_pre_post/1040g3k83269nljji4e905nrkj880bo194d6es50!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/aea239971ee1847b44a13e0ef0ac8579/notes_pre_post/1040g3k83269nljji4e9g5nrkj880bo19mk22en8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/3a865cc3bd1d044901ec8d61ac00448a/notes_pre_post/1040g3k83269nljji4ea05nrkj880bo192h687oo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/bf54a49e8ccf44dc735c19a3cecbbe84/notes_pre_post/1040g3k83269nljji4eag5nrkj880bo19v0eu9to!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6acef30c0000000014001f7d-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:03.428Z"
+    },
+    {
+      "id": "medium-well-6ab3a0eb0000000014038e0e",
+      "brandId": "medium-well",
+      "sourceId": "6ab3a0eb0000000014038e0e",
+      "title": "Theatre Detachable-Collar Wool Coat",
+      "titleOrigin": "generated",
+      "sourceTitle": "摩登剧院毛呢大衣",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ab3a0eb0000000014038e0e",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "散场之后，走进城市夜色。\n\t\n摩登剧院毛呢大衣以直身宽松廓形展开，可拆卸羊羔毛大翻领随穿着切换，两种质感之间自由转换；不对称解构叠门自然形成层次，低腰束腰系带则让廓形有了更多变化。肩章与袖口袢沿袭工装细节，为柔软厚实的毛呢添入一点复古的力量感。\n\t\nTheatre Wool Coat 摩登剧院毛呢大衣\n现已上市\n\t\n#MediumWell\n#秋冬新品\n#摩登剧院毛呢大衣",
+      "price": 2390,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1467e11e7f251846f08b042dd62dd1ce/notes_pre_post/1040g3k0325f3bjqm504g5nrkj880bo19o9gl79g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/c141fba8d17556d81c726724ed88d67d/notes_pre_post/1040g3k0325f3bjqm50505nrkj880bo19s7b8krg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/c5e8611820d1ce51fd7096b2f2d6fbc5/notes_pre_post/1040g3k0325f3bjqm505g5nrkj880bo191ppirl0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/6930e7149e6e6645187b0cca22e450ab/notes_pre_post/1040g3k0325f3bjqm50605nrkj880bo192c7pigg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7706bcd9f0aeb1e9d602377b57056126/notes_pre_post/1040g3k0325f3bjqm506g5nrkj880bo19ttmh3vo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/e01d1196897f7d2ba84d51e5057bd20b/notes_pre_post/1040g3k0325f3k5794e005nrkj880bo19sfgrrpo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b158b00ad2ba9f3f70b21a1e10b9a61b/notes_pre_post/1040g3k0325f3k5794e0g5nrkj880bo19fefia2g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ab3a0eb0000000014038e0e-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:04.925Z"
+    },
+    {
+      "id": "medium-well-6a19644a0000000038023075",
+      "brandId": "medium-well",
+      "sourceId": "6a19644a0000000038023075",
+      "title": "Elowen Coin-and-Fruit Necklace",
+      "titleOrigin": "generated",
+      "sourceTitle": "Elowen 钱币果实项链",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a19644a0000000038023075",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "循林而入，感知自然生长的痕迹。\n\t\n花朵、果实与枝叶被凝练成细腻的佩戴细节，藏于\n轮廓与光泽之中。那些微小而丰富的层次，如同林\n间偶然发现的痕迹，值得被慢慢靠近与观察。\n\t\n#MediumWell\n#ElowenCollection\n#inspiration",
+      "price": 490,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a203721dbd5bc0307102f1e0aa11b26d/notes_pre_post/1040g3k8320ofkvjlm27g5nrkj880bo19acdr51g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a19644a0000000038023075-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/81520958a79d148d51c8aae37b99efe0/notes_pre_post/1040g3k8320ofkvjlm2805nrkj880bo19ta4uu08!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a19644a0000000038023075-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/011aca2a61239eb1562d1d3c14a84dce/notes_pre_post/1040g3k8320ofkvjlm28g5nrkj880bo19nq8bd0o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a19644a0000000038023075-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/ada4d8958118417b8a6a0b7c9a755746/notes_pre_post/1040g3k8320ofkvjlm2905nrkj880bo19lnj09n0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a19644a0000000038023075-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:06.351Z"
+    },
+    {
+      "id": "medium-well-6a8578120000000006007676",
+      "brandId": "medium-well",
+      "sourceId": "6a8578120000000006007676",
+      "title": "Amor Openwork Heart Ring",
+      "titleOrigin": "generated",
+      "sourceTitle": "流动的心「Amor 首饰系列」",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a8578120000000006007676",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "MediumWell Amor 首饰系列，从爱心这一熟悉而浪漫的形态出发，以镂空线条重新勾勒心的轮廓，不规则的线条经过手工雕琢，留下自然柔和的纹理与细微痕迹，爱心不再是固定的符号，而是始终处于流动之中的心——自由、柔软，也保留着属于自己的形状。\n\t\nMediumWell Amor首饰系列\n8月24日正式上线\n\t\n#mediumWell\n#Amor首饰系列\n#新品上市",
+      "price": 390,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/73c561c4bde51a4f6dc65c146eb797fb/notes_pre_post/1040g3k032421003snk4g5nrkj880bo191aa0mn0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/d1bb6dfda0883cb86d192d6620013b98/notes_pre_post/1040g3k032421003snk505nrkj880bo19ns2d248!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f4a3740e9e7e2fdaf01f0964b5da0e9b/notes_pre_post/1040g3k032421003snk5g5nrkj880bo1958h17do!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/bdb3b7dd7126c340eb8f9bcfc5e97c5d/notes_pre_post/1040g3k032421003snk605nrkj880bo19b5n87do!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/bdfeee8adec42105ec2b8a61443dd851/notes_pre_post/1040g3k032421003snk6g5nrkj880bo19ii2bn3o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/720f2ca45cfc7329765cc66e172a60c1/notes_pre_post/1040g3k03242141ml0o005nrkj880bo19j7dt5ro!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7e81c57dbb7be77ae37ae64fd9bdd9f3/notes_pre_post/1040g3k03242141ml0o0g5nrkj880bo19q9ba6t8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/e3d11bfd729e08bb8a48c2057b771d2f/notes_pre_post/1040g3k03242141ml0o105nrkj880bo19ctnfbao!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/ee7cd9abfbc4af32dddc65b1612dcba6/notes_pre_post/1040g3k03242141ml0o1g5nrkj880bo191qvkheg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a8578120000000006007676-09.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:07.956Z"
+    },
+    {
+      "id": "medium-well-6a0e7c6b000000003701d41f",
+      "brandId": "medium-well",
+      "sourceId": "6a0e7c6b000000003701d41f",
+      "title": "Elowen Sculpted Leaf Ring",
+      "titleOrigin": "generated",
+      "sourceTitle": "Elowen 首饰系列 即将上市",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a0e7c6b000000003701d41f",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "循林而入，感知自然生长的痕迹。\n\t\nMediumWell Elowen首饰系列，以静谧的森林为线索，在万物生长间，将柔软的生命力融入细微的光泽与轮廓中。\n\t\n树叶花朵戒指由5片不同形态的叶片组合而成，形成自然舒展的花朵轮廓。叶片边缘微微卷起，表面则像流动的水波纹肌理，复古与自然并存。树叶戒指则由两片大小不同的橡树叶组成，叶脉纹理清晰细腻，自然环绕于指间。层叠错落的结构，使整体在简洁之中保留轻微的立体层次，呈现低调而精致的质感。\n\t\n树叶耳环表面雕刻精巧的自然纹理，配合不规则的叶片线条，在日光下散发细腻光泽。金属廓形摩登时髦，随身体动作利落点缀。\n\t\n树叶镂空手镯以层叠交错的橡树叶为设计灵感，细腻叶脉随着金属线条自然延展，在光影之间呈现出丰富而柔和的层次感。镂空结构削弱了金属本身的厚重感，使整体保留轻盈而浪漫的气息。\n\t\nMedium Well ｜Elowen Collection\n新品预览现已发布｜5.27日正式上线\n\t\n#MediumWell\n#ElowenCollection\n#新品上市",
+      "price": 290,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/49a50efefb06905d3539f538430454e1/notes_pre_post/1040g3k0320dqs68plm2g5nrkj880bo19m5r0pkg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4f12fe6a6d3f03b7f788c8bce7dea8ef/notes_pre_post/1040g3k0320dqs68plm305nrkj880bo19t6j6lq8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a028acf3878eb7a7349c9a40b1065a95/notes_pre_post/1040g3k0320dqs68plm3g5nrkj880bo199qv5550!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/9090b8e9644fd2fbc97b5575d50c9d9d/notes_pre_post/1040g3k0320dqs68plm405nrkj880bo1950436q8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1c384569f763788a1d64f8244bcb0f9f/notes_pre_post/1040g3k0320dqs68plm4g5nrkj880bo1946hfe78!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4af0518294c4de0d3c7e04afc72549bb/notes_pre_post/1040g3k0320dqs68plm505nrkj880bo195sb7j9o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/657ce9656a919997fb094ca233451d88/notes_pre_post/1040g3k0320dqs68plm5g5nrkj880bo195h6vt98!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7c6b000000003701d41f-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:09.400Z"
+    },
+    {
+      "id": "medium-well-69f558a80000000036019fd7",
+      "brandId": "medium-well",
+      "sourceId": "69f558a80000000036019fd7",
+      "title": "Airlight Summer Midi Skirt",
+      "titleOrigin": "generated",
+      "sourceTitle": "Medium Well｜Summer Dresses",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69f558a80000000036019fd7",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "面料轻盈，轮廓舒展。以低饱和色彩与柔软触感为基底，肤感面料在身上流淌出细小的褶皱，不经意的留白，让穿着回归自然状态。\n\t\n为身体留出空间， 也为假期留出余地。\n\t\nMedium Well 2026 Summer Drop.2\n新品预览现已发布｜5.6日 10:00 正式上线\n\t\n#MediumWell\n#EaseInMotion\n#Softcore\n#MW能量\n#新品预告",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7c9a354f7686bba1c05422a8107ce2c2/1040g00831vkm43a63q6g5nrkj880bo19ruucac0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a9e4da950ea7cfa6ce9661d8471d6e3f/1040g00831vl9a38tige05nrkj880bo1961nd8p8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/2c6c060fc197223d915d9fc95e95842d/1040g00831vl9a38tigeg5nrkj880bo195ljjvoo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7af4b04efb38b1aeb550992dc4438827/1040g00831vl9a38tigf05nrkj880bo19uerp2ag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/78115ca8f0f85dc2ef80f201c830034a/1040g00831vl9a38tigfg5nrkj880bo19ttei038!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7bb13219af9148b91ab3e9fa12ada0cd/1040g00831vl9a38tigg05nrkj880bo19cma2srg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f558a80000000036019fd7-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:10.620Z"
+    },
+    {
+      "id": "medium-well-69d8b6a5000000001b002108",
+      "brandId": "medium-well",
+      "sourceId": "69d8b6a5000000001b002108",
+      "title": "Breathing Space Linen Layer",
+      "titleOrigin": "generated",
+      "sourceTitle": "Medium Well｜亚麻的呼吸余量",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69d8b6a5000000001b002108",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "亚麻的生涩与柔软交织，感受人与衣物之间不加修饰的流动。\n\t\n#MediumWell\n#EaseInMotion\n#自然肌理",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/0155cb3562d4ba6df3d8712763591e5a/1040g2sg31upbas0giae05nrkj880bo1917kkn88!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b6a5000000001b002108-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/923a8f61d7c3c2476fff68e0cc184303/1040g2sg31upbas0giaeg5nrkj880bo19btu26og!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b6a5000000001b002108-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/75aca1c73ee4877661f7d43c31bcf999/1040g2sg31upbas0giaf05nrkj880bo19h5ou9no!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b6a5000000001b002108-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4934a1247c4469c99119f5027e4f6007/1040g2sg31upbas0giafg5nrkj880bo19u4qhpbo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b6a5000000001b002108-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:12.310Z"
+    },
+    {
+      "id": "medium-well-69d8b64f000000001b001ed0",
+      "brandId": "medium-well",
+      "sourceId": "69d8b64f000000001b001ed0",
+      "title": "Ripple Beaded Lace Top",
+      "titleOrigin": "generated",
+      "sourceTitle": "Medium Well｜手做串珠涟漪",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69d8b64f000000001b001ed0",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "手工串珠落入蕾丝的空隙，接纳不规则的细节。\n醋酸的垂顺与褶皱的交错，衣物不再静止，而是随身体生长的微弱涟漪。\n\t\n#MediumWell\n#EaseInMotion\n#Handcrafted\n#手工制",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/61fc07bc0d7f47ad5c04045549d61ce6/spectrum/1040g34o31upaf3neis405nrkj880bo19l44naco!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b64f000000001b001ed0-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f435c7113086bb1302fb7fec140c50c3/spectrum/1040g34o31upaf3neis4g5nrkj880bo19nmlvkmo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b64f000000001b001ed0-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1e184652e4dd0f4e6ad54e22dfa10614/spectrum/1040g34o31upaf3neis505nrkj880bo19cu78jo8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b64f000000001b001ed0-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/81a41c616a9836d8edb017df81298570/spectrum/1040g34o31upaf3neis5g5nrkj880bo19k0m5dk8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d8b64f000000001b001ed0-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:13.424Z"
+    },
+    {
+      "id": "medium-well-6ae2fbef0000000035018f66",
+      "brandId": "medium-well",
+      "sourceId": "6ae2fbef0000000035018f66",
+      "title": "Everyday Wool Mock-Neck Knit",
+      "titleOrigin": "generated",
+      "sourceTitle": "100%Wool 羊毛的日常表达",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae2fbef0000000035018f66",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "天气渐凉，高领针织重新回到日常衣着之中。100% 绵羊毛针织，触感柔软温暖，细密的斜纹肌理为简洁的衣身增添细节。半高领保留舒适自在的颈部空间，袖口翻折设计与纽扣点缀相互呼应，搭配斜纹肌理 Logo 刺绣，让基础款也有细致的设计表达。\n\t\n单穿时简洁利落，作为外套的内搭也恰到好处，\n为日常衣着留出更多搭配空间。\n\t\nMediumWell 新品预览现已释出\n开售时间：11月3日\n\t\n#MediumWell\n#秋冬新品\n#MW城市游走",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/47fcc29c9b9122ec92152ca53b149a4e/notes_pre_post/1040g3k8326t76v475q005nrkj880bo19icp2bp8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1872722aab89448e7fd1553cc481b617/notes_pre_post/1040g3k8326t76v475q0g5nrkj880bo19vku2ln8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/04546fd8aa96eaad7788c0f71ac9f877/notes_pre_post/1040g3k8326t76v475q105nrkj880bo19l9ue720!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f3ead0252d2c819ca16b88d225522e34/notes_pre_post/1040g3k8326t76v475q1g5nrkj880bo1913tcarg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b260588cc7991ea57b5e1e22b5e9807d/notes_pre_post/1040g3k8326t76v475q205nrkj880bo19p9ht8mg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/cdeb5810925dfb0b0237e18eaa4fe302/notes_pre_post/1040g3k8326t76v475q2g5nrkj880bo19gq02d10!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/40a8dcf6125114bf40f6ebfb010ee2ed/notes_pre_post/1040g3k8326t76v475q305nrkj880bo199kjmdl0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae2fbef0000000035018f66-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:14.714Z"
+    },
+    {
+      "id": "medium-well-6ae43bea000000001a021e17",
+      "brandId": "medium-well",
+      "sourceId": "6ae43bea000000001a021e17",
+      "title": "Heathered Wave Wool Jacket",
+      "titleOrigin": "generated",
+      "sourceTitle": "灰粉织纹之间",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ae43bea000000001a021e17",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "宽松落肩外套是 MediumWell 延续至今的经典衣型之一。舒展的廓形为穿着留有余地，也为材质与细节提供了充分的表达空间。\n\t\n本季选用 75% 羊毛混纺色纺面料，不同色纤维交织出细腻自然的灰粉紫色调。布面泛着柔和朦胧的光感，细密的波浪纹理随织物铺展，色彩与肌理彼此交融，呈现出温润而丰富的视觉层次。\n\t\n延续标志性的宽松落肩设计，肩背与手臂保有自在的活动空间。熟悉的衣型之中，呈现出羊毛混纺面料与波浪纹理的独特质感。\n\t\n「彩纱落肩羊毛外套」预览现已上线\n11.3正式开售\n\t\n#MediumWell\n#MW城市游走\n#秋冬新品",
+      "price": 1590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/c8e1efb9b51cb5df40e1f351197cba9e/notes_pre_post/1040g3k8326uh9mhb50bg5nrkj880bo195v2m7o0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae43bea000000001a021e17-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b0445c546baaecd2148cb52c22c800ea/notes_pre_post/1040g3k8326uh9mhb50c05nrkj880bo196mnig4o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae43bea000000001a021e17-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/0964bc2506872b40aa39c546b3838e53/notes_pre_post/1040g3k8326uh9mhb50cg5nrkj880bo196kg0d9o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae43bea000000001a021e17-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/beaaf41ac2ff977901bd041920639879/notes_pre_post/1040g3k8326uh9mhb50d05nrkj880bo19p4f52g8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae43bea000000001a021e17-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1cd1b825979e17eef5c8f6fca5931619/notes_pre_post/1040g3k8326uh9mhb50dg5nrkj880bo19bqp41lo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6ae43bea000000001a021e17-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:16.086Z"
+    },
+    {
+      "id": "medium-well-6a0fcf460000000037034245",
+      "brandId": "medium-well",
+      "sourceId": "6a0fcf460000000037034245",
+      "title": "Quiet Bloom Ramie Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "Medium Well｜苎麻气息",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a0fcf460000000037034245",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "长裤的直筒轮廓保持着适度的内敛，所有的细节都在日常的近距离里自然显现。\n\t\n膝盖处静止的哑光花型刺绣与后腰的十字绣像是衣物留下的记号，不会过分强调存在，却让整体多了一点安静的层次。苎麻与棉混纺保留了天然纤维肌理，触感温润，带着轻微粗粝的呼吸感。\n\t\n面料随身体自然下落，裤型始终维持一种松弛而利落的状态。\n\t\nMedium Well 2026 Summer Drop.3\n新品预览现已发布｜5.27日正式上线\n\t\n#MediumWell\n#EaseInMotion\n#新品预告",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/8823256626674b3005e9e8250f56291f/notes_pre_post/1040g3k0320f3e6nfls2g5nrkj880bo196jtqano!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0fcf460000000037034245-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/3441cc920e3e8dd381ae345c04470398/notes_pre_post/1040g3k0320f3e6nfls305nrkj880bo196mo09k8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0fcf460000000037034245-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f8aeecb21389e8ee539e65de331e5ad5/notes_pre_post/1040g3k0320f3e6nfls3g5nrkj880bo19pd9hg38!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0fcf460000000037034245-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/47871c141e6053b8a059599b700c65fd/notes_pre_post/1040g3k0320f3e6nfls505nrkj880bo19qd540e8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0fcf460000000037034245-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/8ce8964c66b2fb2ccbd69a0d58902e19/notes_pre_post/1040g3k0320f3e6nfls4g5nrkj880bo192cu6o08!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0fcf460000000037034245-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:46.007Z"
+    },
+    {
+      "id": "medium-well-6a0e7da5000000003601c9de",
+      "brandId": "medium-well",
+      "sourceId": "6a0e7da5000000003601c9de",
+      "title": "Arc Button Utility Shorts",
+      "titleOrigin": "generated",
+      "sourceTitle": "MediumWell｜弧线重塑",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a0e7da5000000003601c9de",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "工装短裤原本带有明确的结构感，\n这一次，我们试着让它变得更轻一些。\n\t\n不对称弧形排扣打破了原有的平衡，门襟线条随着身体自然偏移，让原本利落的工装轮廓，多了一点松弛的延伸感。亚麻、粘纤与精棉的混纺，经过水洗工艺的摩挲，去除了传统工装的生硬与紧绷。它保留了夏日所需的干爽挺括，并在步履间生出轻盈、温润的呼吸律动。\n\t\n它不带有某种明确的风格预设，而是在日常的反复穿着中，逐渐成为更贴合身体的容器。\n\t\nMedium Well 2026 Summer Drop.3\n新品预览现已发布｜5.27日正式上线\n\t\n#MediumWell\n#EaseInMotion\n#新品预告",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4ba4fef0feeafb92ab05300974142ec4/notes_pre_post/1040g3k0320dr0fab62305nrkj880bo19kua5s0g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7da5000000003601c9de-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/68da6046886cc79b1bbd032e23396aac/notes_pre_post/1040g3k0320dr0fab623g5nrkj880bo19l00605o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7da5000000003601c9de-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/2ef7f324a7c33f3990002bb24bef189e/notes_pre_post/1040g3k0320dr0fab62405nrkj880bo19bp5b670!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7da5000000003601c9de-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b193e08d65a38bc57af663400d77845e/notes_pre_post/1040g3k0320dr0fab624g5nrkj880bo19j7p5e28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/6a0e7da5000000003601c9de-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:47.210Z"
+    },
+    {
+      "id": "medium-well-69f5b7a800000000380372b7",
+      "brandId": "medium-well",
+      "sourceId": "69f5b7a800000000380372b7",
+      "title": "Soft Structure Summer Set",
+      "titleOrigin": "generated",
+      "sourceTitle": "挺括与柔软的平衡",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69f5b7a800000000380372b7",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "以低饱和色彩与柔软触感为基底，肤感面料在身上流淌出细小的褶皱，不经意的留白，让穿着回归自然状态。\n\t\nMedium Well 2026 Summer Drop.2\n5.6日 10:00 正式上线\n\t\n#MediumWell\n#EaseInMotion\n#Softcore\n#新品上市\n#上新预览\n#低饱和",
+      "price": 990,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/6d271235574c1ec75a5ba574f26f76ed/1040g2sg31vlksm4figfg5nrkj880bo19dsogtpo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f5b7a800000000380372b7-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/73ac2bcf15706e729d8e4915b74a17f8/1040g2sg31vlksm4figg05nrkj880bo19j80hong!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f5b7a800000000380372b7-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/03c0dd187100269788c888c7bad222e8/1040g2sg31vlksm4figgg5nrkj880bo19ec14a60!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f5b7a800000000380372b7-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/88bb0b7b46c074f2292d5ba6501713f1/1040g2sg31vlksm4figh05nrkj880bo19dgvbrt8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f5b7a800000000380372b7-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b34ee7148343f25deec966b1f62aaed6/1040g2sg31vlksm4fighg5nrkj880bo19kagvmoo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69f5b7a800000000380372b7-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:48.633Z"
+    },
+    {
+      "id": "medium-well-69d08173000000002301d103",
+      "brandId": "medium-well",
+      "sourceId": "69d08173000000002301d103",
+      "title": "Sheer Polka-Dot Layer",
+      "titleOrigin": "generated",
+      "sourceTitle": "26SS｜波点的轻盈氛围",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69d08173000000002301d103",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "这个夏天，我们用对比感强烈的混搭层叠，将波点与薄纱制造不规整的失序感，营造轻盈浪漫的轻松日常。\n\t\nMediumWell 26SS系列新品 预览现已释出\n\t\n#MediumWell\n#廓系穿搭\n#可持续时尚设计\n#EchoProject",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/86693bc5bc1e4119bac2d6ac7197e312/spectrum/1040g0k031uha0eks341g5nrkj880bo19h41t538!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08173000000002301d103-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/5c94756f657560c3ba2acdf891444b1f/spectrum/1040g0k031uha0eks34005nrkj880bo19160lj6g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08173000000002301d103-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/57ba63fb892c092b791372f928b28240/spectrum/1040g0k031uha0eks34105nrkj880bo19lnf920g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08173000000002301d103-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7276b43ee9a81e3f33ec70aaa7d1eb78/spectrum/1040g0k031uha0eks340g5nrkj880bo19khb17pg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08173000000002301d103-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:49.922Z"
+    },
+    {
+      "id": "medium-well-69d08120000000002003ae79",
+      "brandId": "medium-well",
+      "sourceId": "69d08120000000002003ae79",
+      "title": "Easy Motion Satin Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "26SS｜保留身体的自由度",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69d08120000000002003ae79",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "sourceDescription": "温度升高，穿衣在强调线条的同时，也想保留身体的自由度，用轻松、柔软的触感让衣物跟随身体移动。\n\t\nMediumWell 26SS系列新品 预览现已释出\n\t\n#MediumWell\n#lookbook\n#新品剧透",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a0c5171574596f4ddb4b86634dd4828d/spectrum/1040g34o31uh9uk0ehu5g5nrkj880bo19dr0utro!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08120000000002003ae79-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/8ef894c23651bd63e4d7adc3fdfac531/spectrum/1040g34o31uh9uk0ehu4g5nrkj880bo19gohgr48!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08120000000002003ae79-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/faf065d2a41a773c2e237032c9bcb45d/spectrum/1040g34o31uh9uk0ehu505nrkj880bo19p7p6eao!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08120000000002003ae79-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/2b54eec3e09ee4486d8549a3d0916efa/spectrum/1040g34o31uh9uk0ehu405nrkj880bo19u999lj8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/medium-well/69d08120000000002003ae79-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:51.001Z"
+    },
+    {
+      "id": "cdou-6b0e9b55000000002c025c62",
+      "brandId": "cdou",
+      "sourceId": "6b0e9b55000000002c025c62",
+      "title": "Urban Wax-Finish Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "CDOU | 刷蜡牛仔系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0e9b55000000002c025c62",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "秋过冬至，CDOU 带来了一组具复古质感与日常实穿的系列。\n\t\n这一季，我们延续刷蜡牛仔工艺，跳出浓烈的西部叙事，转向内敛平和的都市表达。把蜡质涂层赋予的细腻光泽，融入简约利落的裤型，适配日常通勤、闲逛出行，打造不张扬、自带质感的松弛穿搭。\n\t\n从原生牛仔肌理到蜡膜包裹的温润光泽，保留丹宁的扎实骨感，兼具低调层次与简约廓形，于步履中松弛有度。\n\t\nCDOU | 刷蜡牛仔系列\n现已开启预览\n\t\n#CDOU #CDOU上新",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/401f6cace736d9b0238491dc91a09dea/spectrum/1040g0k03287t41ir6e005pib8md0u82vc3uiu10!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/347de0fe15f995f4fd4949f2e38f35eb/spectrum/1040g0k03287t41ir6e0g5pib8md0u82v70aos08!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/8c94ae7be1502f7129826532f52b2a15/spectrum/1040g0k03287t41ir6e105pib8md0u82v0jcrtbg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1ec0718421cbf1239c138aa55c458530/spectrum/1040g0k03287t41ir6e1g5pib8md0u82vt6kuq8g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/e41d5c04f670062633edeb6f8bba53fa/spectrum/1040g0k03287t41ir6e205pib8md0u82v29q07oo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/09f698a18227d09e7594927896caf6a8/spectrum/1040g0k03287t41ir6e2g5pib8md0u82v6754ud8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/224f2b3bcfd8b7ff3c74b901efe3822c/spectrum/1040g0k03287t41ir6e305pib8md0u82vualpui0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b55000000002c025c62-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:52.399Z"
+    },
+    {
+      "id": "cdou-6b0e9b450000000028038b92",
+      "brandId": "cdou",
+      "sourceId": "6b0e9b450000000028038b92",
+      "title": "Nineties Deep Indigo Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "CDOU | 90's馥郁靛蓝系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6b0e9b450000000028038b92",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "秋过冬至，CDOU 带来了一组具复古质感与日常实穿的系列。\n\t\n这一季，我们参照90年代盛行的复古牛仔版型，呈现沉稳统一的靛蓝基调。从厚重坯布底色与复古水洗层次中汲取灵感，推出全新「馥郁靛蓝」系列。\n\t\n从原生浓郁底色到水洗定型的干净质感，牛仔布保有的复古质感，兼具复古肌理与舒适廓形，在日常里从容自在。\n\t\nCDOU | 90's馥郁靛蓝系列\n现已开启预览\n\t\n#CDOU #CDOU新品",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/6c798cae7e51208e4d9f5b930317cf23/spectrum/1040g0k03287t2t1s6e005pib8md0u82v3stmf28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a43e4ef03f97929cb6dd83a81bafce26/spectrum/1040g0k03287t2t1s6e0g5pib8md0u82v1grh22o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/91a674e307ffc566fefcef62de2c0dad/spectrum/1040g0k03287t2t1s6e105pib8md0u82vj8sqt70!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/774f7119054dcd01c431c58243f81ee4/spectrum/1040g0k03287t2t1s6e1g5pib8md0u82voa69ac0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/9f7823d90bc72df9b9782c0f140bb8e2/spectrum/1040g0k03287t2t1s6e205pib8md0u82v15giq8o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4a34ec3a89a43f0e1b3331093ac12f7f/spectrum/1040g0k03287t2t1s6e2g5pib8md0u82v4rr7iho!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/868ff474c0036edf2d3b665c6e2bcff9/spectrum/1040g0k03287t2t1s6e305pib8md0u82vb1urt8o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/634d3f8a13ec4d48b6044b6f87bead2c/spectrum/1040g0k03287t2t1s6e3g5pib8md0u82vs5p9i2o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6b0e9b450000000028038b92-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:53.585Z"
+    },
+    {
+      "id": "cdou-6a585d9b000000000f011eef",
+      "brandId": "cdou",
+      "sourceId": "6a585d9b000000000f011eef",
+      "title": "Daily Uniform Wide-Leg Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "Daily Uniform 通勤制服系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6a585d9b000000000f011eef",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "盛夏之际，CDOU 带来了一组适合每天穿着的通勤裤装制服系列。\n\t\n从轻松的短裤到宽松的阔腿裤，每一种版型，都围绕真实的穿着场景而设计。轻松穿着，舒适通勤，在实用与优雅之间，找到恰到好处的平衡。\n\t\n城中穿梭，向外探索。\n\t\nCDOU ｜Daily Uniform 通勤制服系列\n现已开启预览\n\t\n#CDOU #cdou #通勤穿搭\n#不需要思考的搭配",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/35b84f8ef0fb38d4124efd0335e69e6d/1040g2sg322lvl3ff7u305pib8md0u82vvpjb62o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/20f5fae2a631197e32c00b911004b3af/1040g2sg322lv31op7a4g5pib8md0u82v34dqbo8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b1bd66f15a44ef37ce8bf4956df8d717/1040g2sg322lvl3ff7u105pib8md0u82v8f7dbeg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/cdc888e12e0c9529f69e6cc93131ee26/1040g2sg322lv31op7a505pib8md0u82vjhj73eg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f9893ae0eb3e3edf975d1e6818e31989/1040g2sg322lvl3ff7u1g5pib8md0u82vonupaoo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/0be014f123e5ca0e4a283b21fb4d6d21/1040g2sg322lv31op7a5g5pib8md0u82v3oifovo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7e298cffb050f8f9e484d2250562f6b6/1040g2sg322lvl3ff7u3g5pib8md0u82vqgee2h0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b770a4ba6f926ac101842cc483994c00/1040g2sg322lvl3ff7u005pib8md0u82vk6358f8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/4d484806de4b3b4bbb5ea9a831288fb2/1040g2sg322lv31op7a6g5pib8md0u82vqqai1q0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-09.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/431fef457ce9ea8006da09923eddd140/1040g2sg322lvl3ff7u2g5pib8md0u82vdvni2co!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-10.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/be688ef7059c8497bcb0c588a4bd24d3/1040g2sg322lvl3ff7u205pib8md0u82vucran6o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6a585d9b000000000f011eef-11.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:54.748Z"
+    },
+    {
+      "id": "cdou-69e603240000000022027e18",
+      "brandId": "cdou",
+      "sourceId": "69e603240000000022027e18",
+      "title": "Button-Cinch Stretch Raw Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "弹力舒适原牛｜ Button-Cinch复古调节扣系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69e603240000000022027e18",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "舒适、经典与时髦，是我们希望带来的夏日着装感受。\n\t\nCDOU 选用品牌经典的不掉色弹力原色牛仔面料，搭配带有复古气息的 Button-Cinch 调节扣。\n\t\n以舒适且具有廓形感的经典版型，\n呈现一组适合夏日多重搭配的牛仔裤系列。\n\t\nCDOU Button-Cinch复古调节扣夏日系列，现已开启预览。\n\t\n#CDOUselect #CDOU #cdou",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/d1981f3317376c4554976a045554172b/1040g00831v69su4g2ihg5pib8md0u82vig36740!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/b4d83fefe4239cfd40ad0a6e6ec60628/1040g00831v69su4g2iig5pib8md0u82vturcs2o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/6420ee2fee2b3b45cb1998ae05b2bcc5/1040g00831v69su4g2ii05pib8md0u82vnkc2tbo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/a5124215e46c149c192323d9e05538be/1040g00831v69su4g2ijg5pib8md0u82vuhc6ubg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/77f91e813c1d6156e60ee00e11f89633/1040g00831v69su4g2ik05pib8md0u82v58n26m8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/098da9f1d21997e2099bf5361a587f8c/1040g00831v69su4g2ij05pib8md0u82vepedr28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e603240000000022027e18-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:56.779Z"
+    },
+    {
+      "id": "cdou-69e602a00000000023005e8e",
+      "brandId": "cdou",
+      "sourceId": "69e602a00000000023005e8e",
+      "title": "Button-Cinch Crisp White Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "不易皱白牛｜ Button-Cinch复古调节扣系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69e602a00000000023005e8e",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "舒适、经典与时髦，是我们希望带来的夏日着装感受。\n\t\nCDOU 选用品牌经典的不易皱白牛面料，搭配带有复古气息的 Button-Cinch 调节扣。\n\t\n以舒适且具有廓形感的经典版型，呈现一组适合夏日多重搭配的牛仔裤系列。\n\t\nCDOU Button-Cinch复古调节扣夏日系列，现已开启预览。\n\t\n#CDOUselect #CDOU #cdou",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/7a06cc08f714bde4baaa5a35ccec66e6/1040g00831v69su4g2ieg5pib8md0u82vokesrs0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/29e9872a2de70bbaf10c2c095506167b/1040g00831v69su4g2ih05pib8md0u82vf106feg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/e2318cb085358a4b963ff329698c74bb/1040g00831v69su4g2if05pib8md0u82vasoj4lo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/1e2a1759560688faebdf622366f4585c/1040g00831v69su4g2ie05pib8md0u82vitt0is8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/844951387c8fe823bc1aad14cd4631eb/1040g00831v69su4g2ifg5pib8md0u82vdlm5h88!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/f21f551f0c866977450590072a1ba6b1/1040g00831v69su4g2ig05pib8md0u82vh4op5s0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031428/bc5c7bab8c2aeb2504f9c8881ef63bbc/1040g00831v69su4g2igg5pib8md0u82ve74n5h8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69e602a00000000023005e8e-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:28:58.294Z"
+    },
+    {
+      "id": "cdou-69b3d27a0000000022025f2d",
+      "brandId": "cdou",
+      "sourceId": "69b3d27a0000000022025f2d",
+      "title": "A5 Longline Raw Denim Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "新品穿搭灵感｜ A5 不掉色原牛直腿超模裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69b3d27a0000000022025f2d",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU - A5 不掉色原牛直腿超模裤\n\t\n现已开启预览\n3月14日20:00开售\n\t\n感谢 @HannibalRising 为 CDOU 带来的新品穿搭灵感！\n\t\n#CDOU #CDOUselect #cdou\n#复古牛仔裤 #原色直筒牛仔裤 #显腿长牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ea3c81891327868790c0b7291349e0bc/notes_pre_post/1040g3k031tl9h5at7e505pib8md0u82vhonvu4o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d27a0000000022025f2d-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/395602b60336cb736f282924f2f68a68/notes_pre_post/1040g3k031tl9h5at7e5g5pib8md0u82vtbcv4i0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d27a0000000022025f2d-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:06.101Z"
+    },
+    {
+      "id": "cdou-69b3d1a9000000001a02f0cd",
+      "brandId": "cdou",
+      "sourceId": "69b3d1a9000000001a02f0cd",
+      "title": "A2 Oxford Cuff Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "新品穿搭灵感｜A2（9L）复古牛津卷边牛仔",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69b3d1a9000000001a02f0cd",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU -  A2（9L）薄款复古牛津卷边牛仔裤 The Oxford Cuff Jeans\n\t\n现已开启预览\n3月14日20:00开售\n\t\n感谢 @HannibalRising  为 CDOU 带来的新品穿搭灵感！\n\t\n#CDOUselect #CDOU #cdou #每天一个穿搭灵感 #ins风穿搭 #复古牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/91fe4666dfe86b944426ac6a93e32568/notes_pre_post/1040g3k031tl9h5at7e105pib8md0u82vtpdltv8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d1a9000000001a02f0cd-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4df3e44c237be8889d77d20e256d3292/notes_pre_post/1040g3k031tl9h5at7e1g5pib8md0u82v34qld48!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d1a9000000001a02f0cd-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/b4d421a404a1dc7916b9907142df30bd/notes_pre_post/1040g3k031tl9h5at7e205pib8md0u82v6u5c31o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d1a9000000001a02f0cd-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/d03f2a641dfa3ba66ecf3f381cef5a9f/notes_pre_post/1040g3k031tl9h5at7e2g5pib8md0u82v1rv6ba0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69b3d1a9000000001a02f0cd-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:07.443Z"
+    },
+    {
+      "id": "cdou-69830ab000000000280229ea",
+      "brandId": "cdou",
+      "sourceId": "69830ab000000000280229ea",
+      "title": "Washed Snap-Front Workshirt",
+      "titleOrigin": "generated",
+      "sourceTitle": "WASHED WORKSHIRT 复古牛仔工装衬衫",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69830ab000000000280229ea",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU WASHED WORKSHIRT\n复古水洗牛仔按扣工装衬衫\n\t\n采用100%纯棉轻薄牛仔面料，由浅蓝色复古水洗呈现自然的岁月做旧感，四季皆宜。利落银色金属按扣实现便捷穿脱，配以前胸实用双口袋，层次分明。宽松版型包容身型，是一件兼具自然复古感与工装细节的日常时髦单品。\n\t\n现已开售👖\n\t\n#CDOU #cdou #CDOUselect\n#牛仔衬衫 #春夏牛仔衬衫 #牛仔裤搭配",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/24ff3de1516a68a16bf1ffa592830c63/1040g2sg31s5l7h6nlkg05pib8md0u82vn1b12ag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69830ab000000000280229ea-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/84ab58a6afea7187adc20c7a7e43a3cb/1040g2sg31s5l7h6nlkfg5pib8md0u82vdsdm4e8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69830ab000000000280229ea-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/486cc550b77725c0bc455b695719592d/1040g2sg31s5l7h6nlke05pib8md0u82vuf58310!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69830ab000000000280229ea-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4eeb8b87aa8b686862fc83eb47d5bfb7/1040g2sg31s5l7h6nlkf05pib8md0u82v6gpjd88!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69830ab000000000280229ea-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/f8bdf636466769590687dd880ecb1560/1040g2sg31s5l7h6nlkeg5pib8md0u82v1s6elig!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69830ab000000000280229ea-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:08.836Z"
+    },
+    {
+      "id": "cdou-69522e51000000001e036d37",
+      "brandId": "cdou",
+      "sourceId": "69522e51000000001e036d37",
+      "title": "A11 Cinch-Back Mid-Rise Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A11 Button-Cinch 复古调节袢合身中腰牛仔",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69522e51000000001e036d37",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU - A11 Button-Cinch\n复古调节袢合身中腰牛仔裤\n\t\n牛仔裤的细节演变，记录着从实用主义到审美表达的跨越。后腰的纽扣调节袢（Button-Cinch），最早源于 19 世纪绅士西裤的裁缝传统。在那个皮带尚未普及的年代，它是裁缝们对“量身定制”的一份坚持。CDOU 汲取这一经典的细节为灵感，为裤型A11 增添层次感和复古气质。\n\t\n在版型的考量上，这条「A11 复古调节袢合身合身中腰牛仔裤」采用了经典的窄锥形裤筒。区别于松垮的街头感，它更强调一种“显瘦而不紧绷”的利落张力，顺着腿部线条自然收窄，呈现出笔直修长的视觉轮廓。后腰加入的纽扣调节袢，复古点睛的同时也可以自行调整腰围，让背影显得合身大气、挺拔有型。\n\t\n面料则延续了 CDOU 深受大家喜爱的「不掉色弹力原牛」，让深靛蓝的纯粹质感与舒适的实穿性共存。既保留了原色牛仔的时髦张力，又赋予了日常穿着中的轻松与自在。\n\t\n· 甄选 OEKO-TEX Standard 100 国际检测认证面料，安全健康。\n\t\n#CDOU #cdou #CDOUselect\n#直筒修身牛仔裤 #秋冬牛仔裤 #复古牛仔裤 #时髦通勤牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/0547eb500ab2164440494ae249fb3e81/1040g00831rbutucjno005pib8md0u82vhkv1fh0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522e51000000001e036d37-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/d70d1adf959fc4e55b12f1eae6028f99/1040g00831rbutucjno105pib8md0u82vvn8oc8o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522e51000000001e036d37-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/6afbffeeabd0ed96516cf3abf6b3b77d/1040g00831rbutucjno0g5pib8md0u82v0qftqf0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522e51000000001e036d37-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:09.938Z"
+    },
+    {
+      "id": "cdou-69522db1000000001e02da52",
+      "brandId": "cdou",
+      "sourceId": "69522db1000000001e02da52",
+      "title": "A3 Cinch-Back Relaxed Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A3 Button-Cinch 复古调节袢宽松中腰牛仔裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69522db1000000001e02da52",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU - A3 Button-Cinch\n复古调节袢宽松中腰牛仔裤\n\t\n牛仔裤的细节演变，记录着从实用主义到审美表达的跨越。后腰的纽扣调节袢（Button-Cinch），最早源于 19 世纪绅士西裤的裁缝传统。在那个皮带尚未普及的年代，它是裁缝们对“量身定制”的一份坚持。CDOU 汲取这一经典的细节为灵感，为裤型A3增添硬朗与随性的复古气质。\n\t\n在版型的探索上，这条「A3 复古调节袢宽松中腰牛仔裤」在保留了标志性宽松锥形裤筒的基础上，进阶开发了更具松弛感的中腰剪裁。后腰的调节袢可随心微调腰围。面料则延续了 CDOU 深受大家喜爱的「不掉色弹力原牛」，让深靛蓝的纯粹质感与舒适的实穿性共存。既保留了原色牛仔的时髦张力，又赋予了日常穿着中的轻松与自在。\n\t\n· 甄选 OEKO-TEX Standard 100 国际检测认证面料，安全健康。\n\t\n#CDOU #cdou #CDOUselect\n#秋冬牛仔裤 #复古牛仔裤 #舒适通勤牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/f327128cfba47230c77d73f258cd7324/notes_pre_post/1040g3k031qlpmnc87o4g5pib8md0u82vv2a3g2o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522db1000000001e02da52-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/eb39cbaac202880fe76f009583eb8706/notes_pre_post/1040g3k031qlpmnc87o505pib8md0u82vej6pm0o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522db1000000001e02da52-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7f812659dc932f1c5bb7e57e73afbe1c/notes_pre_post/1040g3k031qlpmnc87o5g5pib8md0u82vgpgi3vg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69522db1000000001e02da52-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:11.339Z"
+    },
+    {
+      "id": "cdou-69512746000000001e037778",
+      "brandId": "cdou",
+      "sourceId": "69512746000000001e037778",
+      "title": "A2 Raw Stretch Straight Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "yigenanaya秋冬同款｜A2弹力直腿牛仔裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/69512746000000001e037778",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "₍ ˃ ᵕ˂₎ ➹ ♡ 谢谢 @yigenanaya  穿着 CDOU 原色弹力 A2直筒牛仔裤，诠释复古率性的秋日造型🎸🎳♟️\n\t\n#CDOU #cdou #CDOUselect\n#原色直筒牛仔裤 #复古牛仔裤 #百搭显瘦牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7e7e5af3bea510fbd019945588326b2b/1040g2sg31qku1uc70aeg5pib8md0u82vr0epu48!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/69512746000000001e037778-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:13.449Z"
+    },
+    {
+      "id": "cdou-695126ef000000001e0301de",
+      "brandId": "cdou",
+      "sourceId": "695126ef000000001e0301de",
+      "title": "A2 Winter Fleece Straight Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "易梦玲秋冬同款｜温暖加绒A2直腿牛仔裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/695126ef000000001e0301de",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "₍ ˃ ᵕ˂₎ ➹ ♡ 谢谢 @易梦玲  穿着 CDOU 秋冬加绒款 A2 直筒牛仔裤，诠释时髦温暖的秋冬造型🖤🪶♟️\n\t\n#CDOU #CDOUselect #cdou\n#原色直筒牛仔裤 #秋冬穿搭 #易梦玲同款 #保暖时髦单品",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/15a8f94208395cd13ad79df9447a5dd1/1040g2sg31qku1uc70ae05pib8md0u82v7mrgmso!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/695126ef000000001e0301de-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:16.220Z"
+    },
+    {
+      "id": "cdou-68b6a302000000001b03c9dc",
+      "brandId": "cdou",
+      "sourceId": "68b6a302000000001b03c9dc",
+      "title": "A11 White Tapered Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "新版型A11 ｜不挑腿型的克制美感—复古锥形裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/68b6a302000000001b03c9dc",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU Drop 6 校园俱乐部系列\n🔴现已开启预览\n\t\n• 不挑腿型，百搭秋冬上装：裤脚收窄，线条优雅利落，显瘦不紧绷。气质复古随性，百搭卫衣、衬衫、风衣等各种宽松单品。\n\t\n• 自然抗皱：精选白色牛仔面料，不易皱（仍存在自然穿着后的褶皱），随性不邋遢。\n\t\n• 适配各类窄款鞋履：优雅小脚口，适配各类芭蕾舞鞋、德训鞋、切尔西靴等等。\n\t\n• 贵气风格：白色干净而不张扬，清爽、利落、带着高级贵气感的“时髦”。\n\t\n#CDOU #CDOU上新 #cdou #时髦单品 #白色系搭配 #ins风穿搭 #通勤穿搭 #冬季高级感 #冬季穿搭 #白色裤子",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/25dc10722726c508925a9be4d13f47fd/notes_pre_post/1040g3k831lu1fc155ecg5pib8md0u82vhefmjto!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a302000000001b03c9dc-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/fa40509e9c224e11b0bfe44846ed0e84/notes_pre_post/1040g3k831lu1fc155ed05pib8md0u82vu461ln0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a302000000001b03c9dc-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/90645d58c80c8be3ead25d8475da0763/notes_pre_post/1040g3k831lu1fc155edg5pib8md0u82vlak74n8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a302000000001b03c9dc-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/dcadc7d3bf074b88e673f7682ce6fd3f/notes_pre_post/1040g3k831lu1gg3b5u705pib8md0u82vq15lhu0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a302000000001b03c9dc-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/b33beddfd7da38e0ff8611569abe6ce2/notes_pre_post/1040g3k831lu1gg3b5u7g5pib8md0u82vv542de8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a302000000001b03c9dc-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:17.396Z"
+    },
+    {
+      "id": "cdou-68b6a19b000000001b0237cd",
+      "brandId": "cdou",
+      "sourceId": "68b6a19b000000001b0237cd",
+      "title": "A10 White Ankle Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "新版型A10 ｜恰到好处的秋日优雅露肤度",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/68b6a19b000000001b0237cd",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU Drop 6 校园俱乐部系列\n🔴现已开启预览\n\t\n• 合身不紧绷：中腰设计，贴合身形却不勒腰，拉长腿部线条，显瘦舒适。\n\t\n• 自然抗皱：精选白色牛仔面料，不易皱（仍存在自然穿着后的褶皱），随性不邋遢。\n\t\n• 利落脚口 不拖地：九分裤长，优雅垂感，裤脚干净利落，适配乐福鞋或长靴等冬日鞋履。\n\t\n• 贵气风格：白色干净而不张扬，清爽、利落、带着高级贵气感的“时髦”。\n\t\n#CDOU #CDOU上新 #cdou #白色系搭配 #时髦单品 #冬日白色穿搭 #高级感穿搭 #ins风穿搭 #优雅复古",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ab6bd5bee70ae65c8dd937df9c568b29/notes_pre_post/1040g3k831lu1a1m2li2g5pib8md0u82va8tgc4g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a19b000000001b0237cd-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/069e072b6e2ac0fa844a5a263ad95e1a/notes_pre_post/1040g3k831lu1a1m2li305pib8md0u82vige6qho!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a19b000000001b0237cd-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/95f43948371417cf25fd74cae666afa8/notes_pre_post/1040g3k831lu1a1m2li3g5pib8md0u82vcu1b810!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a19b000000001b0237cd-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/eadfbee43f4823e32cfcc48dbc7e01fe/notes_pre_post/1040g3k831lu1a1m2li405pib8md0u82vijorcv0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a19b000000001b0237cd-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/62cb4677c455c10c9ccd6ae1b2c7110e/notes_pre_post/1040g3k831lu1a1m2li4g5pib8md0u82vrchccd8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68b6a19b000000001b0237cd-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:18.749Z"
+    },
+    {
+      "id": "cdou-68ad402f000000001c00bf51",
+      "brandId": "cdou",
+      "sourceId": "68ad402f000000001c00bf51",
+      "title": "Campus Club White Wide-Leg Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "CDOU秋上新｜校园俱乐部系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/68ad402f000000001c00bf51",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU Drop 6 校园俱乐部系列\n🔴今日 18:30 开启预览\n\t\n九月开学季，总会让人联想起校园生活的点点滴滴。展望新的学年、结识新的朋友、加入新的社团，一切都充满期待与新鲜感。\n\t\n2025年的秋冬，CDOU 带来了一个令人向往的“校园帆船俱乐部”。 我们选择以经典的常春藤校园风格为灵感，沿袭运动休闲风影响下的经典设计原型，勾勒宽松、简洁的造型轮廓，延展出随性、活力、松弛的校园日常的视觉想象。\n\t\n宽松舒适的“少年感”连帽卫衣，胸口点缀了一枚做旧感的帆船徽标印花，寄托着“⛵️一帆风顺”的美好寓意，重现出如俱乐部制服一般的、亲切友好的复古氛围。实穿的基础款打底衫和针织衫，足以应对不同场合的穿搭诉求，而细节处暗含的设计小巧思，则让简约单品自然流露出都市菁英的高级质感。\n\t\n利落的白色牛仔裤是这一季的视觉亮点。它明亮、纯净的色泽，仿佛带着皂香般的清爽气质，在秋日干爽的空气里更显清新动人。CDOU 的经典牛仔裤型，为你提供了丰富多元的造型选择，或夸张阔腿，或利落修身，搭配帆布球鞋或是平底皮鞋，甚至是挽上一节裤腿，即可轻易打造别具一格的斯文造型——既保留了优雅知性，又洋溢着轻松散漫。\n\t\n想象着和朋友们并肩散步在花园小径、在网球场边的笑闹和挥汗，在校园咖啡馆内慵懒享受着咖啡和书卷混合的醇香……理想的校园生活总是充满着蓬勃朝气和盎然生趣。\n\t\n这个秋日，CDOU 用这个自然惬意的校园俱乐部系列来跟你轻轻打个招呼。希望你能把那份属于校园的满满活力与无尽憧憬，穿在身上，渗透进生活。\n\t\n#CDOU #秋季穿搭 #开学穿搭季 #开学穿搭 #ins风穿搭 #cdou #秋季上新 #秋冬上新",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/90a8add9cfc5a38cc5ff59019826d312/notes_pre_post/1040g3k831lks45go58e05pib8md0u82voh3r0p8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68ad402f000000001c00bf51-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/c3e89f3fd9747cd5301299f02fb8d3d5/notes_pre_post/1040g3k831lks45go58eg5pib8md0u82vjpbtts8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68ad402f000000001c00bf51-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/586b5b5a10ceb3468eadf7808af3847b/notes_pre_post/1040g3k831lks45go58f05pib8md0u82v0lg30c0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68ad402f000000001c00bf51-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/fd3a4374b0f56b25d0148df7cdc4d566/notes_pre_post/1040g3k831lks45go58fg5pib8md0u82v4uhk4f0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68ad402f000000001c00bf51-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ee828ab4cd87fbe81c13f65d0cbfc12d/notes_pre_post/1040g3k831lks45go58g05pib8md0u82vvt2l09g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68ad402f000000001c00bf51-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:19.985Z"
+    },
+    {
+      "id": "cdou-68709d67000000002400a503",
+      "brandId": "cdou",
+      "sourceId": "68709d67000000002400a503",
+      "title": "Serif Boat-Neck Rib Tank",
+      "titleOrigin": "generated",
+      "sourceTitle": "Pure basics背心｜礼裙一字领优雅背心",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/68709d67000000002400a503",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "· 赫本式小礼裙一字领 复古优雅\n· 前后皆可穿 呈现不同气质\n· 遮副乳\n· 延展肩线\n· 舒适弹力\n· 高回弹不变形\n· 不易起球\n· 简约耐看时髦大气\n\t\nCDOU Pure basics系列｜Serif 背心\nSerif 背心是一件将礼服感一字领结构融入日常背心的实验。我们将赫本式小礼裙中优雅线条，融入有弹力的螺纹休闲面料，一件可日常、可度假的基础款背心由此诞生。它保有轮廓感的同时也带来舒适贴合的穿着体验，把握风格与实穿之间的平衡。\n\t\n现已开启预览 ，7月14日 19:00 开售🩵\n\t\n#CDOU #度假穿搭 #时髦单品 #背心穿搭 #无袖背心 #海边穿搭 #ins风穿搭 #生活美学",
+      "price": 290,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/bcbb03d9472203f0b41865bfbfd4d727/notes_pre_post/1040g3k831jpla62ej4905pib8md0u82v7i23858!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/86a9a35124e0a4dc64223c619cdc2e52/notes_pre_post/1040g3k831jpla62ej49g5pib8md0u82vqe7r0i0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/893fd469a9d06e5b6125d37f4b7f4e9b/notes_pre_post/1040g3k831jpla62ej4a05pib8md0u82v3ba89eo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/1a37c8c8bd383d7013d589b9c32a616f/notes_pre_post/1040g3k831jpla62ej4ag5pib8md0u82vt81vq80!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/a51001f84da087388b8bbc8014061192/notes_pre_post/1040g3k831jpla62ej4b05pib8md0u82vtmvh780!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/cd635a65304bd1ed831afb6ca4e44e9a/notes_pre_post/1040g3k831jpla62ej4bg5pib8md0u82vj9gutro!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/a90b18bd0d24f1f2569e54df3856816b/notes_pre_post/1040g3k831jpla62ej4c05pib8md0u82vc8v4bd0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/e483f1fe0d7b2f4ab20b35aea320edab/notes_pre_post/1040g3k831jpla62ej4cg5pib8md0u82v01lfso8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/d41921646f4853b4051cf71a1b5e67c7/notes_pre_post/1040g3k831jpla62ej4d05pib8md0u82vip4o3vo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-09.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/8979fe878d9cc0fcbafb659288b081dd/notes_pre_post/1040g3k831jpla62ej4dg5pib8md0u82vcm1fljo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68709d67000000002400a503-10.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:37.328Z"
+    },
+    {
+      "id": "cdou-68708c38000000002201c1e5",
+      "brandId": "cdou",
+      "sourceId": "68708c38000000002201c1e5",
+      "title": "Frame Square-U Rib Tank",
+      "titleOrigin": "generated",
+      "sourceTitle": "Pure basics背心｜遮副乳、修饰肩颈线条",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/68708c38000000002201c1e5",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "· 遮挡副乳\n· 视觉上延展肩颈线条\n· 舒适弹力\n· 高回弹不变形\n· 不易起球\n· 简单易搭配\n\t\nCDOU Pure basics系列 ｜Frame 背心\n采用了方圆领结合宽肩带的结构，有效修饰肩颈线条、遮盖副乳。大气宽阔的方U型领口，在视觉上更挺拔并富有活力，适合日常出行或旅行中的轻松造型。\n\t\n现已开启预览 ，7月14日 19:00 开售🩵\n\t\n#CDOU #度假穿搭 #辣妹背心 #背心内衣 #时髦单品 #cdou#海岛穿搭 #夏日通勤 #无袖背心 #百搭背心",
+      "price": 290,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/92e2fa7e1fc52817d02709618511b629/notes_pre_post/1040g3k031jpitrka32005pib8md0u82vpnh6ln8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/81c0ad4169f1ed8750f8e8526c02c050/notes_pre_post/1040g3k031jpitrka320g5pib8md0u82vbfrv1p8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/6f389a245114e7cb0d793055a0ef18d2/notes_pre_post/1040g3k031jpitrka32105pib8md0u82v2n7r6h0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/80eaf7691b58e92860dcba72b88a10e0/1040g2sg31jpitrre2ug05pib8md0u82v06tf4d8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/6b29fca3a8c72b06345ea25ba5b89e0a/1040g2sg31jpitrre2ue05pib8md0u82vnc90r08!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ef0e01a9385193461743ddd0adfb115b/1040g2sg31jpitrre2ufg5pib8md0u82vjnabh3g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/729bc1b893545d81bafd0c6c87787054/notes_pre_post/1040g3k031jpitrka32205pib8md0u82vd9jtv20!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/68708c38000000002201c1e5-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:38.944Z"
+    },
+    {
+      "id": "cdou-6820937b00000000210048f5",
+      "brandId": "cdou",
+      "sourceId": "6820937b00000000210048f5",
+      "title": "Nautical Summer Co-ord",
+      "titleOrigin": "generated",
+      "sourceTitle": "欧阳娜娜清新同款｜航海套装",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6820937b00000000210048f5",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "₍ ˃ ᵕ˂₎ ➹ ♡ 谢谢 @欧阳娜娜Nana 穿着 CDOU “航海系列” 套装，诠释清新明媚的夏日造型🩵🩵🩵\n\t\n#CDOU #cdou #欧阳娜娜 #欧阳娜娜同款 #欧阳娜娜私服 #欧阳娜娜穿搭 #明星同款",
+      "price": 890,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/d539219e65ef4b7cec4bb769ff906a36/1040g00831i047h897a0g5pib8md0u82vj6gr9j8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6820937b00000000210048f5-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/9caf40952ccbfd1949e8cb061b0caba0/notes_pre_post/1040g3k031hbg7hm93q005pib8md0u82vfo1jhb0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6820937b00000000210048f5-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/dc2587805bf7607c7cdcc00d59d8abc3/notes_pre_post/1040g3k031hbg7hm93q0g5pib8md0u82vhckvbjo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6820937b00000000210048f5-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/bae837bcd2a49029c33500381307540b/1040g00831i047h897a105pib8md0u82v76p515g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/6820937b00000000210048f5-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:41.025Z"
+    },
+    {
+      "id": "cdou-680dc167000000001b025ee8",
+      "brandId": "cdou",
+      "sourceId": "680dc167000000001b025ee8",
+      "title": "Breezy Nautical Stripe Cardigan",
+      "titleOrigin": "generated",
+      "sourceTitle": "Drop 5 ｜白色牛仔航海系列",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/680dc167000000001b025ee8",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU Drop 5 ｜白色牛仔航海系列 今晚直播开售\n\t\n「超薄凉感的条纹针织开衫」\n是我们为变化准备的“备用计划”：\n包里轻巧一叠，在冷气房、在夜晚的海边、\n在临时决定停下来的地方披上，\n像带了一块帆布，挡住多余的风。\n经典的红白和蓝白配色，自带复古航海氛围。\n\t\n#航海系穿搭 #CDOU #cdou #条纹控 #条纹衫 #空调被 #夏天开衫 #夏天开衫薄 #遮阳 #海滩穿搭 #度假风 #度假穿搭 #海边拍照 #海边日落 #防晒 #白色牛仔裤 #白色系搭配 #简约穿搭 #上衣显瘦 #今日分享 #如果你也喜欢 #白色直筒裤",
+      "price": 490,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/35fb53214ad79db0cebba951fb12416a/1040g00831i047h897a005pib8md0u82vrvfcmio!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680dc167000000001b025ee8-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/b335eea408af99dacd8521fb0b9c21df/1040g2sg31gp3nofcjs9g5pib8md0u82v76bro60!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680dc167000000001b025ee8-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/816e88f9c6367ec17c9e53b32454606d/1040g2sg31gp3nofcjsa05pib8md0u82v9ii8blo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680dc167000000001b025ee8-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/469bff633da964f5f8a92b26da1c29c8/1040g2sg31gp3nofcjsb05pib8md0u82vqaaa6ag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680dc167000000001b025ee8-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/2e2d52e9620f3cf052ccbb8f421c0362/1040g2sg31gp3nofcjsbg5pib8md0u82vdf7qnqg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680dc167000000001b025ee8-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:42.692Z"
+    },
+    {
+      "id": "cdou-680b96d9000000001d0142dd",
+      "brandId": "cdou",
+      "sourceId": "680b96d9000000001d0142dd",
+      "title": "Commute Black Relaxed Trousers",
+      "titleOrigin": "generated",
+      "sourceTitle": "迷你系列｜不过时的通勤黑",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/680b96d9000000001d0142dd",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "⏰4月27日 18:00\n“清爽贵气的夏日牛仔”直播讲解\n我们不见不散！\n\t\n-\n\t\n这个夏天除了“白色牛仔航海系列”以外，CDOU还带来了“不过时的通勤黑”迷你系列。\n\t\n由经典裤型：A3锥型裤、A6直筒裤、A9复古喇叭裤、A9 9分复古喇叭裤、A8窄款锥型裤、S5中裤，6款版型组成。\n\t\n通勤黑的水洗整体偏深黑，在骨位处有轻微的泛白水洗。多次洗涤后会有轻微的骨位落色，形成专属于你的生活痕迹，是当代人的轻松“微养牛”。\n\t\n希望不同身型的你可以在这个mini系列里找到一条适合自己的、不过时的通勤黑色裤型。\n\t\n#cdou #CDOU上新 #CDOU #低调的高级感 #宽松牛仔裤 #修身牛仔裤 #百搭牛仔裤 #黑色牛仔裤 #白色牛仔裤 #牛仔短裤 #时髦单品 #夏天裤子 #通勤穿搭 #黑白色系搭配 #经典色系永不过时",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/d9447a62c0d0737adc5754a6e0bcc008/1040g00831gn0d1s6ju005pib8md0u82vuiq0tho!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/dc1c7c949743ada5281de4d20e99b151/1040g00831gn0d1s6ju105pib8md0u82ve94ii40!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/643fed98b89eb2f48cc303b7da644d31/1040g00831gn0d1s6ju0g5pib8md0u82v7n218q0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/509d4daf91a54c22761f562b8c2763d4/1040g00831gn0d1s6ju1g5pib8md0u82vams8n20!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/056806fb4eb5a12a5a4a860f65c8c998/1040g00831gn0d1s6ju205pib8md0u82vgbl4nvg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/281c635ac1d002f4b2f8f810616dd517/1040g00831gn0d1s6ju2g5pib8md0u82vrils4h8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/e40ff6ac64a8dfaa00d059a2ca1feaf7/1040g00831gn0d1s6ju305pib8md0u82v4nuemcg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/e6cb736738962450ba41658bd4c28e14/1040g00831gn0d1s6ju3g5pib8md0u82v9bstlu8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/64030f3a25d2e4d6d5f8e9a517adce5d/1040g00831gn0d1s6ju405pib8md0u82vlu2d060!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-09.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4eff38640bda6d6f23f6aa19b6fabf22/1040g00831gn0d1s6ju4g5pib8md0u82v6qkdvi0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/680b96d9000000001d0142dd-10.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:44.689Z"
+    },
+    {
+      "id": "cdou-67f73922000000001d017b6d",
+      "brandId": "cdou",
+      "sourceId": "67f73922000000001d017b6d",
+      "title": "Iris Western Studded Belt",
+      "titleOrigin": "generated",
+      "sourceTitle": "狂放夏日｜鸢尾花摩登西部铆钉皮带",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/67f73922000000001d017b6d",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "鸢尾雕花摩登西部铆钉皮带\n\t\n·与刷蜡牛仔下装的西部风格相匹配，我们也打造了一款鲜明西部风格的雕花皮带单品。\n\t\n·以象征自由的鸢尾花作为精神图腾，流线异型金属搭扣上点缀着特别定制的鸢尾花雕花细节；光泽感的黑色皮革上，则饰有凸起、整齐排列的金属铆钉。\n\t\n·日常穿搭中，亮眼却不显夸张的视觉效果环绕于腰间，突显着狂野不羁、随性酒脱的着装氛围，也将为穿搭带来更为丰富的意趣层次。\n\t\n#CDOU #春季穿搭 #腰带分享 #时尚单品",
+      "price": 390,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7634a6523db2a045a6f28b86ee32bc4a/1040g00831g33upj6g2005pib8md0u82vljmsq6o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/bc93cdb1156777d6ba58e1f27cfe58db/1040g00831g33upj6g20g5pib8md0u82vnv730a8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/95d915ed28c8c0a7a3115b05c50d02bc/1040g00831g33upj6g2105pib8md0u82vhdu1u9o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4200fb8cfc651ff302d6700ae0fc00f3/1040g00831g33upj6g21g5pib8md0u82veskmbeo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ab3af7167871089b62de62168448a7e4/1040g00831g33upj6g2205pib8md0u82vqi2dn28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7a7268c1955e256bd8c6d0c1bdacc648/1040g00831g33upj6g22g5pib8md0u82vq1p5uug!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67f73922000000001d017b6d-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:46.796Z"
+    },
+    {
+      "id": "cdou-67e529af000000001d0185ed",
+      "brandId": "cdou",
+      "sourceId": "67e529af000000001d0185ed",
+      "title": "A6 Waxed Carpenter Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A6｜自带不羁气质 释放个性 张弛有度",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/67e529af000000001d0185ed",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "摩登西部刷蜡牛仔系列 ｜ A6 伐木裤\n\t\n· 作为本季的全新版型，A6 伐木裤基于 A7 宽松阔腿直筒版型而打造，在剪裁尺度上稍加收敛、略显合身。\n\t\n· 微调之后，整体视觉效果干练利落，阔感牛仔的洒脱造型感和修饰腿型的特性得以保留，也更加适用于日常通勤场景。\n\t\n· “伐木工裤”风格的膝盖双层贴片细节和四周缀饰的金属撞钉，诠释出西部风格的狂野调性，洋溢着以摇滚为灵感的复古意味。\n\t\n· 本季的刷蜡涂层牛仔布，模拟了皮革的色光与质感，更显硬朗和挺括，并最大限度地保留了牛仔面料的弹性与舒适度，面料厚度与普通常见牛仔裤相似，适合春夏秋着用。\n\t\n· 这款裤装含短款、标准版、⻓款三种裤⻓款式，可供不同身高的人群选择。\n\t\n#CDOU #直筒牛仔裤 #显高显廋显腿长 #黑色裤子 #牛仔裤推荐 #裤子设计细节 #质感穿搭法则 #在自己穿搭中加入一点态度",
+      "price": 790,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/18ec466a8fda67d60e1b6d56472ca89e/1040g2sg31fhfil6ig6705pib8md0u82vb61j4jo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67e529af000000001d0185ed-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/b39185bec5b28dc3f92bb9c300d0ac16/1040g2sg31fhfil6ig67g5pib8md0u82v5mbmhag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67e529af000000001d0185ed-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/6f5507a6c4c674da44555541212e68d2/1040g2sg31fhfil6ig6805pib8md0u82vmjq6pq0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67e529af000000001d0185ed-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/0f0040ec5674922ee8932b871fa6eecb/1040g2sg31fhfil6ig68g5pib8md0u82visr499g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67e529af000000001d0185ed-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": [
+        {
+          "name": "裤长",
+          "values": [
+            "短款",
+            "标准版",
+            "长款"
+          ],
+          "origin": "source_description"
+        }
+      ],
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:49.147Z"
+    },
+    {
+      "id": "cdou-67dec804000000001d01a0f5",
+      "brandId": "cdou",
+      "sourceId": "67dec804000000001d01a0f5",
+      "title": "A9 Waxed Vintage Flare Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A9 ｜ A2衍生款 王牌新版型 甄选刷蜡面料",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/67dec804000000001d01a0f5",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "本季由A2版型衍生出的A9王牌版型，全新登场。\n\t\n· 与 A4 相比，同为上宽下窄的喇叭廓形，A9 在腰臀部位的剪裁更为修身，沿用了A2 恰到好处的腰臀比设计，能更好地修饰胯部线条，凸显身体的自然曲线美。\n\t\n· 喇叭裤管带来的丰满廓形放大了视觉张力，合适日常的喇叭尺寸又不会过分夸张，整体外观散发出浓郁的复古韵味。\n\t\n· 复古的前插口袋设计，有着“后袋”前置的视觉效果，点缀以金属铆钉，兼具实用性与造型感。\n\t\n· 弹力刷蜡涂层牛仔布，模拟了皮革的色光与质感，更显硬朗和挺括，并最大限度地保留了牛仔面料的透气与舒适，面料厚度与普通正常牛仔裤相似，适合春夏秋着用。\n\t\n· 这款裤装含短款、标准版、⻓款三种裤⻓款式，可供不同身高的人群选择。\n\t\n· 另外我们还从A9衍生出了同样极具造型感的A9（9）中裤，露出小腿的版型设计，既可以展示靴子，也可以夏日搭配凉鞋清爽舒适。\n\t\n﻿#CDOU﻿ ﻿#牛仔裤﻿ ﻿#个性化时尚﻿ ﻿#复古牛仔裤﻿ ﻿#西部牛仔风格﻿ ﻿#西部牛仔风﻿",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/f91c32677867a6a334b99fa8db98d221/1040g00831fb88n8o74005pib8md0u82v693p5b8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/e2863b0cb1dd655e39f626f616dbc045/1040g2sg31fb6vis36o8g5pib8md0u82v3j6bth8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4a84f57b7b3570dac1c3a3cea4389b36/1040g2sg31fb6vis36o905pib8md0u82vmga5cj0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/6364e7e95ecada81d90c583661500f89/1040g2sg31fb6vis36o9g5pib8md0u82vb2ove98!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ddb00e6b7936cb915ba4053c25b499f7/1040g2sg31fb6vis36oa05pib8md0u82vjdodo28!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/a9c41b3d7097aaa07acd0ae2b6584072/1040g2sg31fb6vis36oag5pib8md0u82vdmrpgq0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67dec804000000001d01a0f5-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": [
+        {
+          "name": "裤长",
+          "values": [
+            "短款",
+            "标准版",
+            "长款"
+          ],
+          "origin": "source_description"
+        }
+      ],
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:51.140Z"
+    },
+    {
+      "id": "cdou-67d94246000000001e002766",
+      "brandId": "cdou",
+      "sourceId": "67d94246000000001e002766",
+      "title": "Western Leather-Lustre Denim",
+      "titleOrigin": "generated",
+      "sourceTitle": "模拟皮革质感的刷蜡牛仔",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/67d94246000000001e002766",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "「摩登西部：\n狂野自由的现代西部风格」\n这⼀季，我们参考了兴起于上世纪60年代的美式公路文化以及时下正盛的 Vintage 复古服饰潮流，将美式西部装束的经典元素融于时髦的现代廓形剪裁，重新构思属于当代都市女性的西部风格。\n一望无际的荒原、破旧的老木屋、轰鸣疾驰的机车、鼓噪的朋克摇滚……想象着在夕阳下狂飙的公路骑士，我们用这个全新系列来放大那种随性不羁的着装态度，唤醒与自由、大胆和激情有关的日常灵感。\n·\n「皮感牛仔：\n皮革与单宁布的大胆重释」\n甄选优质棉料，通过独特刷蜡⼯艺，赋予⽜仔布层次分明的⽪感光泽，既有⽪⾰的⽴体挺括，⼜保持⽜仔的舒适透⽓。⾊泽在光影变换间流露出刚柔并济的美感。\n·\n「两款面料：\n满足不同喜好，应对多元场合」\n除了摩登西部系列的模拟皮感牛仔面料，我们也为这一组版型准备了适合通勤、更日常、更经典的「CDOU 深黑水洗通勤系列 」面料。\n这一组水洗色以经典的深黑色为主，搭配骨位的轻微泛白和金属铆钉。经典简约的同时，赋予裤装表面更多的层次感。在夏日，简单地搭配休闲背心或者T恤，都能营造出随性、有品质感的日常造型。\n﻿#CDOU﻿  ﻿#CDOU上新﻿  ﻿#摩登西部系列﻿  ﻿#刷蜡牛仔裤﻿﻿",
+      "price": 690,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7a62d7da78a76a786c3ee50cf60c13e9/1040g00831f576na9ma205pib8md0u82vd03q0q8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/28f825b048db3cf02268e0988f0313d1/1040g00831f576na9ma2g5pib8md0u82v7e0prd8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/36629439b4831442848bb3a940abc79c/1040g00831f576na9ma305pib8md0u82v2fdrie0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/2e7875845b8797004d8064a2c28ae90f/1040g00831f576na9ma3g5pib8md0u82vh5f2gf0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/593e976bcc2fd9fad8b077020d7202a1/1040g00831f576na9ma405pib8md0u82v6o727g8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/c48479c830ad787260e0e8dc0017d4fb/1040g00831f576na9ma505pib8md0u82voissn68!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-06.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/375b3fae23e794069085ab09606c303f/1040g00831f576na9ma605pib8md0u82vjgrej30!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-07.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/93ffa739c0b82a1cca32a14c9f63f7a9/1040g00831f576na9ma5g5pib8md0u82vpr82tr0!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-08.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/14385b0a09519ac9311a94385618a95d/1040g00831f5rijokm62g5pib8md0u82v3bots8g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-09.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/33e1ba5fc531b96b789ae9576ebfcf35/1040g00831f5rijokm6205pib8md0u82vgq2lhbo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-10.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/17759efd97b9952c986d398b0199ba8b/1040g00831f576na9ma6g5pib8md0u82vdok4ogo!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-11.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/4ac028b48677a100f86b5a23f7800ae1/1040g00831f5rijokm6305pib8md0u82viktb02g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-12.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/7e5fe66f0207df1e44f190757a700fff/1040g00831f5rijokm60g5pib8md0u82v06hnrhg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-13.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/ade7de7b6263956f4d5ca221bed32057/1040g00831f5rijokm6105pib8md0u82vhgq8gco!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-14.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/41d05c6549525f96c3b3e477e5e9edd2/1040g00831f5rijokm61g5pib8md0u82vij2on30!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/67d94246000000001e002766-15.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:52.976Z"
+    },
+    {
+      "id": "cdou-677b5fc1000000001a01ef2c",
+      "brandId": "cdou",
+      "sourceId": "677b5fc1000000001a01ef2c",
+      "title": "A7 Blue Wide-Leg Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "CDOU - A7 柔美粉调",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/677b5fc1000000001a01ef2c",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "品牌/ CDOU\n制片/ Siyan Chen\n制作助理/ Ruochen Mei\n摄影师/ Mauro Maglione\n造型师/ Roberta Console\n造型助理/ Margherita Mazzoletti\n妆发/ Greta Ceccotti\n模特 / Elisa\n\t\n#CDOU #率性漫步都市 #每天一个穿搭灵感 #时尚穿搭灵感 #提升时尚指数 #时髦",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/97735526a33f13a63d439281bc2394a9/1040g00831ca55m190u105pib8md0u82vci77pro!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/677b5fc1000000001a01ef2c-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031429/77f0a9e58dd82032210b0b8e02c96b22/1040g00831ca55m190u1g5pib8md0u82v2nigen8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/677b5fc1000000001a01ef2c-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:29:55.263Z"
+    },
+    {
+      "id": "cdou-676e40730000000013003be0",
+      "brandId": "cdou",
+      "sourceId": "676e40730000000013003be0",
+      "title": "Nineties Washed Charcoal Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "Drop 3 ｜90’s 怀旧褪色黑",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/676e40730000000013003be0",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "CDOU - Drop 3 怀旧褪色黑系列产品现已开启预览\n\t\n-\n“甄选 FreeCross™ 专利四面弹面料”\n\t\n我们为“Drop 3 - 怀旧褪色黑系列”的 A1、A2、A5 裤型特别选用了 FreeCross™ 专利四面弹面料。这一面料通过将氨纶巧妙地加入经纱，使牛仔布实现了真正的四面弹力效果。既保留了复古牛仔特有的肌理感，又赋予了穿着时的极致舒适体验。更重要的是，它还能呈现出传统无弹面料才有的经典洗水质感。时髦与舒适同等重要！\n\t\n-\n\t\n“怀旧褪色黑，重塑经典的冬日黑牛”\n\t\n作为衣柜里永不过时的基础单品，一条经典的黑色牛仔还能有什么新花样？答案可能是水洗工艺。作为独属于牛仔面料的视觉“魔法”，不同程度的水洗，能带来色调、纹理和型态上的丰富变化，赋予其独有质感。\n\t\n-\n\t\n“砂洗工艺，塑造细腻质感”\n\t\n继原色经典与冰川蓝的清冽之美之后，我们为「CDOU」牛仔家族解锁全新「皮肤」——怀旧褪色黑。经过精准把控的砂洗工艺，布面肌理得以保留，同时骨位与关节处呈现出自然的褪色泛白效果，赋予牛仔一种历经时光洗礼的做旧质感。朦胧霜白的绒毛浮于布面之上，带来柔和而高级的触感。\n\t\n-\n\t\n“酷感与优雅的完美平衡”\n\t\n自带复古韵味的水洗黑牛，雅致的炭黑色度削弱了传统黑色的硬朗感，却保留了黑色单品特有的酷感与百搭属性。无论是深色系大衣的沉稳搭配，还是浅色毛衣的温暖组合，这条牛仔裤都能在搭配中扮演调和与提升的角色。优雅与知性兼具，成为秋冬季节不可或缺的经典之选。\n\t\n-\n\t\n“百搭之选，永不过时”\n\t\n怀旧褪色黑牛不仅能满足冬季叠穿的层次感需求，更是日常生活中安全感十足的单品。它轻松融入各种风格与场合，既低调从容，又足够经得起品味与时间的检验。\n\t\n#CDOU  #cdou  #简约大气穿搭 #冬天穿搭 #复古牛仔裤",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031358/f0b4a3a431c65beed9bfff9dc61eda06/1040g00831btbiv50gk005pib8md0u82vfoau6ug!nc_n_webp_mw_1",
+          "localPath": "/assets/brands/cdou/676e40730000000013003be0-01.webp",
+          "sourceWidth": "1440",
+          "sourceHeight": "1920"
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:30:49.637Z"
+    },
+    {
+      "id": "cdou-675e5bf4000000000600d3aa",
+      "brandId": "cdou",
+      "sourceId": "675e5bf4000000000600d3aa",
+      "title": "CDOU · A2 弹力合身直筒牛仔裤 纯净冰川蓝",
+      "titleOrigin": "source",
+      "sourceTitle": "Drop 2 ｜ 80‘s 纯净冰川蓝",
+      "sourceUrl": "https://www.xiaohongshu.com/pc/goods/675d44395677c90001d9ecc9",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "noteUrl": "https://www.xiaohongshu.com/explore/675e5bf4000000000600d3aa",
+      "price": 590.0,
+      "currency": "CNY",
+      "priceOrigin": "source",
+      "priceKind": "displayed_retail",
+      "conditionalPrices": [
+        {
+          "price": 580.0,
+          "currency": "CNY",
+          "condition": "Membership price displayed on product detail page"
+        }
+      ],
+      "images": [
+        {
+          "sourceUrl": "https://mall-i10.xhscdn.com/arkgoods/1040g0o031bcnkqd0g4005pib8md0u82vp0mjf20?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "localPath": "/assets/brands/cdou/675e5bf4000000000600d3aa-01.webp",
+          "sourceWidth": 1080,
+          "sourceHeight": 1440
+        },
+        {
+          "sourceUrl": "https://mall-i10.xhscdn.com/arkgoods/1040g0o031bcnkqfg6m0g5pib8md0u82vqvanns0?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "localPath": "/assets/brands/cdou/675e5bf4000000000600d3aa-02.webp",
+          "sourceWidth": 1080,
+          "sourceHeight": 1440
+        },
+        {
+          "sourceUrl": "https://mall-i10.xhscdn.com/arkgoods/1040g0o031bcnkqga04005pib8md0u82v6fs86rg?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "localPath": "/assets/brands/cdou/675e5bf4000000000600d3aa-03.webp",
+          "sourceWidth": 1080,
+          "sourceHeight": 1440
+        },
+        {
+          "sourceUrl": "https://mall-i10.xhscdn.com/arkgoods/1040g0o031bcnkqdoni005pib8md0u82vesk3rn0?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "localPath": "/assets/brands/cdou/675e5bf4000000000600d3aa-04.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://mall-i10.xhscdn.com/arkgoods/1040g0o031bcnkqh17i005pib8md0u82vg6o7gl8?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "localPath": "/assets/brands/cdou/675e5bf4000000000600d3aa-05.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": [
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "S(腰围 65.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "M(腰围 69.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "L(腰围 73.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "XL(腰围 77.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "S(腰围 65.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "M(腰围 69.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "L(腰围 73.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "XL(腰围 77.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "S(腰围 65.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "M(腰围 69.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "L(腰围 73.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        },
+        {
+          "sku": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "XL(腰围 77.5)"
+          },
+          "selectable": true,
+          "price": 590,
+          "currency": "CNY",
+          "priceKind": "displayed_retail",
+          "inventoryQuantity": null
+        }
+      ],
+      "options": [
+        {
+          "name": "颜色分类",
+          "values": [
+            "蓝色短款（现货）",
+            "蓝色标准款（现货）",
+            "蓝色长款（现货）"
+          ]
+        },
+        {
+          "name": "尺码",
+          "values": [
+            "S(腰围 65.5)",
+            "M(腰围 69.5)",
+            "L(腰围 73.5)",
+            "XL(腰围 77.5)"
+          ]
+        }
+      ],
+      "isGenerated": false,
+      "recordType": "source_product",
+      "productUrl": "https://www.xiaohongshu.com/pc/goods/675d44395677c90001d9ecc9",
+      "productLinkStatus": "followed_and_captured",
+      "inspectedAt": "2026-12-03T06:30:55.258Z"
+    },
+    {
+      "id": "cdou-66d67f52000000001d019605",
+      "brandId": "cdou",
+      "sourceId": "66d67f52000000001d019605",
+      "title": "A4 Raw Wide Flare Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A4 宽松阔腿喇叭裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/66d67f52000000001d019605",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "Drop 1 上线日期 - 2024年9月20日\n\t\nCDOU，成立于2024年。\n\t\n我们观察专注的人们，从他们的生活和工作状态中汲取灵感，制作能够在专注或休闲时提供支持与舒适的物品。 \"CDOU\" 的名字源于圆形图案，人们在专注时仿佛进入聚焦于 \"O\" 的状态，和谐简单，随性为圆。\n\t\n原色是牛仔布的初始状态，因其开创性的历史意义而成为经典面料之一 。 同时，原色牛仔裤因其百搭、实穿和低调等特点，成为了许多人在专注时的优选。CDOU - Drop 1以不褪色的原色牛仔布为核心面料，结合四款舒适且修饰身形的牛仔裤版型，通过简单而经典的产品，开启CDOU的新篇章。\n\t\n· 甄选 OEKO-TEX Standard 100 国际检测认证面料，安全健康。\n\t\n#CDOU #日常穿搭 #百搭款 #日常生活里的快乐瞬间",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/f6007615553c86d2c8ca1861c0710181/1040g00831794u3kkka605pib8md0u82vqehlrtg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67f52000000001d019605-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/4ee9736aa86a5c968e17eaed810af261/1040g00831794u3kkka6g5pib8md0u82v49l4hio!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67f52000000001d019605-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/419a3fe837e597f67bd85b3511e9d426/1040g2sg317hg5lvjk4005pib8md0u82vndju250!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67f52000000001d019605-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:30:58.398Z"
+    },
+    {
+      "id": "cdou-66d67ed2000000001d018aa6",
+      "brandId": "cdou",
+      "sourceId": "66d67ed2000000001d018aa6",
+      "title": "A3 Raw Relaxed Wide-Leg Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A3 宽松休闲阔腿裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/66d67ed2000000001d018aa6",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "Drop 1 上线日期 - 2024年9月20日\n\t\nCDOU，成立于2024年。\n\t\n我们观察专注的人们，从他们的生活和工作状态中汲取灵感，制作能够在专注或休闲时提供支持与舒适的物品。 \"CDOU\" 的名字源于圆形图案，人们在专注时仿佛进入聚焦于 \"O\" 的状态，和谐简单，随性为圆。\n\t\n原色是牛仔布的初始状态，因其开创性的历史意义而成为经典面料之一 。 同时，原色牛仔裤因其百搭、实穿和低调等特点，成为了许多人在专注时的优选。CDOU - Drop 1以不褪色的原色牛仔布为核心面料，结合四款舒适且修饰身形的牛仔裤版型，通过简单而经典的产品，开启CDOU的新篇章。\n\t\n· 甄选 OEKO-TEX Standard 100 国际检测认证面料，安全健康。\n\t\n#CDOU #百搭款 #日常穿搭 #日常生活里的快乐瞬间",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/9b47a2b0c4b4e34db7bc64a586180cda/1040g00831794u3kkka4g5pib8md0u82v0ovktog!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67ed2000000001d018aa6-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/f85ca9e5ff08b1f9314ac47db0a17df0/1040g00831794u3kkka505pib8md0u82v2tdro8o!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67ed2000000001d018aa6-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031430/4d5b515e0ec3c61b421026598a190d37/1040g2sg317hg5lvjk40g5pib8md0u82va986q3g!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67ed2000000001d018aa6-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:31:01.546Z"
+    },
+    {
+      "id": "cdou-66d67e1f000000001d03805a",
+      "brandId": "cdou",
+      "sourceId": "66d67e1f000000001d03805a",
+      "title": "A1 Raw Stretch Flare Jeans",
+      "titleOrigin": "generated",
+      "sourceTitle": "A1 弹力紧身喇叭裤",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/66d67e1f000000001d03805a",
+      "collectionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "sourceDescription": "Drop 1 上线日期 - 2024年9月20日\n\t\nCDOU，成立于2024年。\n\t\n我们观察专注的人们，从他们的生活和工作状态中汲取灵感，制作能够在专注或休闲时提供支持与舒适的物品。 \"CDOU\" 的名字源于圆形图案，人们在专注时仿佛进入聚焦于 \"O\" 的状态，和谐简单，随性为圆。\n\t\n原色是牛仔布的初始状态，因其开创性的历史意义而成为经典面料之一 。 同时，原色牛仔裤因其百搭、实穿和低调等特点，成为了许多人在专注时的优选。CDOU - Drop 1以不褪色的原色牛仔布为核心面料，结合四款舒适且修饰身形的牛仔裤版型，通过简单而经典的产品，开启CDOU的新篇章。\n\t\n· 甄选 OEKO-TEX Standard 100 国际检测认证面料，安全健康。\n\t\n#CDOU #日常穿搭 #百搭款 #日常生活里的快乐瞬间",
+      "price": 590,
+      "currency": "CNY",
+      "priceOrigin": "generated",
+      "images": [
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031431/71f0cc873d1230315f324e442f7988fa/1040g00831794u3kkka1g5pib8md0u82ven5nkpg!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67e1f000000001d03805a-01.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031431/4fb0330ecddb7d383cdebc9e682742f2/1040g00831794u3kkka205pib8md0u82v8f1n6p8!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67e1f000000001d03805a-02.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        },
+        {
+          "sourceUrl": "https://sns-webpic-qc.xhscdn.com/202612031431/4efacdd0c5358b3c8cf8a0b22bd7121f/1040g00831794u3kkka2g5pib8md0u82vu66q8ag!nd_dft_wlteh_webp_3",
+          "localPath": "/assets/brands/cdou/66d67e1f000000001d03805a-03.webp",
+          "sourceWidth": 0,
+          "sourceHeight": 0
+        }
+      ],
+      "sku": null,
+      "options": null,
+      "isGenerated": true,
+      "recordType": "editorial_product_concept",
+      "productUrl": null,
+      "productLinkStatus": "not_exposed_in_web_note",
+      "generationReason": "No purchasable product link exposed in the inspected web note; title and CNY demo price generated at user request.",
+      "inspectedAt": "2026-12-03T06:31:05.725Z"
+    }
+  ],
+  "notes": [
+    "Official website prices are USD as confirmed in the browser market selector and product display.",
+    "Editorial concept names and CNY prices are generated demo values, not verified merchandise or offers.",
+    "No app-only purchase links, inventories or SKUs have been inferred. Missing sku/options are null."
+  ]
+}

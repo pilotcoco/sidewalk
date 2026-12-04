@@ -1,0 +1,50 @@
+[
+  {
+    "id": "butcher",
+    "src": "/assets/hero-houses/butcher.webp",
+    "alt": "",
+    "width": 720,
+    "height": 947,
+    "roofTop": 6.546990496304119
+  },
+  {
+    "id": "stationery",
+    "src": "/assets/hero-houses/stationery.webp",
+    "alt": "",
+    "width": 896,
+    "height": 947,
+    "roofTop": 17.423442449841605
+  },
+  {
+    "id": "boutique",
+    "src": "/assets/hero-houses/boutique.webp",
+    "alt": "",
+    "width": 799,
+    "height": 947,
+    "roofTop": 0.42238648363252373
+  },
+  {
+    "id": "gift",
+    "src": "/assets/hero-houses/gift.webp",
+    "alt": "",
+    "width": 762,
+    "height": 947,
+    "roofTop": 0.7391763463569165
+  },
+  {
+    "id": "bookstore",
+    "src": "/assets/hero-houses/bookstore.webp",
+    "alt": "",
+    "width": 802,
+    "height": 947,
+    "roofTop": 1.3727560718057021
+  },
+  {
+    "id": "cafe",
+    "src": "/assets/hero-houses/cafe.webp",
+    "alt": "",
+    "width": 898,
+    "height": 947,
+    "roofTop": 14.255543822597676
+  }
+]

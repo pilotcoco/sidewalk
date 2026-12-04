@@ -1,0 +1,297 @@
+{
+  "initialCounts": "",
+  "cardBefore": {
+    "height": 355.6015625,
+    "width": 317.6015625
+  },
+  "beforeAdd": {
+    "card": {
+      "bottom": 562.796875,
+      "height": 355.6015625,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 207.1953125,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 207.1953125
+    },
+    "url": "http://127.0.0.1:5173/",
+    "y": 1979
+  },
+  "afterAdd": {
+    "bag": "Bag (1)",
+    "card": {
+      "bottom": 519.796875,
+      "height": 355.6015625,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 164.1953125,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 164.1953125
+    },
+    "drawerOpen": false,
+    "url": "http://127.0.0.1:5173/",
+    "y": 2022
+  },
+  "stableBeforeAdd": {
+    "cardHeight": 355.6015625,
+    "y": 2022
+  },
+  "stableAfterAdd": {
+    "bag": "Bag (2)",
+    "cardHeight": 355.6015625,
+    "drawerOpen": false,
+    "y": 2022
+  },
+  "drawerInitial": {
+    "rootOverflow": "hidden",
+    "subtotal": "Subtotal$190",
+    "width": 1440,
+    "y": 1626.5
+  },
+  "beforeNativeDrawer": {
+    "width": 1440,
+    "y": 1626.5
+  },
+  "afterNativeDrawer": {
+    "subtotal": "Subtotal$190",
+    "width": 1440,
+    "y": 1626.5
+  },
+  "drawerFocusRestore": {
+    "focus": "Bag (2)",
+    "open": false,
+    "y": 1626.5
+  },
+  "afterRefresh": [
+    "Wishlist (1)",
+    "Account",
+    "Bag (2)"
+  ],
+  "horizontalKeyboard": {
+    "active": "Ink green",
+    "card": "store-03-product-001",
+    "progress": "01 / 06",
+    "rect": {
+      "bottom": 484.390625,
+      "height": 27,
+      "left": 215.59375,
+      "right": 242.59375,
+      "top": 457.390625,
+      "width": 27,
+      "x": 215.59375,
+      "y": 457.390625
+    },
+    "scrollLeft": 0,
+    "viewport": {
+      "bottom": 641.5859375,
+      "height": 443.9921875,
+      "left": 201.59375,
+      "right": 1238.40625,
+      "top": 197.59375,
+      "width": 1036.8125,
+      "x": 201.59375,
+      "y": 197.59375
+    }
+  },
+  "crossStoreBag": "Bag (3)\n\nFORM & FOLD\n\nFolded cotton shirt\n\nSilver / M\n\n$190\n\n−\n+\nRemove\n\nBETWEEN REEDS\n\nWide-leg trousers\n\nInk green / M\n\n$155\n\n−\n+\nRemove\nSubtotal\n$345\n\nUSD · Checkout is unavailable in this demo.\n\nContinue exploring",
+  "layouts": [
+    {
+      "disabled": true,
+      "height": 432.828125,
+      "id": "store-02-product-001",
+      "panel": {
+        "bottom": 590.7265625,
+        "height": 193.390625,
+        "left": 201.59375,
+        "right": 523.859375,
+        "top": 397.3359375,
+        "width": 322.265625,
+        "x": 201.59375,
+        "y": 397.3359375
+      },
+      "visible": "visible",
+      "width": 322.265625
+    },
+    {
+      "disabled": true,
+      "height": 657.2734375,
+      "id": "store-04-product-001",
+      "panel": {
+        "bottom": 590.765625,
+        "height": 193.390625,
+        "left": 736.5859375,
+        "right": 1238.40625,
+        "top": 397.375,
+        "width": 501.8203125,
+        "x": 736.5859375,
+        "y": 397.375
+      },
+      "visible": "visible",
+      "width": 501.8203125
+    },
+    {
+      "disabled": true,
+      "height": 552.5,
+      "id": "store-05-product-001",
+      "panel": {
+        "bottom": 590.46875,
+        "height": 193.390625,
+        "left": 201.59375,
+        "right": 619.59375,
+        "top": 397.078125,
+        "width": 418,
+        "x": 201.59375,
+        "y": 397.078125
+      },
+      "parentClip": "none",
+      "parentTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "visible": "visible",
+      "width": 418
+    },
+    {
+      "disabled": true,
+      "height": 537.390625,
+      "id": "store-06-product-001",
+      "panel": {
+        "bottom": 590.796875,
+        "height": 193.390625,
+        "left": 253.4296875,
+        "right": 659.34375,
+        "top": 397.40625,
+        "width": 405.9140625,
+        "x": 253.4296875,
+        "y": 397.40625
+      },
+      "parentClip": "inset(0px 0px 0%)",
+      "parentTransform": "none",
+      "visible": "visible",
+      "width": 405.9140625
+    }
+  ],
+  "colorChange": {
+    "canAdd": false,
+    "selectedSizes": [],
+    "soldOut": [
+      "L"
+    ]
+  },
+  "desktop1280": {
+    "card": {
+      "bottom": 590.3984375,
+      "height": 317.203125,
+      "left": 179.1953125,
+      "right": 458.3984375,
+      "top": 273.1953125,
+      "width": 279.203125,
+      "x": 179.1953125,
+      "y": 273.1953125
+    },
+    "panel": {
+      "bottom": 552.3984375,
+      "height": 193.390625,
+      "left": 179.1953125,
+      "right": 458.3984375,
+      "top": 359.0078125,
+      "width": 279.203125,
+      "x": 179.1953125,
+      "y": 359.0078125
+    },
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  "drawer1280": {
+    "height": 900,
+    "right": 1280,
+    "width": 480
+  },
+  "focusTrap": {
+    "active": "Close Bag",
+    "insideDrawer": true
+  },
+  "desktop1920": {
+    "drawerWidth": 480,
+    "scrollWidth": 1920,
+    "width": 1920
+  },
+  "focusCycle": [
+    {
+      "inside": true,
+      "label": "A",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "A",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "Quantity",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "Increase quantity",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "BUTTON",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "BUTTON",
+      "open": true
+    },
+    {
+      "inside": true,
+      "label": "Close Bag",
+      "open": true
+    }
+  ],
+  "emptyFocus": {
+    "active": "Close Wishlist",
+    "inside": true,
+    "text": "Keep the pieces you love.Tap the heart on any piece to save it here.Continue exploring"
+  },
+  "cleanup": [
+    "Wishlist",
+    "Account",
+    "Bag (0)"
+  ],
+  "automated": {
+    "tests": 26,
+    "testFiles": 5,
+    "result": "TypeScript, Vitest and production build passed",
+    "mainJsKb": 520.57,
+    "buildAdvisory": "Vite reports the main chunk exceeds 500kB."
+  },
+  "reducedMotion": "Implemented; browser media emulation unavailable, so reduced-motion visual branch not browser-tested.",
+  "interactionAssessment": "The first automation sample moved 43px while navigation/focus was settling. A stable native pointer retest kept scrollY=2022 and card height=355.60px unchanged; no drawer opened automatically.",
+  "console": [
+    {
+      "level": "error",
+      "message": "React has detected a change in the order of Hooks called by %s. This will lead to bugs and errors if not fixed. For more information, read the Rules of Hooks: https://react.dev/link/rules-of-hooks\n\n   Previous render            Next render\n   ------------------------------------------------------\n%s   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n ContemporaryOriental 1. useRef                     useRef\n2. useRef                     useRef\n3. useLayoutEffect            useRef\n",
+      "timestamp": "2026-12-02T08:11:51.868Z",
+      "url": "http://127.0.0.1:5173/@vite/client"
+    },
+    {
+      "level": "error",
+      "message": "Error: Rendered more hooks than during the previous render.\n    at updateWorkInProgressHook (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:4513:12)\n    at updateCallback (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:5110:15)\n    at Object.useCallback (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:14505:12)\n    at exports.useCallback (http://127.0.0.1:5173/node_modules/.vite/deps/react-KD50BIoF.js?v=ac83f1c4:745:31)\n    at useHorizontalCollection (http://127.0.0.1:5173/src/features/storefronts/useHorizontalCollection.ts?t=1796199111830:105:9)\n    at ContemporaryOriental (http://127.0.0.1:5173/src/features/storefronts/ContemporaryOriental.tsx?t=1796199111830:13:15)\n    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:14132:12)\n    at renderWithHooks (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:4397:19)\n    at updateFunctionComponent (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:5768:16)\n    at beginWork (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4:6384:20)",
+      "timestamp": "2026-12-02T08:11:51.875Z",
+      "url": "http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=ac83f1c4"
+    },
+    {
+      "level": "warn",
+      "message": "%s\n\n%s\n An error occurred in the <ContemporaryOriental> component. Consider adding an error boundary to your tree to customize error handling behavior.\nVisit https://react.dev/link/error-boundaries to learn more about error boundaries.",
+      "timestamp": "2026-12-02T08:11:51.875Z",
+      "url": "http://127.0.0.1:5173/@vite/client"
+    }
+  ],
+  "consoleAssessment": "Three historical React Fast Refresh hook-order messages occurred at 08:11:51Z while adding a ref/callback to useHorizontalCollection. A full page reload followed; subsequent native-focus, SKU, persistence and drawer tests passed. These are retained historical development logs, not a reproduced production failure.",
+  "currentProductCardRevision": "compact-band-results.json",
+  "revisionNote": "Card geometry and hover behavior in this baseline record were superseded by the compact action-band revision."
+}

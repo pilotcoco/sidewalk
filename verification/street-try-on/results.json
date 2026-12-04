@@ -1,0 +1,146 @@
+{
+  "gridCheck": [
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-01"
+    },
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-02"
+    },
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-03"
+    },
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-04"
+    },
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-05"
+    },
+    {
+      "allSquare": true,
+      "columns": "448.805px 448.805px",
+      "entryAtEnd": true,
+      "entryCount": 1,
+      "noBordersOrFilters": true,
+      "products": 6,
+      "rowsAligned": true,
+      "store": "store-06"
+    }
+  ],
+  "tryOnCheck": {
+    "bag": "Bag (0)",
+    "heart": {
+      "animation": "try-on-heart",
+      "duration": "0.85s",
+      "transform": "matrix(1.27216, 0, 0, 1.27216, -12, -5.05943)"
+    },
+    "outfit": "Your avatar wearing Charcoal shorts, Ink Folded cotton shirt, Basic sneakers",
+    "url": "http://127.0.0.1:5174/"
+  },
+  "beforePlus": {
+    "bag": "Bag (0)",
+    "scrollY": 1981
+  },
+  "plusCheck": {
+    "bag": "Bag (1)",
+    "feedback": "Added to bag",
+    "outfit": "Your avatar wearing Charcoal shorts, Silver Folded cotton shirt, Basic sneakers",
+    "scrollY": 2016,
+    "url": "http://127.0.0.1:5174/"
+  },
+  "stableBeforePlus": {
+    "scrollY": 2016
+  },
+  "stablePlus": {
+    "bag": "Bag (2)",
+    "scrollY": 2016
+  },
+  "dressTryOn": {
+    "bag": "Bag (2)",
+    "heart": true,
+    "outfit": "Your avatar wearing Blue Gathered day dress, Basic sneakers"
+  },
+  "cardActionResults": [
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/form-and-fold",
+      "plus": 8,
+      "tryOn": 8
+    },
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/petal-frequency",
+      "plus": 8,
+      "tryOn": 8
+    },
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/between-reeds",
+      "plus": 8,
+      "tryOn": 8
+    },
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/still-room",
+      "plus": 8,
+      "tryOn": 8
+    },
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/cut-and-matter",
+      "plus": 8,
+      "tryOn": 8
+    },
+    {
+      "allOverlaysInside": true,
+      "cards": 8,
+      "path": "/stores/a-small-hem",
+      "plus": 8,
+      "tryOn": 8
+    }
+  ],
+  "cleanupCheck": {
+    "bag": "Bag (0)",
+    "outfit": "Your avatar wearing Blue Gathered day dress, Basic sneakers"
+  },
+  "consoleErrors": []
+}

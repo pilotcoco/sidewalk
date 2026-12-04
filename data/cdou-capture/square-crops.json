@@ -1,0 +1,1299 @@
+{
+  "aspectRatio": "1:1",
+  "method": "center-crop",
+  "generatedAt": "2026-12-03T08:25:31.037171+00:00",
+  "images": [
+    {
+      "localPath": "assets/brand/avatar.webp",
+      "originalLocalPath": "originals/assets/brand/avatar.webp",
+      "originalWidth": 540,
+      "originalHeight": 540,
+      "width": 540,
+      "height": 540,
+      "cropBox": [
+        0,
+        0,
+        540,
+        540
+      ],
+      "method": "already-square",
+      "originalSha256": "5c883a9298c4ca6ff534fb3700a96e3e87b375a4d2d4827fb17139c93775aa2d",
+      "croppedSha256": "5c883a9298c4ca6ff534fb3700a96e3e87b375a4d2d4827fb17139c93775aa2d"
+    },
+    {
+      "localPath": "assets/notes/678e0fa4000000001801e344/01.webp",
+      "originalLocalPath": "originals/assets/notes/678e0fa4000000001801e344/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "e2c5cb6828bfdd71f6c804306caed49b4868d3454691fd044aa4c404d93fa962",
+      "croppedSha256": "8a878d8920726efcde466c2e64fdf770a9936e82bb7efd9166c092449c6534a0"
+    },
+    {
+      "localPath": "assets/notes/678e0fa4000000001801e344/02.webp",
+      "originalLocalPath": "originals/assets/notes/678e0fa4000000001801e344/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "952ef55fda18b08e8d2b88438e548beac4d97bc2c5fcd39bbdb621401886b27a",
+      "croppedSha256": "387ece07d7144594539f1fc027b6fde4889665b4d0d56ebef9db3ff9167eab17"
+    },
+    {
+      "localPath": "assets/notes/678e0fa4000000001801e344/03.webp",
+      "originalLocalPath": "originals/assets/notes/678e0fa4000000001801e344/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "acf5a09902d2a6c2f60811383152eedc6c971f63064aca069e280a6f277f0916",
+      "croppedSha256": "a5e38cf1fe82d734c13c8c5dcb496be444298be58bc4cb11bca3a43da6f665f6"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/01.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "51a48ed066f63543d8ea11a5e97254e25057108bdcf3390a01682b77bfa3fe94",
+      "croppedSha256": "96d3f303007b52887bd915861d04472610ad10d9db8b7eaafbbe5ea78ff0a2a4"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/02.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "e4f2412dadafc40bee9b6a84578739711aa9364d1796828e3f80f6ba1ee7aad1",
+      "croppedSha256": "84c0629fe974b1f0eec2a130fcced9f1e2bab85f6ef05034d5963c9a4834615f"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/03.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "d0d93371f3a802f802b5253f5da3236b24834e249890cb25bb6c7329a68e99be",
+      "croppedSha256": "cbc78f8d337ba7408f0065afc79cab44646401cc831738624c6b00938d0ec2a2"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/04.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "6247ab8e14f39724d52e0bad8c13ae35eff6e6716d1cf9781926960b82ed5aaa",
+      "croppedSha256": "339caaf84007408cd741350dd0d884cbaa82ad5c986b18635d779661031ab4b7"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/05.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "be711fc413bda0fa3fd0ebfefc8c65313c570dc2b4cb63073e897365b8a8cded",
+      "croppedSha256": "14bf3480ee953c1e9d607aa32e0ceda8809414ce92d3e74a23b13a9fbd753e58"
+    },
+    {
+      "localPath": "assets/products/675d5402faaaf300017326cd/06.webp",
+      "originalLocalPath": "originals/assets/products/675d5402faaaf300017326cd/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "38d15d645a00d883fbf8151d4495a2dfa1f177cd616022017bf7163034520575",
+      "croppedSha256": "43cecd01202da9ee7e3927a4007d51046a0ad106d4e605647034fe07642a8830"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/01.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "b1e0b606b61a2765afe202e11bbdfa405f8d67c456b32ff1d9dd94148ded0358",
+      "croppedSha256": "a6219c9c94e99e69af4fcc6af28d6bd8663b55f1e6dca8ef02be0cb115a5985e"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/02.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "5649cd2179e9dd78fd77aaa690ede12eef775dc4288aae35de39012b4233de50",
+      "croppedSha256": "d4a8c2f4d0acfa8d6dda00b8424d05790ec27bd02a60d5b1a7b9370d3dfcb83d"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/03.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "2d5cf27383b1a99611695295a31f71646256ecf8a51e1594d173624228c695dc",
+      "croppedSha256": "cddecd228a3a1f6231b73fdaf5251d3d1250ab05e7f04207f26b898963ed35f1"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/04.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "b10f47cef5ff62d384d75ad4d4024c575333672cc7c26cb64627a10fe0b43170",
+      "croppedSha256": "e1fb5ffbac785f4a154d1847e9d6fc94f5a618bf167552f2a2fb51c4d9a2f788"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/05.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "80d2eb068df51ed50fc3c576f6b0dc038c7722e50a400da0035d09ea98803507",
+      "croppedSha256": "cd1faf6a3fe03fcdaa0837f810e7a70c4fccd81a2873571e4ac36ede8b625100"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/06.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "3d556fac492f75268f9b5f60b3792e17daa4d006775a386483e34cdee42b705b",
+      "croppedSha256": "04344c861c3f904e916dbf80eb3f36f5a9e4c3f4e490863e2be7c708c95aad65"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b55000000002c025c62/07.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b55000000002c025c62/07.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "4ca6a2b63d9039439733b18c5487663d3d29d97a2f5d39171411a2a005d8bbe3",
+      "croppedSha256": "3160ba0ddfa45135d6b8dadf78c036b89565b121269cf9c7ee6629164a59f1da"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/01.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "1f223760509c51f9ee0a90212f3d5a4f18ae6f2bf265fec35a911dc888a593bb",
+      "croppedSha256": "844c269d310e303147272553b8bcacaee125689f99c05fdc85a34b4fc54066c9"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/02.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "f6ec96b2fec7e19673503404bbf05295e3a449034724ad650ce17d426aa4a4a8",
+      "croppedSha256": "9e3eb105e4317245c7a5174d94822af1140bb855fcb3ba4bdc1f79721185ea7f"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/03.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "24af0a971440fc96d37ddd1bf76d20928cf3cb6c8b5c8aa1934f661e4ad4d086",
+      "croppedSha256": "350c101528967301350f411dabf8b7e83d2c9c32b222410888e81f351eeba485"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/04.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "719475b65efa1ea51ca65b6cacaae2bda0ac03ad71894d4b160ff4f059c146c8",
+      "croppedSha256": "d879e1db9b8c74ed440ad52ca4de714a7945ab6e6bb549bf3eabb50e229db417"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/05.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "8b158d0d597ecd3571e72617c94dbb545ff16fb7c04adc6bfa8e922a1f962908",
+      "croppedSha256": "bb1c4727ad879dc537d966c2a9388f6cdbc30d4fc3574ccade32308e8e9e50d7"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/06.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "24aea2e10c21f4bfe8fb97ba1e1ebe117dd00b4f4e4349d7ae730a5c042d40a8",
+      "croppedSha256": "07dfdc1ae980fd8b053d75b2cefd0cb302f2936c6661ae2b062ea11f733fcd9a"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/07.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/07.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "f9aef784bcdb7302c6dc647e9e08646737654d2135545746cee95d4713b9dc92",
+      "croppedSha256": "87dcdae1eb399b250a87015a6d6ca7e74c5eaca7fdae0f517706937145568f2e"
+    },
+    {
+      "localPath": "assets/notes/6b0e9b450000000028038b92/08.webp",
+      "originalLocalPath": "originals/assets/notes/6b0e9b450000000028038b92/08.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "b5bcdc15604ae50617fb7e6e10a605c24c2963f4c45909024c56cb1b7d641208",
+      "croppedSha256": "8a24cd834a35a2a2d53edaf19a35a0068bd8c62f7893eeabcad395f0a092568c"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/01.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "3a716e8e7035c3486e9afc5b101e4747580256ce4b3d2235ed4531d59fd7e8b1",
+      "croppedSha256": "403d2d6c05de5a037c63ff535b4f43fda8d7e08cd69b14f5b0fd742e1289c80b"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/02.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "6d989d8a0004c8274012b5710818ed0fa1f6142c2546cffd223456557e485737",
+      "croppedSha256": "108f5776d13d7dd4d10b0d906c1274d7d6a9bf8b3ca305cc666a41759081b7e3"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/03.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "fbca7f46eecefc44baa0b3c73b4af95e317b6d39da2799a5071056fb3f1393e4",
+      "croppedSha256": "df98999cb29a8a2ff47f816eee02c561191196619dca6c25e4a02a21195c3e23"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/04.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "5c91b60fa1666b9f62075d38a6edd09630c631b26e495d4393b7036dd34d8f09",
+      "croppedSha256": "5bc2d214b68ee7bfb5da36e43551d59b295df6816231f4127fb5e2a5a7f679e3"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/05.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "23863e8d717d1d06ba733d59e97cfa350743d73a86d174ee828d76fe6f70c413",
+      "croppedSha256": "d2eb0e17db80f6670a437ad47f62b88002eb37e303fde808c89be719d1740be0"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/06.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "ed2537a2b3023ef1f8885904fac8036b66f5683bdeded750560f9654e1a56685",
+      "croppedSha256": "4dc81a3f917b04abe78cee9e5f50780f23e1a63dc844bae01e988e4a17a513d9"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/07.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/07.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "13a0ed063b21386caee2338824854abf9a568a56c5cb047d33993695cde500a9",
+      "croppedSha256": "435f0db10b2581d33dbed6c563257c1aed293908eba4841b0684da88df91a174"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/08.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/08.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "1a1249edeaba46e50e4eea9f3946649a2a350c89e27539d152ce0ae64de68046",
+      "croppedSha256": "0c767493c063995cd760fcf40d57e5573125c900dd2675922a02f2aee43b0185"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/09.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/09.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "15ab47d47923a1d1d797336e668c654d3da93876b6fd8458f72497e3b4f1caad",
+      "croppedSha256": "47a23d3cd58eff06d5e35277e72cddb02bea776338d2c8789b71b06ebe299aed"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/10.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/10.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "25b9ef60d30a178c60b05853e830a1785e5a144199b87209f30571e2940ebe48",
+      "croppedSha256": "d0671b0c0e5a556c2c5140f6ff53c6f625b342f8d36fbda9b35e3ae102be5b3d"
+    },
+    {
+      "localPath": "assets/notes/6a585d9b000000000f011eef/11.webp",
+      "originalLocalPath": "originals/assets/notes/6a585d9b000000000f011eef/11.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "4a8c9cb4635108fdcc8d3312d766647fc240f9020fef53d64cc1ba27b423a7e2",
+      "croppedSha256": "3630ed2bb992bcef8ee90b9600c22eeb31e1040924ac690fdfe4dbdf9a373085"
+    },
+    {
+      "localPath": "assets/notes/69830ab000000000280229ea/01.webp",
+      "originalLocalPath": "originals/assets/notes/69830ab000000000280229ea/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "191682b37d603cb6b216b6c1d711a8ff2a068d8b66a76fa11a4842150224d3a8",
+      "croppedSha256": "cbae7f742d40f12d208e2afb16d051af395b102ec9ae36cd9285e066f4cb7cd9"
+    },
+    {
+      "localPath": "assets/notes/69830ab000000000280229ea/02.webp",
+      "originalLocalPath": "originals/assets/notes/69830ab000000000280229ea/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "c60e671c68a38544964e76acd7e13e35c25b6b2087fb3c3710a4ab08b937bf36",
+      "croppedSha256": "6b45f4e5d47fed83c14a4d11320737978cf82beb920a85a5b88b74c92b237837"
+    },
+    {
+      "localPath": "assets/notes/69830ab000000000280229ea/03.webp",
+      "originalLocalPath": "originals/assets/notes/69830ab000000000280229ea/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "e92599710e8a6420a52c5f2ac025169fb5ceaa8d2f3b1c50ed536b1f2edb0d21",
+      "croppedSha256": "9da10a9e74cfbba13a7ec8879f2cf4bc9761fd83f93623d9d6ce9d4fdeab515a"
+    },
+    {
+      "localPath": "assets/notes/69830ab000000000280229ea/04.webp",
+      "originalLocalPath": "originals/assets/notes/69830ab000000000280229ea/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "b3ad0a234c71eaf1912b807c6eb1175b8c8326265f4756970483b5c5c7ba8474",
+      "croppedSha256": "0dbc247b03a57490a225ed94a72837d0ac88102c4aaaf948fbef688a720dfe67"
+    },
+    {
+      "localPath": "assets/notes/69830ab000000000280229ea/05.webp",
+      "originalLocalPath": "originals/assets/notes/69830ab000000000280229ea/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "ee8f8e2e83b6a87a7401c997176ff29f8f28f7f34e1ae86c272c814c787a68ed",
+      "croppedSha256": "b289583c9cfe5c042949896a6d2ae5b6643cbcfb0c5577d2bc6701e6e1a9e0f1"
+    },
+    {
+      "localPath": "assets/notes/68b6a302000000001b03c9dc/01.webp",
+      "originalLocalPath": "originals/assets/notes/68b6a302000000001b03c9dc/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "7702b6bcd4302bbf08635d0f817fd16bae12e7bcc8066f15ecd59308abbdbf63",
+      "croppedSha256": "7b464164ae2e5f97ba9003aa4907a00132a0b8c750924940fb29ffc969830817"
+    },
+    {
+      "localPath": "assets/notes/68b6a302000000001b03c9dc/02.webp",
+      "originalLocalPath": "originals/assets/notes/68b6a302000000001b03c9dc/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "5e878a2c399930f247242b92460e91876351721b33445638dfb7760dfafada25",
+      "croppedSha256": "22ef92bb2b66f63200dbc55a96a0663f037b7c532eb5a19919aeb520112817f4"
+    },
+    {
+      "localPath": "assets/notes/68b6a302000000001b03c9dc/03.webp",
+      "originalLocalPath": "originals/assets/notes/68b6a302000000001b03c9dc/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "6acfc57397839d8c6bec9b3e5aac02d89d8b5537629c73986a531f42688374e8",
+      "croppedSha256": "4091a523dd708ec3bc9d596b51fda3457c0211e42ff82094052fcdd58b70ddc9"
+    },
+    {
+      "localPath": "assets/notes/68b6a302000000001b03c9dc/04.webp",
+      "originalLocalPath": "originals/assets/notes/68b6a302000000001b03c9dc/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "aba00bb708446d4af28c4f8beecda9fa070b9d076f1179742f8462d683af711c",
+      "croppedSha256": "0173089c3c960663ce0f7682806123295f079acf9cc061d3966c75cdf1944156"
+    },
+    {
+      "localPath": "assets/notes/68b6a302000000001b03c9dc/05.webp",
+      "originalLocalPath": "originals/assets/notes/68b6a302000000001b03c9dc/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "1539ba8b70b01e1b07d0edd7a60a6f7cdf0f8ae1970efd5ce3f22af6a8b1ed6c",
+      "croppedSha256": "f63712762f817045a676e41138356c86ac8b4aa4c4d01bfd9a6b3d173b26f73a"
+    },
+    {
+      "localPath": "assets/notes/680dc167000000001b025ee8/01.webp",
+      "originalLocalPath": "originals/assets/notes/680dc167000000001b025ee8/01.webp",
+      "originalWidth": 1021,
+      "originalHeight": 1361,
+      "width": 1021,
+      "height": 1021,
+      "cropBox": [
+        0,
+        170,
+        1021,
+        1191
+      ],
+      "method": "center-crop",
+      "originalSha256": "3c9bfcb4873c65bf3ce7a7df5b86fbf37897e575f9a6259fe39984fa6d951626",
+      "croppedSha256": "ea7f2b390b9a7f2b7b3cd3d21dac99ec4c8f3d0f6fca9e19ae2f318a530a029a"
+    },
+    {
+      "localPath": "assets/notes/680dc167000000001b025ee8/02.webp",
+      "originalLocalPath": "originals/assets/notes/680dc167000000001b025ee8/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "9c6fcafc99b4e55f92885b0c7c9182744782884dc002d51253ea73077af57467",
+      "croppedSha256": "62fe138862dd2624b0aaeeb3531e83de600fef4402872ccf27ab9d3ff4f841b3"
+    },
+    {
+      "localPath": "assets/notes/680dc167000000001b025ee8/03.webp",
+      "originalLocalPath": "originals/assets/notes/680dc167000000001b025ee8/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "ca3154348144bc8f2f287ce6176cf180371c1a99c74ff00c357be6eb2e060cd1",
+      "croppedSha256": "5202603f4da0e2c9618a28f05767346dedc48f66cdd81fba4e02ea45b8c70147"
+    },
+    {
+      "localPath": "assets/notes/680dc167000000001b025ee8/04.webp",
+      "originalLocalPath": "originals/assets/notes/680dc167000000001b025ee8/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "dc42d11d8d8b5e7e2964f413d2e8397177bf4f9ced3f7b97b2b3c0a2f8fe3d29",
+      "croppedSha256": "620c2d07d6340226fd6239e62a782764ab87efc6e70691a255ff5be397c4cb2d"
+    },
+    {
+      "localPath": "assets/notes/680dc167000000001b025ee8/05.webp",
+      "originalLocalPath": "originals/assets/notes/680dc167000000001b025ee8/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "bfdb7ce277b42b3550fecded71efc9c7d291d3b6ab4ab4622a704b42264705b2",
+      "croppedSha256": "23fca0b9b4f191a8b404059d16a2d9a2f9f40104d3d620a699446d3195a892a3"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/01.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "60778975732a4ee5b94694324aa44398e2a3c858076668f62692ff8e36165526",
+      "croppedSha256": "2b59d89b94bf023bafb2eea76fd5c64463026ab00c441e535e54739a6e9397b9"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/02.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "7878537851334e6cee25da5c214e0aea92d5d67b6452128ebc62099d73ed75bc",
+      "croppedSha256": "1ba71025b3079fbe428672956b7b9a43686a09ac1149ed7ca75566af5c832ac2"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/03.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/03.webp",
+      "originalWidth": 1068,
+      "originalHeight": 1424,
+      "width": 1068,
+      "height": 1068,
+      "cropBox": [
+        0,
+        178,
+        1068,
+        1246
+      ],
+      "method": "center-crop",
+      "originalSha256": "05ecda836bfd70dfa39543408c5f88c98e3836b8ca820ce23cb589acdac99c1c",
+      "croppedSha256": "f18868cbdf10cb2566ebd620e9ad09e879943a7b6b36e40aed3af8d2f994fc0f"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/04.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "d73b5fddb10f4a20d2bae553bfb591abf66d7d5943d5fe52e2dedb6d5e8dee4f",
+      "croppedSha256": "176815a58c096109db8b6e10d2192bb407819c5b999c0610ae4bbe2f60441585"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/05.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1441,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "a8390e320a90e6f981ffce85c373d1fe6969564289c0198257267a9b69a8e371",
+      "croppedSha256": "f85968e84ce920cea9eda069fbbcdfd38eb8292090cdd18ed20aea05572ffa41"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/06.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "09b1f3289b499b76594e89fff0e78d6647450a719499871de2617f701a6a6feb",
+      "croppedSha256": "db7db2e104dd86678349c108a90124516d0a935342ad1f9ceb1c686cba2d92c1"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/07.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/07.webp",
+      "originalWidth": 1068,
+      "originalHeight": 1423,
+      "width": 1068,
+      "height": 1068,
+      "cropBox": [
+        0,
+        177,
+        1068,
+        1245
+      ],
+      "method": "center-crop",
+      "originalSha256": "0f1afe685d73ab21f73f7b1360a4004a6a36093d64ba447446097e2e401a7474",
+      "croppedSha256": "f5cbac2579b093a195a3db6fd3f2aaefc495fe20b1b8c695e448a1b3e8abf2a0"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/08.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/08.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "06bac8f4289582c301661211a6174f89a69e4d4fa6bb20bfaec7226f7c0f9d9f",
+      "croppedSha256": "292d699e57a276ab479846db2acd4ba9cad343117924b1992f086a64857ac8c8"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/09.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/09.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "6e8e23e35e3e1ce47e5aff4859dc201e317f24d68b3f1c89077d42f534770ed6",
+      "croppedSha256": "7cddf8fc6bcd6288c0963334d9f8145269287615b6de9f848ba06c8a01b3d728"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/10.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/10.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "ca96d2feae5d367d191127862c2e7d12e62ea902b84c65412892c2e56539d698",
+      "croppedSha256": "c4cc230d240b547d9aa32eda711d01187509db324fe826cb3fc4be4a18ac1107"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/11.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/11.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "23db06951fdfd8cac22f4475f27d2434d89b40b0e0fa56fad8de0e8f74505338",
+      "croppedSha256": "52bc9efa707f95b5ec9d33e6b1b9eb2b627e2c6188345fffa92e6238c426ffd0"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/12.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/12.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "dfb47da5d30e89fb32a4093a32a521f1bb5b761f15f554ebc5b3afce2473ed4d",
+      "croppedSha256": "107355997838db122a7f4b38541e17b94af564ecd8deb4814547fc8cbc78a8b5"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/13.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/13.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "d8138059e24be6054e025eb0f2a246cc1ba8a76628d7540cb28949efe138c3ad",
+      "croppedSha256": "6f858058aa1af1be2621f0c7679605dab07fef3589f69c026be87bd46390c438"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/14.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/14.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "b01799a82c0a762bf33275b62a1177f65978be2e0b6de220c46afe583e3d2f1c",
+      "croppedSha256": "15d74baf946a538b6b0b888c9d610e8598b497064e0051ef8b7843a1dfd1adce"
+    },
+    {
+      "localPath": "assets/notes/67d94246000000001e002766/15.webp",
+      "originalLocalPath": "originals/assets/notes/67d94246000000001e002766/15.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "a1fb1ca3f01e32ba1363140f786d2b9b0969bd629a791a887f09822155923fc4",
+      "croppedSha256": "0096b0d0b2fe729289525189c47531ffc9a475833935512e30c6812cf4d98c2b"
+    },
+    {
+      "localPath": "assets/notes/67987be60000000029011c7e/01.webp",
+      "originalLocalPath": "originals/assets/notes/67987be60000000029011c7e/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "63e489e6deb335f27351162459e24f54a01cd958075a178ace1a5eb73dbc745b",
+      "croppedSha256": "552769e20c3b11fb27762bd4e7b05d75e23746768bf58b6d3fd6826d8962d0d2"
+    },
+    {
+      "localPath": "assets/notes/67987be60000000029011c7e/02.webp",
+      "originalLocalPath": "originals/assets/notes/67987be60000000029011c7e/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "c79bf0a3e516325a64e6da8847886d1baaeee7a0dba9559f07716e2e2e5933cb",
+      "croppedSha256": "7a548982240a51d1ef4aa5afa92b6e3821681d288bfc61643c76e81ed4046fd6"
+    },
+    {
+      "localPath": "assets/notes/677b5fc1000000001a01ef2c/01.webp",
+      "originalLocalPath": "originals/assets/notes/677b5fc1000000001a01ef2c/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "7d257670c494e908c8cbf8576c96ed1a67fa609964d430d22533186aa1f5e39c",
+      "croppedSha256": "fe8752612b2009d873ba46bb52ec73341c3c4305f19a4ca4cb7cfe3546ca17ac"
+    },
+    {
+      "localPath": "assets/notes/677b5fc1000000001a01ef2c/02.webp",
+      "originalLocalPath": "originals/assets/notes/677b5fc1000000001a01ef2c/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "ce45af78b717f6d63d79ad7a9bdcab4b6a8f66a0544f36764a45ca326eb95408",
+      "croppedSha256": "396973b49fa4d50124f566257156f81bc299fc7705d32686c189db1aaad6d5dd"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/01.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/01.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "1539061d2a71ec3a7956466667cc77691a0f988dae3aa15ef47217d15cfbf32b",
+      "croppedSha256": "73dae429c9ad247da366b38e1e35452886477e02823866040d65c77caa828309"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/02.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/02.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "fa14c82667be06912bcb7486fc574e30e5b103dfa21db3f16a5aa6d4fef043e8",
+      "croppedSha256": "564857b8c5f355eee3381f1ae298d65309df13b80c4d655ea6a39ba4a101fcc3"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/03.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/03.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "99b2354ec2be5f9c42f77fcc4811aadafa36fc92e9f101eb391b3cd60568ee4d",
+      "croppedSha256": "a07d94b1e62483c836a82f4f40aafb2d3e26639403d5ac32180f49472d57957e"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/04.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/04.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "4f62c1b18066419d55805718380e59d559e903cb6c8a2d5fa2d49758d8101e84",
+      "croppedSha256": "f3e0ad7e9174d18a6256e5b7454d8e1795a65e67100738c6dab68cab416ee971"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/05.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/05.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "6dcbec071bd93e79d8094c27bc096c17ad2df527fc81093b10790e43a1815c88",
+      "croppedSha256": "86f3cfa733e4d63060e13e8fde39f721ae475a5da48d8d0d96a49d31e75f4512"
+    },
+    {
+      "localPath": "assets/products/675d583fbe2f68000148a6e9/06.webp",
+      "originalLocalPath": "originals/assets/products/675d583fbe2f68000148a6e9/06.webp",
+      "originalWidth": 1080,
+      "originalHeight": 1440,
+      "width": 1080,
+      "height": 1080,
+      "cropBox": [
+        0,
+        180,
+        1080,
+        1260
+      ],
+      "method": "center-crop",
+      "originalSha256": "d0b864a6831fb862b492155bee25d65bbed93ce133c63b5f17ecf75141b92258",
+      "croppedSha256": "72cf4f2a06ca81eeb303d25d92768c36912c1ff1d332204d8efc38b6206b68e3"
+    }
+  ]
+}

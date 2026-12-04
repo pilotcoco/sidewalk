@@ -1,0 +1,307 @@
+{
+  "navigation640": {
+    "contentEdge": 58.5546875,
+    "links": [
+      {
+        "available": 54.5546875,
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "6.7px",
+        "text": "ROARINGWILD",
+        "textWidth": 48.0234375,
+        "transform": "uppercase",
+        "wrap": "nowrap"
+      },
+      {
+        "available": 54.5546875,
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "6.7px",
+        "text": "Rarely Alike",
+        "textWidth": 46.6796875,
+        "transform": "uppercase",
+        "wrap": "nowrap"
+      },
+      {
+        "available": 54.5546875,
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "6.7px",
+        "text": "CDOU",
+        "textWidth": 19.734375,
+        "transform": "uppercase",
+        "wrap": "nowrap"
+      },
+      {
+        "available": 54.5546875,
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "6.7px",
+        "text": "SQUARE CIRCLE",
+        "textWidth": 54.734375,
+        "transform": "uppercase",
+        "wrap": "nowrap"
+      },
+      {
+        "available": 54.5546875,
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "6.7px",
+        "text": "Medium Well",
+        "textWidth": 47.28125,
+        "transform": "uppercase",
+        "wrap": "nowrap"
+      }
+    ],
+    "navRight": 58.5546875,
+    "overflow": 0,
+    "viewport": [
+      640,
+      852
+    ]
+  },
+  "navigation795": {
+    "edge": 72.734375,
+    "links": [
+      {
+        "name": "ROARINGWILD",
+        "size": "8.4px",
+        "textRight": 62.171875,
+        "wrap": "nowrap"
+      },
+      {
+        "name": "Rarely Alike",
+        "size": "8.4px",
+        "textRight": 60.4921875,
+        "wrap": "nowrap"
+      },
+      {
+        "name": "CDOU",
+        "size": "8.4px",
+        "textRight": 26.71875,
+        "wrap": "nowrap"
+      },
+      {
+        "name": "SQUARE CIRCLE",
+        "size": "8.4px",
+        "textRight": 70.578125,
+        "wrap": "nowrap"
+      },
+      {
+        "name": "Medium Well",
+        "size": "8.4px",
+        "textRight": 61.2421875,
+        "wrap": "nowrap"
+      }
+    ],
+    "navRight": 72.734375,
+    "overflow": 0,
+    "viewport": [
+      795,
+      852
+    ]
+  },
+  "cdouStreet": {
+    "gridTop": 119.8984375,
+    "ids": [
+      "cdou-678e0fa4000000001801e344",
+      "cdou-6b0e9b55000000002c025c62",
+      "cdou-6b0e9b450000000028038b92",
+      "cdou-6a585d9b000000000f011eef",
+      "cdou-69830ab000000000280229ea",
+      "cdou-68b6a302000000001b03c9dc",
+      "cdou-680dc167000000001b025ee8",
+      "cdou-67d94246000000001e002766",
+      "cdou-67987be60000000029011c7e",
+      "cdou-677b5fc1000000001a01ef2c"
+    ],
+    "images": [
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/678e0fa4000000001801e344/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/6b0e9b55000000002c025c62/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/6b0e9b450000000028038b92/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/6a585d9b000000000f011eef/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/69830ab000000000280229ea/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/68b6a302000000001b03c9dc/01.webp"
+      },
+      {
+        "natural": [
+          1021,
+          1021
+        ],
+        "src": "/assets/brands/cdou-selected/notes/680dc167000000001b025ee8/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/67d94246000000001e002766/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/67987be60000000029011c7e/01.webp"
+      },
+      {
+        "natural": [
+          1080,
+          1080
+        ],
+        "src": "/assets/brands/cdou-selected/notes/677b5fc1000000001a01ef2c/01.webp"
+      }
+    ],
+    "oldImages": 0,
+    "overflow": 0,
+    "viewport": [
+      795,
+      852
+    ]
+  },
+  "ctaRoutes": [
+    {
+      "bg": "rgb(106, 87, 80)",
+      "oldCdouImages": 0,
+      "page": "store",
+      "pattern": "none",
+      "patternVisible": "block",
+      "productCount": 30,
+      "title": "ROARINGWILD",
+      "url": "/stores/roaringwild"
+    },
+    {
+      "bg": "rgb(0, 33, 50)",
+      "oldCdouImages": 0,
+      "page": "store",
+      "pattern": "none",
+      "patternVisible": "block",
+      "productCount": 30,
+      "title": "Rarely Alike",
+      "url": "/stores/rarely-alike"
+    },
+    {
+      "bg": "rgb(255, 255, 255)",
+      "oldCdouImages": 0,
+      "page": "store",
+      "pattern": "url(\"http://127.0.0.1:5173/assets/campaigns/cdou-denim-placeholder.svg\")",
+      "patternVisible": "block",
+      "productCount": 10,
+      "title": "CDOU",
+      "url": "/stores/cdou"
+    },
+    {
+      "bg": "rgb(234, 229, 217)",
+      "oldCdouImages": 0,
+      "page": "store",
+      "pattern": "none",
+      "patternVisible": "block",
+      "productCount": 30,
+      "title": "SQUARE CIRCLE",
+      "url": "/stores/square-circle"
+    },
+    {
+      "bg": "rgb(255, 255, 255)",
+      "oldCdouImages": 0,
+      "page": "store",
+      "pattern": "url(\"http://127.0.0.1:5173/assets/campaigns/medium-well-pattern.png\")",
+      "patternVisible": "block",
+      "productCount": 30,
+      "title": "Medium Well",
+      "url": "/stores/medium-well"
+    }
+  ],
+  "checks": {
+    "chapterBoundaries": [
+      "01-02",
+      "02-03",
+      "03-04",
+      "04-05"
+    ],
+    "boundaryViewportY": 404,
+    "scopedFullWidth": true,
+    "footerPattern": "none",
+    "heroCollageUnchanged": true,
+    "rarelyImageNatural": [
+      2458,
+      1652
+    ],
+    "cdouA4": {
+      "galleryImages": 9,
+      "lastImage": "products/675d5402faaaf300017326cd/06.webp",
+      "price": 590,
+      "selectedAddEnabled": true
+    },
+    "cdouA7": {
+      "galleryImages": 8,
+      "lastImage": "products/675d583fbe2f68000148a6e9/06.webp",
+      "price": 590,
+      "selectedAddEnabled": true
+    },
+    "cdouDemoRecords": 8,
+    "categoryCdouBottoms": 8,
+    "categoryPattern": "none",
+    "isolatedCommerceBefore": {
+      "bag": "Bag (0)",
+      "layers": [
+        "/assets/avatars/base/body.png",
+        "/assets/avatars/bottoms/default.png",
+        "/assets/avatars/tops/default.png",
+        "/assets/avatars/shoes/default.png",
+        "/assets/avatars/hair/default.png"
+      ]
+    },
+    "isolatedCommerceAfter": {
+      "bag": "Bag (0)",
+      "layers": [
+        "/assets/avatars/base/body.png",
+        "/assets/avatars/bottoms/default.png",
+        "/assets/avatars/tops/default.png",
+        "/assets/avatars/shoes/default.png",
+        "/assets/avatars/hair/default.png"
+      ]
+    },
+    "reducedMotionBoundary": true,
+    "consoleWarningsAndErrors": [],
+    "testsPassed": 55,
+    "legacyWardrobeCategoryMigration": {
+      "corrected": "cdou-67d94246000000001e002766",
+      "from": "top",
+      "to": "bottom",
+      "unrelatedClothesPreserved": true,
+      "storageWritesOnRead": 0
+    },
+    "copiedCdouFilesByteIdentical": 76,
+    "importByteIdempotent": true
+  }
+}

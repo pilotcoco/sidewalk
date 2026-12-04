@@ -1,0 +1,599 @@
+[
+  {
+    "id": "store-01",
+    "slug": "roaringwild",
+    "name": "ROARINGWILD",
+    "designerName": "ROARINGWILD",
+    "shortDescription": "Established in 2010, ROARINGWILD explores the relationship between the individual and space through precise cutting, considered textures, and functional design.",
+    "fullDescription": "Established in 2010, ROARINGWILD transforms within the pulse of the urban core. Moving beyond the confines of street symbolism or gender labels, we adopt a broader contemporary perspective to explore the symbiotic relationship between the individual and space. Through a design language centered on precision cutting, texture-first philosophy, and the fusion of functionality with aesthetics, we create apparel that balances avant-garde consciousness with universal appeal.\n\nOur products are the externalization of a modern spirit — designed for multifaceted individuals who resist the noise of trends and are driven by an inner force. They pursue quality, value meticulous details, and crave authentic expression, seeking apparel solutions that balance aesthetic appeal with practicality in modern life. ROARINGWILD offers them designs that defy definition, where sharp edges hide within minimalist silhouettes, and superior craftsmanship communicates a quiet yet powerful attitude.",
+    "artDirection": "Contemporary urban design",
+    "theme": {
+      "accent": "#171717",
+      "muted": "#6A5750",
+      "fontFamily": "Georgia, serif"
+    },
+    "layoutType": "architectural-grid",
+    "animationType": "group-reveal",
+    "heroImage": {
+      "src": "/assets/brands/roaringwild/9245429530779-01.jpg",
+      "alt": "ROARINGWILD — ROARINGWILD OVERLAY TOP, image 1",
+      "width": 3533,
+      "height": 4711
+    },
+    "lookbookImages": [
+      {
+        "src": "/assets/brands/roaringwild/9245429530779-01.jpg",
+        "alt": "ROARINGWILD — ROARINGWILD OVERLAY TOP, image 1",
+        "width": 3533,
+        "height": 4711
+      },
+      {
+        "src": "/assets/brands/roaringwild/9139186008219-01.jpg",
+        "alt": "ROARINGWILD — ROARINGWILD x HOKOW BLADE RACING SNEAKER, image 1",
+        "width": 3000,
+        "height": 2000
+      }
+    ],
+    "backgroundColor": "#6A5750",
+    "backgroundPattern": null,
+    "foregroundColor": "#FFFFFF",
+    "physicalStoreImage": {
+      "src": "/assets/brands/roaringwild/9139186008219-01.jpg",
+      "alt": "ROARINGWILD — ROARINGWILD x HOKOW BLADE RACING SNEAKER, image 1",
+      "width": 3000,
+      "height": 2000
+    },
+    "physicalStoreAddress": "Discover the brand through its official collection and profile.",
+    "district": "Established in 2010",
+    "featuredProductIds": [
+      "roaringwild-9139186008219",
+      "roaringwild-9024359039131",
+      "roaringwild-9245429530779",
+      "roaringwild-9196591415451",
+      "roaringwild-9192863203483",
+      "roaringwild-9006151434395",
+      "roaringwild-8981856714907",
+      "roaringwild-8879121825947",
+      "roaringwild-8879116484763",
+      "roaringwild-9441252212891",
+      "roaringwild-9435630534811",
+      "roaringwild-9435574796443"
+    ],
+    "productIds": [
+      "roaringwild-9139186008219",
+      "roaringwild-9024359039131",
+      "roaringwild-9245429530779",
+      "roaringwild-9196591415451",
+      "roaringwild-9192863203483",
+      "roaringwild-9006151434395",
+      "roaringwild-8981856714907",
+      "roaringwild-8879121825947",
+      "roaringwild-8879116484763",
+      "roaringwild-9441252212891",
+      "roaringwild-9435630534811",
+      "roaringwild-9435574796443",
+      "roaringwild-9435532001435",
+      "roaringwild-9390303805595",
+      "roaringwild-9390286045339",
+      "roaringwild-9390271430811",
+      "roaringwild-9383186956443",
+      "roaringwild-9383149469851",
+      "roaringwild-9383146487963",
+      "roaringwild-9369973883035",
+      "roaringwild-9369914900635",
+      "roaringwild-9369881706651",
+      "roaringwild-9369847136411",
+      "roaringwild-9366595567771",
+      "roaringwild-9366492217499",
+      "roaringwild-9312748798107",
+      "roaringwild-9312739524763",
+      "roaringwild-9312733692059",
+      "roaringwild-9312722944155",
+      "roaringwild-9312673005723"
+    ],
+    "isDemo": false,
+    "editorial": {
+      "headline": [
+        "Individual.",
+        "Space.",
+        "Expression."
+      ],
+      "collectionTitle": "Selected from the collection",
+      "imageCaption": "From ROARINGWILD’s collection",
+      "signoff": "Established in 2010, ROARINGWILD explores the relationship between the individual and space through precise cutting, considered textures, and functional design.",
+      "notes": []
+    },
+    "source": {
+      "brandId": "roaringwild",
+      "url": "https://roaringwild.com/collections/all-women-products",
+      "descriptionUrl": "https://roaringwild.com/collections/all-women-products",
+      "logo": {
+        "src": "/assets/brands/roaringwild/avatar.png",
+        "alt": "ROARINGWILD brand profile image",
+        "width": 360,
+        "height": 46
+      },
+      "locationNote": "Established in 2010"
+    },
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/roaringwild.png",
+      "width": 1448,
+      "height": 704,
+      "alt": "ROARINGWILD AW2026 — The Line Holder campaign"
+    }
+  },
+  {
+    "id": "store-02",
+    "slug": "rarely-alike",
+    "name": "Rarely Alike",
+    "designerName": "Rarely Alike",
+    "shortDescription": "Born in London in 2021, Rarely Alike balances comfort, aesthetics, and playfulness. Its name celebrates individual differences and personal expression.",
+    "fullDescription": "RARELY ALIKE IS A FASHION LABEL BORN IN LONDON, 2021. THE BRAND NAME WAS INSPIRED BY INDIVIDUAL DIFFERENCES. WE HOPE THAT EVERYONE COULD FIND A COMFORTABLE AND SELF EXPRESSION IN THEIR STYLING.\n\nTHE LABEL SEEKS A BALANCE AMONG COMFORT, AESTHETICS AND PLAYFULNESS IN EVERYDAY CLOTHING WHILE CONSTANTLY PUSHING BOUNDARIES. PERSEVERING IN THE FINENESS OF FABRICS AND COLOURS, WE HIGHLIGHT THE BEAUTY IN FEMALE BODY WITH IMPECCABLE DETAILS AND PRECISEPROPORTIONS.\n\nRARELY ALIKE 'S COLLECTIONS FORM A VERSATILE AND EMPOWERING WARDROBE FOR ROMANTIC AND SPONTANEOUS URBAN FEMALES.",
+    "artDirection": "Comfort, aesthetics & playfulness",
+    "theme": {
+      "accent": "#4b3840",
+      "muted": "#002132",
+      "fontFamily": "Georgia, serif"
+    },
+    "layoutType": "pattern-stagger",
+    "animationType": "pattern-parallax",
+    "heroImage": {
+      "src": "/assets/brands/rarely-alike/8205046349860-01.jpg",
+      "alt": "Rarely Alike — “Haze” Satin Mini Skort, image 1",
+      "width": 1440,
+      "height": 1920
+    },
+    "lookbookImages": [
+      {
+        "src": "/assets/brands/rarely-alike/8205046349860-01.jpg",
+        "alt": "Rarely Alike — “Haze” Satin Mini Skort, image 1",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "/assets/brands/rarely-alike/8204772278308-01.jpg",
+        "alt": "Rarely Alike — “Dandy” Trench Jacket With Detachable Cape, image 1",
+        "width": 1440,
+        "height": 1920
+      }
+    ],
+    "backgroundColor": "#002132",
+    "backgroundPattern": null,
+    "foregroundColor": "#FFFFFF",
+    "physicalStoreImage": {
+      "src": "/assets/brands/rarely-alike/8204772278308-01.jpg",
+      "alt": "Rarely Alike — “Dandy” Trench Jacket With Detachable Cape, image 1",
+      "width": 1440,
+      "height": 1920
+    },
+    "physicalStoreAddress": "Discover the brand through its official collection and profile.",
+    "district": "London · Established in 2021",
+    "featuredProductIds": [
+      "rarely-alike-8205046349860",
+      "rarely-alike-8204772278308",
+      "rarely-alike-11061131214884",
+      "rarely-alike-8268468977700",
+      "rarely-alike-8204116590628",
+      "rarely-alike-11061131739172",
+      "rarely-alike-8205381271588",
+      "rarely-alike-8204354027556",
+      "rarely-alike-11061058338852",
+      "rarely-alike-11040872693796",
+      "rarely-alike-8268273582116",
+      "rarely-alike-8247696916516"
+    ],
+    "productIds": [
+      "rarely-alike-8205046349860",
+      "rarely-alike-8204772278308",
+      "rarely-alike-11061131214884",
+      "rarely-alike-8268468977700",
+      "rarely-alike-8204116590628",
+      "rarely-alike-11061131739172",
+      "rarely-alike-8205381271588",
+      "rarely-alike-8204354027556",
+      "rarely-alike-11061058338852",
+      "rarely-alike-11040872693796",
+      "rarely-alike-8268273582116",
+      "rarely-alike-8247696916516",
+      "rarely-alike-8203628707876",
+      "rarely-alike-11061056241700",
+      "rarely-alike-11040830849060",
+      "rarely-alike-8304895590436",
+      "rarely-alike-8304870391844",
+      "rarely-alike-8268447744036",
+      "rarely-alike-8268323553316",
+      "rarely-alike-8268278562852",
+      "rarely-alike-8250426916900",
+      "rarely-alike-8250355908644",
+      "rarely-alike-8250274873380",
+      "rarely-alike-8250270449700",
+      "rarely-alike-8250186989604",
+      "rarely-alike-8247691116580",
+      "rarely-alike-8205506445348",
+      "rarely-alike-8205256458276",
+      "rarely-alike-8204166103076",
+      "rarely-alike-8203574640676"
+    ],
+    "isDemo": false,
+    "editorial": {
+      "headline": [
+        "Comfort.",
+        "Self-expression."
+      ],
+      "collectionTitle": "Selected from the collection",
+      "imageCaption": "From Rarely Alike’s collection",
+      "signoff": "Born in London in 2021, Rarely Alike balances comfort, aesthetics, and playfulness. Its name celebrates individual differences and personal expression.",
+      "notes": []
+    },
+    "source": {
+      "brandId": "rarely-alike",
+      "url": "https://rarelyalike.com/collections/ss26",
+      "descriptionUrl": "https://rarelyalike.com/pages/brand-story",
+      "logo": {
+        "src": "/assets/brands/rarely-alike/avatar.svg",
+        "alt": "Rarely Alike brand profile image",
+        "width": 900,
+        "height": 1200
+      },
+      "locationNote": "London · Established in 2021"
+    },
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/rarely-alike.png",
+      "width": 2458,
+      "height": 1652,
+      "alt": "Rarely Alike campaign, navy and white on a blue carpet"
+    }
+  },
+  {
+    "id": "store-05",
+    "slug": "medium-well",
+    "name": "Medium Well",
+    "designerName": "Medium Well",
+    "shortDescription": "Expressing perfection through imperfection.",
+    "fullDescription": "Expressing perfection through imperfection.",
+    "artDirection": "Perfection in imperfection",
+    "theme": {
+      "accent": "#40453d",
+      "muted": "#FFFFFF",
+      "fontFamily": "Georgia, serif"
+    },
+    "layoutType": "experimental-collage",
+    "animationType": "collage-assembly",
+    "heroImage": {
+      "src": "/assets/brands/medium-well/6ab2144800000000310111eb-01.webp",
+      "alt": "Medium Well — Heirloom Belted Wool Jacket, image 1",
+      "width": 1080,
+      "height": 1441
+    },
+    "lookbookImages": [
+      {
+        "src": "/assets/brands/medium-well/6ab2144800000000310111eb-01.webp",
+        "alt": "Medium Well — Heirloom Belted Wool Jacket, image 1",
+        "width": 1080,
+        "height": 1441
+      },
+      {
+        "src": "/assets/brands/medium-well/6a8bb1530000000033022f58-01.webp",
+        "alt": "Medium Well — Patrol Waxed Tie-Waist Jacket, image 1",
+        "width": 1080,
+        "height": 1444
+      }
+    ],
+    "backgroundColor": "#FFFFFF",
+    "backgroundPattern": "/assets/campaigns/medium-well-pattern.png",
+    "foregroundColor": "#40453D",
+    "physicalStoreImage": {
+      "src": "/assets/brands/medium-well/6a8bb1530000000033022f58-01.webp",
+      "alt": "Medium Well — Patrol Waxed Tie-Waist Jacket, image 1",
+      "width": 1080,
+      "height": 1444
+    },
+    "physicalStoreAddress": "Discover the brand through its official collection and profile.",
+    "district": "Independent design",
+    "featuredProductIds": [
+      "medium-well-6ab2144800000000310111eb",
+      "medium-well-6a8bb1530000000033022f58",
+      "medium-well-6a8829860000000016008170",
+      "medium-well-6a8553af000000002402e050",
+      "medium-well-6a7d855a0000000008012d8d",
+      "medium-well-6a7d849c000000000502bf61",
+      "medium-well-6a7065ce000000000502a0be",
+      "medium-well-6a6ffbc4000000002403f612",
+      "medium-well-6a698fdb0000000001033f76",
+      "medium-well-6a6086c9000000000101e14b",
+      "medium-well-6a60864d000000000401fda2",
+      "medium-well-6a1964f10000000038023513"
+    ],
+    "productIds": [
+      "medium-well-6ab2144800000000310111eb",
+      "medium-well-6a8bb1530000000033022f58",
+      "medium-well-6a8829860000000016008170",
+      "medium-well-6a8553af000000002402e050",
+      "medium-well-6a7d855a0000000008012d8d",
+      "medium-well-6a7d849c000000000502bf61",
+      "medium-well-6a7065ce000000000502a0be",
+      "medium-well-6a6ffbc4000000002403f612",
+      "medium-well-6a698fdb0000000001033f76",
+      "medium-well-6a6086c9000000000101e14b",
+      "medium-well-6a60864d000000000401fda2",
+      "medium-well-6a1964f10000000038023513",
+      "medium-well-6b07ff4a000000002a02811d",
+      "medium-well-6ae471e5000000002602768a",
+      "medium-well-6ae47169000000001a020c2b",
+      "medium-well-6acef30c0000000014001f7d",
+      "medium-well-6ab3a0eb0000000014038e0e",
+      "medium-well-6a19644a0000000038023075",
+      "medium-well-6a8578120000000006007676",
+      "medium-well-6a0e7c6b000000003701d41f",
+      "medium-well-69f558a80000000036019fd7",
+      "medium-well-69d8b6a5000000001b002108",
+      "medium-well-69d8b64f000000001b001ed0",
+      "medium-well-6ae2fbef0000000035018f66",
+      "medium-well-6ae43bea000000001a021e17",
+      "medium-well-6a0fcf460000000037034245",
+      "medium-well-6a0e7da5000000003601c9de",
+      "medium-well-69f5b7a800000000380372b7",
+      "medium-well-69d08173000000002301d103",
+      "medium-well-69d08120000000002003ae79"
+    ],
+    "isDemo": false,
+    "editorial": {
+      "headline": [
+        "Medium",
+        "Well"
+      ],
+      "collectionTitle": "Selected from the collection",
+      "imageCaption": "From Medium Well’s collection",
+      "signoff": "Expressing perfection through imperfection.",
+      "notes": []
+    },
+    "source": {
+      "brandId": "medium-well",
+      "url": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "descriptionUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+      "logo": {
+        "src": "/assets/brands/medium-well/avatar.webp",
+        "alt": "Medium Well brand profile image",
+        "width": 540,
+        "height": 540
+      },
+      "locationNote": "Independent design"
+    },
+    "campaignImage": {
+      "src": "/assets/campaigns/medium-well.png",
+      "width": 1194,
+      "height": 1082,
+      "alt": "Roaming Home by Medium Well, Shenzhen opening poster"
+    },
+    "centeredEntry": true,
+    "backgroundPatternOpacity": 0.5
+  },
+  {
+    "id": "store-03",
+    "slug": "cdou",
+    "name": "CDOU",
+    "designerName": "CDOU",
+    "shortDescription": "City Dressing Outward Journey.",
+    "fullDescription": "City Dressing Outward Journey.",
+    "artDirection": "Denim & everyday movement",
+    "theme": {
+      "accent": "#454A3E",
+      "muted": "#FFFFFF",
+      "fontFamily": "Georgia, serif"
+    },
+    "layoutType": "scrolling-scroll",
+    "animationType": "horizontal-unfold",
+    "heroImage": {
+      "src": "/assets/brands/cdou-selected/notes/678e0fa4000000001801e344/01.webp",
+      "alt": "CDOU — CDOU · A4 宽松阔腿喇叭牛仔裤 纯净冰川蓝, image 1",
+      "width": 1080,
+      "height": 1080
+    },
+    "lookbookImages": [
+      {
+        "src": "/assets/brands/cdou-selected/notes/678e0fa4000000001801e344/01.webp",
+        "alt": "CDOU — CDOU · A4 宽松阔腿喇叭牛仔裤 纯净冰川蓝, image 1",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "src": "/assets/brands/cdou-selected/notes/6b0e9b55000000002c025c62/01.webp",
+        "alt": "CDOU — 刷蜡光泽宽腿牛仔裤, image 1",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "backgroundColor": "#FFFFFF",
+    "backgroundPattern": "/assets/campaigns/cdou-denim-placeholder.svg",
+    "foregroundColor": "#454A3E",
+    "physicalStoreImage": {
+      "src": "/assets/brands/cdou-selected/notes/6b0e9b55000000002c025c62/01.webp",
+      "alt": "CDOU — 刷蜡光泽宽腿牛仔裤, image 1",
+      "width": 1080,
+      "height": 1080
+    },
+    "physicalStoreAddress": "Discover the brand through its official collection and profile.",
+    "district": "CDOU select · Shanghai",
+    "featuredProductIds": [
+      "cdou-678e0fa4000000001801e344",
+      "cdou-6b0e9b55000000002c025c62",
+      "cdou-6b0e9b450000000028038b92",
+      "cdou-6a585d9b000000000f011eef",
+      "cdou-69830ab000000000280229ea",
+      "cdou-68b6a302000000001b03c9dc",
+      "cdou-680dc167000000001b025ee8",
+      "cdou-67d94246000000001e002766",
+      "cdou-67987be60000000029011c7e",
+      "cdou-677b5fc1000000001a01ef2c"
+    ],
+    "productIds": [
+      "cdou-678e0fa4000000001801e344",
+      "cdou-6b0e9b55000000002c025c62",
+      "cdou-6b0e9b450000000028038b92",
+      "cdou-6a585d9b000000000f011eef",
+      "cdou-69830ab000000000280229ea",
+      "cdou-68b6a302000000001b03c9dc",
+      "cdou-680dc167000000001b025ee8",
+      "cdou-67d94246000000001e002766",
+      "cdou-67987be60000000029011c7e",
+      "cdou-677b5fc1000000001a01ef2c"
+    ],
+    "isDemo": false,
+    "editorial": {
+      "headline": [
+        "City dressing.",
+        "Outward journey."
+      ],
+      "collectionTitle": "Selected from the collection",
+      "imageCaption": "From CDOU’s collection",
+      "signoff": "City Dressing Outward Journey.",
+      "notes": []
+    },
+    "source": {
+      "brandId": "cdou",
+      "url": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "descriptionUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+      "logo": {
+        "src": "/assets/brands/cdou-selected/brand/avatar.webp",
+        "alt": "CDOU brand profile image",
+        "width": 540,
+        "height": 540
+      },
+      "locationNote": "CDOU select · Shanghai"
+    },
+    "backgroundPatternSize": "96px auto",
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/cdou.png",
+      "width": 1282,
+      "height": 1616,
+      "alt": "CDOU Modern Wild West collection campaign in pink and cream"
+    }
+  },
+  {
+    "id": "store-04",
+    "slug": "square-circle",
+    "name": "SQUARE CIRCLE",
+    "designerName": "SQUARE CIRCLE",
+    "shortDescription": "Established in Chongqing in 2016, SQUARE CIRCLE balances the timeless and the contemporary through geometric lines, soft textures, and considered details.",
+    "fullDescription": "SQUARE CIRCLE is a Chongqing-based designer womenswear brand established in 2016.\n\nThe brand name embodies our design philosophy: balancing the timeless with the contemporary. We don't chase trends, nor do we seek eccentricity for its own sake. Instead, we apply refined details thoughtfully, creating clothing that is both practical and distinctive. Our work is defined by the interplay of geometric lines, soft textures, and a harmonious tension between individuality and restraint—where conflict and compatibility coexist in every design.",
+    "artDirection": "Geometry, texture & restraint",
+    "theme": {
+      "accent": "#514E44",
+      "muted": "#EAE5D9",
+      "fontFamily": "Georgia, serif"
+    },
+    "layoutType": "gallery-editorial",
+    "animationType": "sticky-editorial",
+    "heroImage": {
+      "src": "/assets/brands/square-circle/10518355378434-01.jpg",
+      "alt": "SQUARE CIRCLE — Wool Cable-Knit Belted Midi Cardigan, image 1",
+      "width": 1500,
+      "height": 2000
+    },
+    "lookbookImages": [
+      {
+        "src": "/assets/brands/square-circle/10518355378434-01.jpg",
+        "alt": "SQUARE CIRCLE — Wool Cable-Knit Belted Midi Cardigan, image 1",
+        "width": 1500,
+        "height": 2000
+      },
+      {
+        "src": "/assets/brands/square-circle/10518381592834-01.jpg",
+        "alt": "SQUARE CIRCLE — Wool Paneled Straight Midi Skirt, image 1",
+        "width": 1500,
+        "height": 2000
+      }
+    ],
+    "backgroundColor": "#EAE5D9",
+    "backgroundPattern": null,
+    "foregroundColor": "#514E44",
+    "physicalStoreImage": {
+      "src": "/assets/brands/square-circle/10518381592834-01.jpg",
+      "alt": "SQUARE CIRCLE — Wool Paneled Straight Midi Skirt, image 1",
+      "width": 1500,
+      "height": 2000
+    },
+    "physicalStoreAddress": "Discover the brand through its official collection and profile.",
+    "district": "Chongqing · Established in 2016",
+    "featuredProductIds": [
+      "square-circle-10518355378434",
+      "square-circle-10518381592834",
+      "square-circle-10452661043458",
+      "square-circle-10518447489282",
+      "square-circle-10518333030658",
+      "square-circle-10452358955266",
+      "square-circle-10440594981122",
+      "square-circle-10518491889922",
+      "square-circle-10518463217922",
+      "square-circle-10453093843202",
+      "square-circle-10414809284866",
+      "square-circle-10452620247298"
+    ],
+    "productIds": [
+      "square-circle-10518355378434",
+      "square-circle-10518381592834",
+      "square-circle-10452661043458",
+      "square-circle-10518447489282",
+      "square-circle-10518333030658",
+      "square-circle-10452358955266",
+      "square-circle-10440594981122",
+      "square-circle-10518491889922",
+      "square-circle-10518463217922",
+      "square-circle-10453093843202",
+      "square-circle-10414809284866",
+      "square-circle-10452620247298",
+      "square-circle-10518455255298",
+      "square-circle-10453151351042",
+      "square-circle-10452228407554",
+      "square-circle-10452328186114",
+      "square-circle-10453158920450",
+      "square-circle-10408977432834",
+      "square-circle-10453142405378",
+      "square-circle-10452282704130",
+      "square-circle-10451943948546",
+      "square-circle-10415134507266",
+      "square-circle-10414881472770",
+      "square-circle-10408981397762",
+      "square-circle-10453107147010",
+      "square-circle-10453125038338",
+      "square-circle-10452420657410",
+      "square-circle-10453116911874",
+      "square-circle-10452536787202",
+      "square-circle-10414951104770"
+    ],
+    "isDemo": false,
+    "editorial": {
+      "headline": [
+        "Timeless.",
+        "Contemporary."
+      ],
+      "collectionTitle": "Selected from the collection",
+      "imageCaption": "From SQUARE CIRCLE’s collection",
+      "signoff": "Established in Chongqing in 2016, SQUARE CIRCLE balances the timeless and the contemporary through geometric lines, soft textures, and considered details.",
+      "notes": []
+    },
+    "source": {
+      "brandId": "square-circle",
+      "url": "https://squarecircleoffice.com/collections/new-in",
+      "descriptionUrl": "https://squarecircleoffice.com/pages/contact",
+      "logo": {
+        "src": "/assets/brands/square-circle/avatar.png",
+        "alt": "SQUARE CIRCLE brand profile image",
+        "width": 127,
+        "height": 46
+      },
+      "locationNote": "Chongqing · Established in 2016"
+    },
+    "centeredEntry": true,
+    "campaignImage": {
+      "src": "/assets/campaigns/square-circle.png",
+      "width": 1178,
+      "height": 1520,
+      "alt": "SQUARE CIRCLE leather jacket campaign"
+    },
+    "textLogo": true
+  }
+]

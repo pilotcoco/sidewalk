@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-12-03T08:25:31.255159+00:00",
+  "selectedNotes": 10,
+  "firstNoteId": "678e0fa4000000001801e344",
+  "sourceProducts": 2,
+  "generatedConcepts": 8,
+  "skuRecords": 24,
+  "emptySkuRecords": 8,
+  "noteImages": 63,
+  "productPageImages": 12,
+  "imageFiles": 76,
+  "totalImageBytes": 26336394,
+  "rasterDecodeVerified": true,
+  "sha256Verified": true,
+  "imageAspectRatio": "1:1",
+  "squareImageFiles": 76,
+  "originalImagesPreserved": 76,
+  "cropPixelsVerified": true
+}

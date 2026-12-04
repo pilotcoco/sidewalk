@@ -1,0 +1,52 @@
+{
+  "railSnapshots": [
+    {
+      "avatarsInRail": true,
+      "navigationFits": true,
+      "ownDoesNotOverlapVisitors": true,
+      "pageOverflow": false,
+      "viewport": 640,
+      "widths": [
+        44.796875,
+        550.3984375,
+        44.8046875
+      ]
+    },
+    {
+      "avatarsInRail": true,
+      "navigationFits": true,
+      "ownDoesNotOverlapVisitors": true,
+      "pageOverflow": false,
+      "viewport": 901,
+      "widths": [
+        63.0625,
+        774.8671875,
+        63.0703125
+      ]
+    },
+    {
+      "avatarsInRail": true,
+      "navigationFits": true,
+      "ownDoesNotOverlapVisitors": true,
+      "pageOverflow": false,
+      "viewport": 1440,
+      "widths": [
+        100.796875,
+        1238.3984375,
+        100.8046875
+      ]
+    },
+    {
+      "avatarsInRail": true,
+      "navigationFits": true,
+      "ownDoesNotOverlapVisitors": true,
+      "pageOverflow": false,
+      "viewport": 1920,
+      "widths": [
+        134.3984375,
+        1651.1953125,
+        134.40625
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "hover": [
+    {
+      "name": "Rarely Alike",
+      "opacity": "1",
+      "transform": "matrix(1.045, 0, 0, 1.045, 0, 0)"
+    },
+    {
+      "name": "Medium Well",
+      "opacity": "1",
+      "transform": "matrix(1.045, 0, 0, 1.045, 0, 0)"
+    },
+    {
+      "name": "CDOU",
+      "opacity": "1",
+      "transform": "matrix(1.045, 0, 0, 1.045, 0, 0)"
+    },
+    {
+      "name": "SQUARE CIRCLE",
+      "opacity": "1",
+      "transform": "matrix(1.045, 0, 0, 1.045, 0, 0)"
+    }
+  ],
+  "reducedEntrances": [
+    {
+      "id": "store-01",
+      "stage": "street",
+      "walker": "1"
+    },
+    {
+      "id": "store-02",
+      "stage": "street",
+      "walker": "1"
+    },
+    {
+      "id": "store-05",
+      "stage": "street",
+      "walker": "1"
+    },
+    {
+      "id": "store-03",
+      "stage": "street",
+      "walker": "1"
+    },
+    {
+      "id": "store-04",
+      "stage": "street",
+      "walker": "1"
+    }
+  ],
+  "normalWidths": [
+    1280,
+    795
+  ],
+  "reducedWidths": [
+    1280,
+    795
+  ],
+  "normalReverse": "Original house positions restored; focus returned from matching rail link",
+  "normalCdouTop": 79.8203125,
+  "headerHeight": 80,
+  "cdouHomepageCount": 10,
+  "cdouStoreCount": 10,
+  "shoppingState": "No cart, wishlist or outfit mutations during QA",
+  "consoleWarnings": [],
+  "consoleErrors": []
+}

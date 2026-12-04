@@ -1,0 +1,375 @@
+{
+  "stores": [
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "Form & Fold",
+      "url": "http://127.0.0.1:5173/stores/form-and-fold",
+      "y": 755,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-01-product-005",
+        "panels": 1,
+        "previous": "store-01-product-004",
+        "selected": "store-01-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-01-product-008",
+        "selected": "store-01-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    },
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "Petal Frequency",
+      "url": "http://127.0.0.1:5173/stores/petal-frequency",
+      "y": 0,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-02-product-005",
+        "panels": 1,
+        "previous": "store-02-product-004",
+        "selected": "store-02-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-02-product-008",
+        "selected": "store-02-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    },
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "Between Reeds",
+      "url": "http://127.0.0.1:5173/stores/between-reeds",
+      "y": 0,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-03-product-005",
+        "panels": 1,
+        "previous": "store-03-product-004",
+        "selected": "store-03-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-03-product-008",
+        "selected": "store-03-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    },
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "Still Room",
+      "url": "http://127.0.0.1:5173/stores/still-room",
+      "y": 0,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-04-product-005",
+        "panels": 1,
+        "previous": "store-04-product-004",
+        "selected": "store-04-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-04-product-008",
+        "selected": "store-04-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    },
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "Cut & Matter",
+      "url": "http://127.0.0.1:5173/stores/cut-and-matter",
+      "y": 0,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-05-product-005",
+        "panels": 1,
+        "previous": "store-05-product-004",
+        "selected": "store-05-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-05-product-008",
+        "selected": "store-05-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    },
+    {
+      "avatarWidth": 144,
+      "cards": 8,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "contentWidth": 1296,
+      "leftRail": false,
+      "overflow": 0,
+      "title": "A Small Hem",
+      "url": "http://127.0.0.1:5173/stores/a-small-hem",
+      "y": 0,
+      "firstRow": {
+        "fullWidth": true,
+        "next": "store-06-product-005",
+        "panels": 1,
+        "previous": "store-06-product-004",
+        "selected": "store-06-product-002",
+        "top": 103.9609375
+      },
+      "secondRow": {
+        "next": null,
+        "panels": 1,
+        "previous": "store-06-product-008",
+        "selected": "store-06-product-005",
+        "top": 103.9609375
+      },
+      "closed": {
+        "focus": "View Soft-brim hat details",
+        "panels": 0
+      }
+    }
+  ],
+  "reference": "ROARINGWILD product click opened a full-width panel below its row while URL remained the homepage.",
+  "firstOpen": {
+    "gridWidth": 1166.40625,
+    "leftRail": false,
+    "next": "store-01-product-005",
+    "panelWidth": 1166.40625,
+    "panels": 1,
+    "previous": "store-01-product-004",
+    "selected": "store-01-product-001",
+    "top": 103.9609375,
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-001-detail"
+  },
+  "close": {
+    "focus": "View Folded cotton shirt details",
+    "panels": 0,
+    "top": 103.9609375,
+    "url": "http://127.0.0.1:5173/stores/form-and-fold"
+  },
+  "rowTwo": {
+    "panels": 1,
+    "previous": "store-01-product-008",
+    "top": 103.9609375,
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-005-detail"
+  },
+  "sku": {
+    "soldOutDisabled": true,
+    "addDisabled": true,
+    "before": {
+      "top": 45.9609375,
+      "y": 1282
+    },
+    "after": {
+      "bag": "Bag (1)",
+      "dialog": false,
+      "feedback": "Added to bag",
+      "top": 45.9609375,
+      "y": 1282
+    }
+  },
+  "detailContent": {
+    "image": "/assets/stores/store-01/products/product-001/detail.svg",
+    "measurements": "Illustrative measurements\nSize\tMeasurements\nS\tChest 98 cm / Length 64 cm\nM\tChest 102 cm / Length 66 cm\nL\tChest 106 cm / Length 68 cm",
+    "openDisclosures": 2,
+    "saved": "true"
+  },
+  "escape": {
+    "focus": "View Folded cotton shirt details",
+    "panels": 0
+  },
+  "refresh": {
+    "bag": "Bag (1)",
+    "panels": 1,
+    "selected": "store-01-product-002",
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-002-detail"
+  },
+  "compact": {
+    "bandHeight": 56,
+    "cardHeight": 405.6015625,
+    "imageOverlap": 0,
+    "location": "http://127.0.0.1:5173/",
+    "y": 2069,
+    "after": {
+      "bag": "Bag (2)",
+      "cardHeight": 405.6015625,
+      "panels": 0,
+      "url": "http://127.0.0.1:5173/",
+      "y": 2069
+    }
+  },
+  "roundTrip": {
+    "before": {
+      "active": "Form & Fold",
+      "y": 2069
+    },
+    "browserBack": {
+      "active": "Form & Fold",
+      "url": "http://127.0.0.1:5173/",
+      "y": 2069
+    },
+    "forward": {
+      "selected": "store-01-product-006",
+      "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-006-detail"
+    },
+    "returnLink": {
+      "active": "Form & Fold",
+      "url": "http://127.0.0.1:5173/",
+      "y": 2069
+    }
+  },
+  "wishlistEntry": {
+    "dialog": false,
+    "panels": 1,
+    "saved": "true",
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-001-detail"
+  },
+  "crossPage": {
+    "bag": "Bag (2)",
+    "saved": "true",
+    "wishlist": "Wishlist (1)"
+  },
+  "widths": [
+    {
+      "avatar": 128,
+      "columns": "241.203px 241.203px 241.203px 241.203px",
+      "content": 1152,
+      "gridWidth": 1036.8125,
+      "overflow": 0,
+      "panelWidth": 1036.8125,
+      "width": 1280
+    },
+    {
+      "avatar": 144,
+      "columns": "273.602px 273.602px 273.602px 273.602px",
+      "content": 1296,
+      "gridWidth": 1166.40625,
+      "overflow": 0,
+      "panelWidth": 1166.40625,
+      "width": 1440
+    },
+    {
+      "avatar": 192,
+      "columns": "370.797px 370.805px 370.797px 370.805px",
+      "content": 1728,
+      "gridWidth": 1555.203125,
+      "overflow": 0,
+      "panelWidth": 1555.203125,
+      "width": 1920
+    }
+  ],
+  "storeQuickAdd": {
+    "bag": "Bag (3)",
+    "panels": 1,
+    "selected": "store-01-product-001",
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-001-detail"
+  },
+  "legacyDirect": {
+    "panels": 1,
+    "selected": "store-02-product-002",
+    "top": 1327.9609375,
+    "url": "http://127.0.0.1:5173/stores/petal-frequency#store-02-product-002-detail",
+    "stable": {
+      "focus": false,
+      "top": 1327.9609375,
+      "url": "http://127.0.0.1:5173/stores/petal-frequency#store-02-product-002-detail"
+    },
+    "corrected": {
+      "focus": "H2",
+      "selected": "store-01-product-002",
+      "top": 103.9609375,
+      "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-002-detail"
+    },
+    "refreshed": {
+      "focus": "H2",
+      "top": 103.9609375,
+      "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-002-detail"
+    }
+  },
+  "foreignHash": {
+    "cards": 8,
+    "panels": 0,
+    "y": 0
+  },
+  "cart": "Bag (3)\n\nFORM & FOLD\n\nFolded cotton shirt\n\nSilver / M\n\n$285\n\n−\n+\nRemove\nSubtotal\n$285\n\nUSD · Checkout is unavailable in this demo.\n\nContinue exploring",
+  "cleanup": {
+    "bagText": "Bag (0)\nYour bag is empty.\n\nGo where your taste takes you.\n\nContinue exploring",
+    "counts": {
+      "bag": "Bag (0)",
+      "wishlist": "Wishlist"
+    }
+  },
+  "automated": {
+    "tests": 31,
+    "files": 6,
+    "typecheck": "pass",
+    "build": "pass",
+    "jsKilobytes": 524.92,
+    "warning": "Vite chunk exceeds 500 kB"
+  },
+  "notes": [
+    "Initial legacy-anchor positioning failed; moved normalization out of layout effect and verified first load plus refresh at 103.96px with H2 focus.",
+    "Selecting the already-current Form & Fold designer link retained its position; the other five entries started at y=0.",
+    "Outfit persistence and equip/remove behavior are covered by shared state tests. No Avatar rendering is implemented in Phase 05.",
+    "Main photos, secondary SVG studies, specifications, brands and addresses remain illustrative."
+  ],
+  "final": {
+    "bag": "Bag (0)",
+    "panels": 1,
+    "top": 103.9609375,
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-001-detail",
+    "wishlist": "Wishlist"
+  }
+}

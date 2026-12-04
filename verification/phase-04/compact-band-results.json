@@ -1,0 +1,219 @@
+{
+  "phase": 4,
+  "revision": "Compact two-row action band",
+  "date": "2026-12-02",
+  "layouts": [
+    {
+      "bandHeight": 56,
+      "font": "11px",
+      "id": "store-01-product-001",
+      "imageHeight": 317.6015625,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "centerDifference": 0,
+      "font": "11px",
+      "id": "store-02-product-001",
+      "imageHeight": 402.828125,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "centerDifference": -0.00390625,
+      "font": "11px",
+      "id": "store-04-product-001",
+      "imageHeight": 627.2734375,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "font": "11px",
+      "id": "store-05-product-001",
+      "imageHeight": 522.5,
+      "overlap": 0,
+      "parentClip": "none",
+      "parentTransform": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    {
+      "bandHeight": 56,
+      "font": "11px",
+      "id": "store-06-product-001",
+      "imageHeight": 507.390625,
+      "overlap": 0,
+      "parentClip": "inset(0px 0px 0%)",
+      "parentTransform": "none"
+    },
+    {
+      "bandHeight": 56,
+      "font": "11px",
+      "id": "store-03-product-001",
+      "imageHeight": 413.9921875,
+      "overlap": 0
+    }
+  ],
+  "primaryBefore": {
+    "band": {
+      "bottom": 415.34814453125,
+      "height": 56,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 359.34814453125,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 359.34814453125
+    },
+    "card": {
+      "bottom": 447.34814453125,
+      "height": 405.60162353515625,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 41.74652099609375,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 41.74652099609375
+    },
+    "disabled": true,
+    "font": "11px",
+    "image": {
+      "bottom": 359.34814453125,
+      "height": 317.60162353515625,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 41.74652099609375,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 41.74652099609375
+    },
+    "panel": {
+      "bottom": 415.34814453125,
+      "height": 56,
+      "left": 201.59375,
+      "right": 519.1953125,
+      "top": 359.34814453125,
+      "width": 317.6015625,
+      "x": 201.59375,
+      "y": 359.34814453125
+    },
+    "swatch": {
+      "bottom": 380.34814453125,
+      "height": 12,
+      "left": 341.390625,
+      "right": 353.390625,
+      "top": 368.34814453125,
+      "width": 12,
+      "x": 341.390625,
+      "y": 368.34814453125
+    }
+  },
+  "soldOutDisabled": true,
+  "beforeQuickAdd": {
+    "cardHeight": 405.6015625,
+    "imageHeight": 317.6015625,
+    "url": "http://127.0.0.1:5173/",
+    "y": 2069
+  },
+  "afterQuickAdd": {
+    "bag": "Bag (1)",
+    "cardHeight": 405.6015625,
+    "dialogOpen": false,
+    "feedback": "Added to bag",
+    "imageHeight": 317.6015625,
+    "url": "http://127.0.0.1:5173/",
+    "y": 2069
+  },
+  "keyboardColor": {
+    "card": "store-03-product-001",
+    "label": "Ink green",
+    "x": 343.1875
+  },
+  "keyboardBeforeAdd": {
+    "label": "S — add to bag",
+    "y": 7512
+  },
+  "keyboardAfterAdd": {
+    "bag": "Bag (2)",
+    "dialogOpen": false,
+    "feedback": "Added to bag",
+    "y": 7512
+  },
+  "storeGrids": [
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-01-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-02-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-03-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-04-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-05-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    },
+    {
+      "bandHeight": 56,
+      "count": 8,
+      "font": "11px",
+      "id": "store-06-product-001",
+      "imageHeight": 342,
+      "overlap": 0
+    }
+  ],
+  "pointerIntoBand": {
+    "focusWithin": false,
+    "hover": true,
+    "panelVisibility": "visible"
+  },
+  "desktop1280": {
+    "bandHeight": 56,
+    "cardWidth": 241.203125,
+    "font": "11px",
+    "scrollWidth": 1280,
+    "viewport": 1280
+  },
+  "cleanup": [
+    "Wishlist",
+    "Account",
+    "Bag (0)"
+  ],
+  "automated": {
+    "tests": 26,
+    "testFiles": 5,
+    "result": "TypeScript, Vitest and production build passed",
+    "mainJsKb": 520.64
+  },
+  "limits": [
+    "Reduced-motion visual branch has not been browser-emulated.",
+    "The 56px action band reserves its height at rest to prevent hover layout shifts.",
+    "Real checkout, inline details and visible avatar rendering are outside Phase 04."
+  ],
+  "status": "Phase 04 implementation and compact Hover revision complete; waiting for user visual acceptance. Phase 05 has not started."
+}

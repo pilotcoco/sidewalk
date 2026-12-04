@@ -1,0 +1,145 @@
+{
+  "initial": {
+    "clusterHeight": 128,
+    "groupTop": 144,
+    "offset": "0px",
+    "user": {
+      "bottom": 257.59375,
+      "height": 89.59375,
+      "left": 1371.515625,
+      "right": 1416.3125,
+      "top": 168,
+      "width": 44.796875,
+      "x": 1371.515625,
+      "y": 168
+    },
+    "visitor": {
+      "bottom": 189.9453125,
+      "height": 51.1953125,
+      "left": 1320.09375,
+      "right": 1345.6875,
+      "top": 138.75,
+      "width": 25.59375,
+      "x": 1320.09375,
+      "y": 138.75
+    },
+    "walker": {
+      "bottom": 319.09375,
+      "height": 151.09375,
+      "left": 1361.9140625,
+      "right": 1425.9140625,
+      "top": 168,
+      "width": 64,
+      "x": 1361.9140625,
+      "y": 168
+    },
+    "y": 0
+  },
+  "down": {
+    "bob": "user-walk-bob",
+    "direction": "down",
+    "frame": "25% 0%",
+    "groupTop": 144,
+    "motion": "walking",
+    "offset": "218.16731141199227px",
+    "top": 386.1672973632813,
+    "y": 405
+  },
+  "stopped": {
+    "bob": "none",
+    "motion": "idle",
+    "offset": "218.16731141199227px"
+  },
+  "up": {
+    "direction": "up",
+    "frame": "25% 100%",
+    "motion": "walking",
+    "offset": "121.20406189555126px",
+    "top": 289.2040710449219,
+    "y": 225
+  },
+  "bottom": {
+    "groupTop": 144,
+    "viewport": 900,
+    "walker": {
+      "bottom": 875.953125,
+      "height": 151.09375,
+      "left": 1361.9140625,
+      "right": 1425.9140625,
+      "top": 724.859375,
+      "width": 64,
+      "x": 1361.9140625,
+      "y": 724.859375
+    },
+    "y": 1034.5
+  },
+  "narrow": {
+    "groupTop": 144,
+    "overflow": 0,
+    "userSize": {
+      "bottom": 767.59375,
+      "height": 89.59375,
+      "left": 632.59375,
+      "right": 677.390625,
+      "top": 678,
+      "width": 44.796875,
+      "x": 632.59375,
+      "y": 678
+    },
+    "viewport": 852,
+    "visitorSize": {
+      "bottom": 201.4453125,
+      "height": 51.1953125,
+      "left": 639.203125,
+      "right": 664.796875,
+      "top": 150.25,
+      "width": 25.59375,
+      "x": 639.203125,
+      "y": 150.25
+    },
+    "walker": {
+      "bottom": 828.09375,
+      "height": 151.09375,
+      "left": 622.9921875,
+      "right": 686.9921875,
+      "top": 677,
+      "width": 64,
+      "x": 622.9921875,
+      "y": 677
+    },
+    "width": 687
+  },
+  "homeStill": {
+    "groupTop": 144,
+    "offset": "234.08985408116735px",
+    "store": "Still Room",
+    "userTop": 402.08984375,
+    "y": 10487.5
+  },
+  "homeNext": {
+    "nextTop": 144,
+    "offset": "354.4937984496124px",
+    "oldBottom": 79.96875,
+    "oldClip": "inset(276.828px 0px 0px)",
+    "oldTop": -132.828125,
+    "store": "Cut & Matter",
+    "userTop": 522.4937744140625,
+    "y": 15228
+  },
+  "finalState": {
+    "bag": "Bag (0)",
+    "wishlist": "Wishlist"
+  },
+  "logs": [],
+  "automated": {
+    "typecheck": "pass",
+    "tests": 38,
+    "files": 7,
+    "build": "pass"
+  },
+  "cleanup": {
+    "temporaryTab": "closed",
+    "viewportOverride": "reset",
+    "commerceData": "unchanged"
+  }
+}

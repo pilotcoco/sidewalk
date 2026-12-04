@@ -1,0 +1,2154 @@
+[
+  {
+    "path": "/assets/favicon.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-02.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-03.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-04.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-05.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-06.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-07.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-08.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-09.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-10.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-11.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-12.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-13.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-14.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-15.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-16.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/hero/hero-17.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-01/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-02/textures/pattern.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-03/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-04/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-05/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/lookbook/study-01.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/physical-store/studio.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-001/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-001/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-002/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-002/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-003/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-003/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-004/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-004/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-005/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-005/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-006/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-006/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-007/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-007/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-008/detail.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/products/product-008/main.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "path": "/assets/stores/store-06/storefront.svg",
+    "source": "Original code-drawn Phase 01 placeholder",
+    "generator": "scripts/create-placeholder-assets.py",
+    "usage": "Replaceable demo fixture; not real brand photography or final avatar art"
+  },
+  {
+    "id": "hero-01",
+    "path": "/assets/hero/hero-01.webp",
+    "source": "https://unsplash.com/photos/woman-wearing-coat-aHm10GVjiPg",
+    "downloadUrl": "https://images.unsplash.com/photo-1559475492-145fc3848552?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Keith Morales",
+    "alt": "Architectural coat silhouette in a fashion portrait",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 73250,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-02",
+    "path": "/assets/hero/hero-02.webp",
+    "source": "https://unsplash.com/photos/woman-in-yellow-dress-with-colorful-fans-G0-DoiEEgJM",
+    "downloadUrl": "https://images.unsplash.com/photo-1768089499977-b0cf36a14f78?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Marina Nazina",
+    "alt": "Yellow dress and colorful sculptural fans",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 150586,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-03",
+    "path": "/assets/hero/hero-03.webp",
+    "source": "https://unsplash.com/photos/a-woman-in-a-beige-dress-and-coat-walks-outdoors-Jbw7IxgA87k",
+    "downloadUrl": "https://images.unsplash.com/photo-1764179690247-df7f4014def7?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "amin naderloei",
+    "alt": "A woman walking outdoors in a flowing beige outfit",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 55122,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-04",
+    "path": "/assets/hero/hero-04.webp",
+    "source": "https://unsplash.com/photos/a-close-up-view-of-a-white-fabric-hFvWfVxHlaY",
+    "downloadUrl": "https://images.unsplash.com/photo-1631737859822-d954fbb08f5f?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Susan Wilkinson",
+    "alt": "Champagne silk folds in natural light",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 74470,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-05",
+    "path": "/assets/hero/hero-05.webp",
+    "source": "https://unsplash.com/photos/a-person-wearing-a-colorful-dress-co60T2rOIHE",
+    "downloadUrl": "https://images.unsplash.com/photo-1666635228066-b2638dbe6503?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Bereczki Domokos",
+    "alt": "Colorful contemporary dress, fashion portrait",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 194500,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-06",
+    "path": "/assets/hero/hero-06.webp",
+    "source": "https://unsplash.com/photos/young-woman-in-a-pink-furry-coat-and-dress-OhWyJ0Ec3xQ",
+    "downloadUrl": "https://images.unsplash.com/photo-1775036191153-fec28994d5fc?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Liviu Boldis",
+    "alt": "A soft pink coat and dress in an editorial portrait",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 76970,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-07",
+    "path": "/assets/hero/hero-07.webp",
+    "source": "https://unsplash.com/photos/a-woman-in-a-trench-coat-posing-for-a-picture-L0UEzixY27s",
+    "downloadUrl": "https://images.unsplash.com/photo-1724709972210-4beb408de580?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Gabriel Dizzi",
+    "alt": "Trench coat and expressive fashion styling",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 65372,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-08",
+    "path": "/assets/hero/hero-08.webp",
+    "source": "https://unsplash.com/photos/a-woman-poses-elegantly-in-a-colorful-dress-i20U__s0Kj8",
+    "downloadUrl": "https://images.unsplash.com/photo-1743015854594-f0233225c7d5?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Shiv Narayan Das",
+    "alt": "A colorful dress in an outdoor fashion portrait",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 75464,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-09",
+    "path": "/assets/hero/hero-09.webp",
+    "source": "https://unsplash.com/photos/a-close-up-view-of-a-silver-fabric-YuoaQtYPdqE",
+    "downloadUrl": "https://images.unsplash.com/photo-1631663026562-1f55f0ecac3e?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Susan Wilkinson",
+    "alt": "Sculptural silver silk texture",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 51518,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-10",
+    "path": "/assets/hero/hero-10.webp",
+    "source": "https://unsplash.com/photos/a-boutique-clothing-store-interior-with-dresses-and-accessories-wNudbCFp78k",
+    "downloadUrl": "https://images.unsplash.com/photo-1769107805511-0bb7075fca27?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Caroline Badran",
+    "alt": "Dresses and accessories inside a boutique",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 114134,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-11",
+    "path": "/assets/hero/hero-11.webp",
+    "source": "https://unsplash.com/photos/a-close-up-view-of-a-yellow-fabric-Sgy927c5HWY",
+    "downloadUrl": "https://images.unsplash.com/photo-1719059821311-f2bfafcdcba2?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Sonia",
+    "alt": "Yellow silk, light and shadow",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 201268,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-12",
+    "path": "/assets/hero/hero-12.webp",
+    "source": "https://unsplash.com/photos/woman-wearing-coat--nR-gvvcmw0",
+    "downloadUrl": "https://images.unsplash.com/photo-1566211312622-ec376ba372b4?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Annie Spratt",
+    "alt": "Vintage monochrome coat portrait",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 128006,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-13",
+    "path": "/assets/hero/hero-13.webp",
+    "source": "https://unsplash.com/photos/woman-in-long-coat-on-sidewalk-4voAN6O9KAw",
+    "downloadUrl": "https://images.unsplash.com/photo-1795061137070-c3186caa561d?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Jon Tyson",
+    "alt": "A long textured coat on a city sidewalk",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 133618,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-14",
+    "path": "/assets/hero/hero-14.webp",
+    "source": "https://unsplash.com/photos/a-woman-in-a-hijab-and-loose-clothing-sits-gracefully-j3Gg3CMiyzs",
+    "downloadUrl": "https://images.unsplash.com/photo-1772714601002-fbb0fea8a911?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Sẹ́gun Toríọlá",
+    "alt": "A seated fashion portrait with flowing layers",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 33968,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-15",
+    "path": "/assets/hero/hero-15.webp",
+    "source": "https://unsplash.com/photos/a-clothing-store-with-clothes-on-racks-and-a-mirror-Ws0skj_Zzrg",
+    "downloadUrl": "https://images.unsplash.com/photo-1726128449240-6569b63355d2?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Marcin Dyguda",
+    "alt": "A clothing studio with rails and a mirror",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 113608,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-16",
+    "path": "/assets/hero/hero-16.webp",
+    "source": "https://unsplash.com/photos/stylish-boutique-interior-with-clothing-racks-plants-and-warm-lighting-uNnx31GSPxk",
+    "downloadUrl": "https://images.unsplash.com/photo-1784537642955-9d371c0cbf91?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Jie Yeu Teoh",
+    "alt": "Warm light and curated rails in a boutique",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 189802,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "id": "hero-17",
+    "path": "/assets/hero/hero-17.webp",
+    "source": "https://unsplash.com/photos/clothing-racks-filled-with-colorful-garments-in-a-store-Kaqi_fX8LfE",
+    "downloadUrl": "https://images.unsplash.com/photo-1776000680544-ebf0989a71df?fit=crop&w=720&h=960&q=82&fm=webp",
+    "author": "Farida Tania",
+    "alt": "Colorful garments arranged on boutique rails",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Illustrative editorial demo mood image; not a real Sidewalk brand, designer or Shanghai studio endorsement",
+    "bytes": 168194,
+    "generator": "scripts/fetch-hero-assets.py"
+  },
+  {
+    "path": "/assets/hero/sources.json",
+    "source": "Author and source-page metadata for the 17 public Unsplash photographs",
+    "generator": "scripts/fetch-hero-assets.py",
+    "usage": "Provenance metadata, not a visual asset"
+  },
+  {
+    "path": "/assets/shared/products/shirt-01.webp",
+    "source": "https://unsplash.com/photos/white-button-up-shirt-hanging-on-black-metal-bar-2yJFGX0tB-U",
+    "author": "Nimble Made",
+    "alt": "White button-front shirt, illustrative sample",
+    "downloadUrl": "https://images.unsplash.com/photo-1603252110971-b8a57087be18?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 62844
+  },
+  {
+    "path": "/assets/shared/products/shirt-02.webp",
+    "source": "https://unsplash.com/photos/a-white-t-shirt-hanging-on-a-white-wall-fiA7sq2PdnQ",
+    "author": "Jonathan Mattson",
+    "alt": "A white cotton T-shirt hanging on a light wall",
+    "downloadUrl": "https://images.unsplash.com/photo-1722310752951-4d459d28c678?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 34600
+  },
+  {
+    "path": "/assets/shared/products/shirt-03.webp",
+    "source": "https://unsplash.com/photos/black-crew-neck-shirt-on-white-plastic-clothes-hanger-h9PloDS-r_U",
+    "author": "420 FourTwoO",
+    "alt": "A dark T-shirt on a hanger",
+    "downloadUrl": "https://images.unsplash.com/photo-1604898426743-ed3d1ace7bf6?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 216326
+  },
+  {
+    "path": "/assets/shared/products/shirt-04.webp",
+    "source": "https://unsplash.com/photos/white-dress-shirt-hanging-on-clothes-hanger-e8sbQNYEwX8",
+    "author": "Fallon Michael",
+    "alt": "White shirt against a dark backdrop",
+    "downloadUrl": "https://images.unsplash.com/photo-1579664531470-ac357f8f8e2b?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 97154
+  },
+  {
+    "path": "/assets/shared/products/shirt-05.webp",
+    "source": "https://unsplash.com/photos/white-crew-neck-shirt-on-hanger-phCxp0DLd4c",
+    "author": "charlesdeluvio",
+    "alt": "A white cotton top on a hanger",
+    "downloadUrl": "https://images.unsplash.com/photo-1511500587571-7b710abffba7?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 26834
+  },
+  {
+    "path": "/assets/shared/products/trousers-01.webp",
+    "source": "https://unsplash.com/photos/woman-in-white-shirt-and-trousers-Ok9zDSlE2bI",
+    "author": "engin akyurt",
+    "alt": "Linen wide-leg trousers, studio view",
+    "downloadUrl": "https://images.unsplash.com/photo-1789110853687-71692f0e86be?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 29822
+  },
+  {
+    "path": "/assets/shared/products/trousers-02.webp",
+    "source": "https://unsplash.com/photos/brown-linen-trousers-with-drawstring-waist-bFCroqT-RO8",
+    "author": "engin akyurt",
+    "alt": "Brown drawstring trousers, studio view",
+    "downloadUrl": "https://images.unsplash.com/photo-1789110520148-bb52ba37759b?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 59942
+  },
+  {
+    "path": "/assets/shared/products/trousers-03.webp",
+    "source": "https://unsplash.com/photos/person-wearing-gray-dress-pants-with-camera-kg3N8vqvMd8",
+    "author": "Clem Onojeghuo",
+    "alt": "Relaxed gray tailored trousers",
+    "downloadUrl": "https://images.unsplash.com/photo-1493357335960-4583bfa6f8d9?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 332992
+  },
+  {
+    "path": "/assets/shared/products/dress-01.webp",
+    "source": "https://unsplash.com/photos/blue-floral-dress-hanging-on-a-rack-outdoors-clothesline-2EKY6Nrm6cQ",
+    "author": "mdreza jalali",
+    "alt": "Blue floral dress in dappled daylight",
+    "downloadUrl": "https://images.unsplash.com/photo-1760097679488-f808c6aca11d?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 317282
+  },
+  {
+    "path": "/assets/shared/products/dress-02.webp",
+    "source": "https://unsplash.com/photos/orange-dress-on-clothing-rack-Fsg5b9MfuXo",
+    "author": "Noah Page",
+    "alt": "Orange dress hanging by a window",
+    "downloadUrl": "https://images.unsplash.com/photo-1794180487902-d8f7b8e024dc?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 283492
+  },
+  {
+    "path": "/assets/shared/products/dress-03.webp",
+    "source": "https://unsplash.com/photos/white-floral-lace-sleeveless-dress-B_P6nONZk58",
+    "author": "Cate Bligh",
+    "alt": "Pale lace dress on a hanger",
+    "downloadUrl": "https://images.unsplash.com/photo-1591221662157-6f62de5508eb?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 161266
+  },
+  {
+    "path": "/assets/shared/products/shoes-01.webp",
+    "source": "https://unsplash.com/photos/person-wearing-black-leather-shoes-jvFTj_OKVHQ",
+    "author": "Sindy Süßengut",
+    "alt": "Black Mary Jane shoes, illustrative sample",
+    "downloadUrl": "https://images.unsplash.com/photo-1622012339635-9b94f510443b?w=900&h=1125&fit=crop&fm=webp&q=84",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "usage": "Shared illustrative demo product photography; no endorsement or actual SKU claim",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "bytes": 455228
+  },
+  {
+    "path": "/assets/shared/products/sources.json",
+    "source": "Curated product photo provenance metadata",
+    "generator": "scripts/fetch-storefront-assets.py",
+    "usage": "Provenance metadata, not an image"
+  },
+  {
+    "path": "/assets/avatars/base/body.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/base/body.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/base/warm.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/base/warm.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/base/light.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/base/light.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hair/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hair/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hair/auburn.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hair/auburn.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hair/crop.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hair/crop.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/default.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-01-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-01-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-02-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-02-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-03-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-03-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-04-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-04-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-05-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-05-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/tops/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/tops/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/bottoms/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/bottoms/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/outerwear/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/outerwear/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/dresses/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/dresses/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/hats/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/hats/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-06-01.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/shoes/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/avatars/animations/shoes/store-06-02.png",
+    "source": "Original code-drawn Phase 06 pixel fashion study",
+    "generator": "scripts/create-avatar-sprites.py",
+    "usage": "Replaceable demo sprite; no supplied character reference available"
+  },
+  {
+    "path": "/assets/shared/image-unavailable.svg",
+    "source": "Original code-drawn Phase 07 neutral image fallback",
+    "usage": "Preserve image geometry when a local photograph cannot load"
+  }
+]

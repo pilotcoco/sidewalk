@@ -1,0 +1,37 @@
+[
+  {
+    "path": "/assets/campaigns/roaringwild.png",
+    "source": "/Users/qixiaoyin/Desktop/roaringwild.png",
+    "sha256": "33d94a37f262fc96df141a5d9ca4614631ceb07b1b6d9e9e40ede46d4d525c00",
+    "width": 1448,
+    "height": 704
+  },
+  {
+    "path": "/assets/campaigns/rarely-alike.png",
+    "source": "/Users/qixiaoyin/Desktop/rarelyalike.png",
+    "sha256": "ae947cdce941820d8b3b12d81678fe0189913f43741ceb799c76a5989d984327",
+    "width": 2458,
+    "height": 1652
+  },
+  {
+    "path": "/assets/campaigns/square-circle.png",
+    "source": "/Users/qixiaoyin/Desktop/squarecircle.png",
+    "sha256": "f8d3735e25378c21fa72eb28cbbd1126710c5f101af62abaf61104a9d965535e",
+    "width": 1178,
+    "height": 1520
+  },
+  {
+    "path": "/assets/campaigns/medium-well.png",
+    "source": "/Users/qixiaoyin/Desktop/mediumwell.png",
+    "sha256": "138364511e8a63ecbcbfdb1922f4211e09c7ffa830694622255353709a5aa832",
+    "width": 1194,
+    "height": 1082
+  },
+  {
+    "path": "/assets/campaigns/medium-well-pattern.png",
+    "source": "/Users/qixiaoyin/Desktop/image 105.png",
+    "sha256": "d323e276d03b6848b160a1ca1565df530bce64c03c3bfcd7f2fdb75be2f33c19",
+    "width": 2094,
+    "height": 1440
+  }
+]

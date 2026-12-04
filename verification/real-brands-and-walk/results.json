@@ -1,0 +1,329 @@
+{
+  "brandHomeEvidence": {
+    "heroLoaded": true,
+    "overflow": false,
+    "presence": 5,
+    "stores": [
+      {
+        "cards": 12,
+        "name": "ROARINGWILD"
+      },
+      {
+        "cards": 12,
+        "name": "Rarely Alike"
+      },
+      {
+        "cards": 12,
+        "name": "CDOU"
+      },
+      {
+        "cards": 12,
+        "name": "SQUARE CIRCLE"
+      },
+      {
+        "cards": 12,
+        "name": "MediumWell"
+      }
+    ],
+    "width": 1280
+  },
+  "brandStoreEvidence": [
+    {
+      "cards": 30,
+      "gallery": 10,
+      "overflow": false,
+      "panels": 1,
+      "previewOnly": false,
+      "source": "https://roaringwild.com/products/roaringwild-x-hokow-blade-racing-sneaker-1",
+      "title": "ROARINGWILD",
+      "url": "http://127.0.0.1:5173/stores/roaringwild#roaringwild-9139186008219-detail"
+    },
+    {
+      "cards": 30,
+      "gallery": 5,
+      "overflow": false,
+      "panels": 1,
+      "previewOnly": false,
+      "source": "https://rarelyalike.com/products/classique-straight-eco-leather-skirt-副本",
+      "title": "Rarely Alike",
+      "url": "http://127.0.0.1:5173/stores/rarely-alike#rarely-alike-8205046349860-detail"
+    },
+    {
+      "cards": 30,
+      "gallery": 5,
+      "overflow": false,
+      "panels": 1,
+      "previewOnly": false,
+      "source": "https://www.xiaohongshu.com/pc/goods/675d44395677c90001d9ecc9",
+      "title": "CDOU",
+      "url": "http://127.0.0.1:5173/stores/cdou#cdou-675e5bf4000000000600d3aa-detail"
+    },
+    {
+      "cards": 30,
+      "gallery": 17,
+      "overflow": true,
+      "panels": 1,
+      "previewOnly": false,
+      "source": "https://squarecircleoffice.com/products/wool-cable-knit-belted-midi-cardigan",
+      "title": "SQUARE CIRCLE",
+      "url": "http://127.0.0.1:5173/stores/square-circle#square-circle-10518355378434-detail"
+    },
+    {
+      "cards": 30,
+      "gallery": 7,
+      "overflow": false,
+      "panels": 1,
+      "previewOnly": true,
+      "source": "https://www.xiaohongshu.com/explore/6ab2144800000000310111eb",
+      "title": "Medium Well",
+      "url": "http://127.0.0.1:5173/stores/medium-well#medium-well-6ab2144800000000310111eb-detail"
+    }
+  ],
+  "squareGalleryEvidence": {
+    "overflow": false,
+    "panelWidth": 1036.8125,
+    "selected": "View image 17 of 17",
+    "src": "/assets/brands/square-circle/10518355378434-17.jpg",
+    "thumbsScroll": 1146,
+    "thumbsWidth": 481
+  },
+  "categoryEvidence": {
+    "avatar": true,
+    "brands": [
+      "ROARINGWILD",
+      "Rarely Alike",
+      "CDOU",
+      "SQUARE CIRCLE",
+      "Medium Well"
+    ],
+    "count": 52,
+    "overflow": false,
+    "title": "Bottoms",
+    "url": "http://127.0.0.1:5174/categories/bottoms",
+    "visitors": 0
+  },
+  "compactCategoryEvidence": {
+    "avatar": true,
+    "cards": 71,
+    "height": 852,
+    "overflow": false,
+    "url": "http://127.0.0.1:5174/categories/tops",
+    "width": 695
+  },
+  "topsEvidence": {
+    "avatar": true,
+    "brands": [
+      "ROARINGWILD",
+      "Rarely Alike",
+      "CDOU",
+      "SQUARE CIRCLE",
+      "Medium Well"
+    ],
+    "cards": 71,
+    "overflow": false,
+    "url": "http://127.0.0.1:5174/categories/tops"
+  },
+  "productionBaseline": {
+    "bag": "Bag (0)",
+    "outfit": []
+  },
+  "independentHeartsEvidence": {
+    "bag": "Bag (0)",
+    "burst": true,
+    "burstAnimation": "try-on-heart",
+    "outfit": [
+      "cdou-69e602a00000000023005e8e"
+    ],
+    "pressed": [
+      "cdou-69e603240000000022027e18",
+      "cdou-69e602a00000000023005e8e"
+    ]
+  },
+  "heartReloadEvidence": {
+    "bag": "Bag (0)",
+    "pressed": [
+      "cdou-69e603240000000022027e18",
+      "cdou-69e602a00000000023005e8e"
+    ]
+  },
+  "mixedBagEvidence": {
+    "lines": [
+      {
+        "price": "CNY 590",
+        "sku": "cdou-675e5bf4000000000600d3aa-variant-1"
+      },
+      {
+        "price": "$108",
+        "sku": "roaringwild-9024359039131-variant-48481839218843"
+      }
+    ],
+    "outfit": [
+      "cdou-675e5bf4000000000600d3aa",
+      "roaringwild-9024359039131"
+    ],
+    "subtotals": [
+      "Subtotal · CNYCNY 590",
+      "Subtotal · USD$108"
+    ]
+  },
+  "purchaseReloadEvidence": {
+    "bag": "Bag (2)",
+    "outfit": [
+      "cdou-675e5bf4000000000600d3aa",
+      "roaringwild-9024359039131"
+    ]
+  },
+  "finalHeroEvidence": {
+    "heroLoaded": true,
+    "idleAnimation": "hero-companion-idle",
+    "motion": "idle",
+    "size": [
+      35.8359375,
+      71.6796875
+    ],
+    "stepAnimation": "pixel-step"
+  },
+  "smallHeroTransition": {
+    "heroAvatar": [
+      44.794921875,
+      89.599609375
+    ],
+    "progress": "1.0000",
+    "visible": "hidden",
+    "width": 1280
+  },
+  "smallHeroArrival": {
+    "introVisible": "hidden",
+    "ownAvatar": [
+      44.796875,
+      89.59375
+    ],
+    "ownVisible": "visible",
+    "progress": "1.0000"
+  },
+  "footerEvidence": [
+    {
+      "phase": "pacing",
+      "height": 720,
+      "overflow": false,
+      "overlapsText": false,
+      "own": {
+        "h": 151.09378051757812,
+        "w": 64,
+        "x": 394.9475708007813,
+        "y": 463.2885437011719
+      },
+      "pacing": "footer-avatar-pace",
+      "text": {
+        "h": 84,
+        "w": 551.703125,
+        "x": 144.6328125,
+        "y": 317.7734375
+      },
+      "walkway": {
+        "h": 220,
+        "w": 551.703125,
+        "x": 144.6328125,
+        "y": 429.7734375
+      },
+      "width": 1280
+    },
+    {
+      "phase": "entering",
+      "height": 720,
+      "overflow": false,
+      "overlapsText": false,
+      "own": {
+        "h": 151.09375,
+        "w": 64,
+        "x": 757.212158203125,
+        "y": 524.0504150390625
+      },
+      "pacing": "none",
+      "text": {
+        "h": 84,
+        "w": 551.703125,
+        "x": 144.6328125,
+        "y": 360.7734375
+      },
+      "walkway": {
+        "h": 220,
+        "w": 551.703125,
+        "x": 144.6328125,
+        "y": 472.7734375
+      },
+      "width": 1280
+    },
+    {
+      "view": "arrived-695",
+      "height": 852,
+      "overflow": false,
+      "overlapsText": false,
+      "own": {
+        "h": 151.09375,
+        "w": 48.65625,
+        "x": 304.2845764160156,
+        "y": 596.40625
+      },
+      "pacing": "footer-avatar-pace",
+      "phase": "pacing",
+      "text": {
+        "h": 84,
+        "w": 537.9296875,
+        "x": 78.53125,
+        "y": 449.90625
+      },
+      "walkway": {
+        "h": 220,
+        "w": 537.9296875,
+        "x": 78.53125,
+        "y": 561.90625
+      },
+      "width": 695
+    }
+  ],
+  "reducedHero": {
+    "motion": "none",
+    "steps": "none"
+  },
+  "reducedFooter": {
+    "height": 852,
+    "overflow": false,
+    "overlapsText": false,
+    "own": {
+      "h": 151.09375,
+      "w": 48.65625,
+      "x": 323.49609375,
+      "y": 596.3125
+    },
+    "pacing": "none",
+    "phase": "pacing",
+    "text": {
+      "h": 84,
+      "w": 537.9296875,
+      "x": 78.53125,
+      "y": 449.8125
+    },
+    "walkway": {
+      "h": 220,
+      "w": 537.9296875,
+      "x": 78.53125,
+      "y": 561.8125
+    },
+    "width": 695
+  },
+  "normalLogs": [],
+  "compactCaptionEvidence": {
+    "overflow": false,
+    "overlap": [],
+    "width": 771
+  },
+  "galleryOverflowFixed": {
+    "overflow": false,
+    "panelWidth": 1036.8125,
+    "selected": "View image 17 of 17",
+    "src": "/assets/brands/square-circle/10518355378434-17.jpg",
+    "thumbsScroll": 1146,
+    "thumbsWidth": 481
+  }
+}

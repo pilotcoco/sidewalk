@@ -1,0 +1,195 @@
+{
+  "phase": "01 — Foundation & Data Architecture",
+  "date": "2026-12-01",
+  "method": "Observed with the in-app browser through CUA; summary transcribed from tool results after the interrupted session lost its in-memory report.",
+  "automated": {
+    "command": "npm run check && npm run build",
+    "typecheck": "passed",
+    "testFiles": 2,
+    "tests": 11,
+    "result": "passed",
+    "productionBuild": "passed",
+    "assetsInManifest": 210,
+    "masterBriefUnchanged": true
+  },
+  "browser": {
+    "storeRoutes": [
+      {
+        "name": "Form & Fold",
+        "path": "/stores/form-and-fold",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "name": "Petal Frequency",
+        "path": "/stores/petal-frequency",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "name": "Between Reeds",
+        "path": "/stores/between-reeds",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "name": "Still Room",
+        "path": "/stores/still-room",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "name": "Cut & Matter",
+        "path": "/stores/cut-and-matter",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "name": "A Small Hem",
+        "path": "/stores/a-small-hem",
+        "products": 8,
+        "designerRail": false,
+        "horizontalOverflow": false,
+        "result": "passed"
+      }
+    ],
+    "streetWidths": [
+      {
+        "viewportWidth": 1280,
+        "columns": [
+          128,
+          1024,
+          128
+        ],
+        "designerLinks": 6,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "viewportWidth": 1440,
+        "columns": [
+          144,
+          1152,
+          144
+        ],
+        "designerLinks": 6,
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "viewportWidth": 1920,
+        "columns": [
+          192,
+          1536,
+          192
+        ],
+        "designerLinks": 6,
+        "horizontalOverflow": false,
+        "result": "passed"
+      }
+    ],
+    "storeWidths": [
+      {
+        "viewportWidth": 1280,
+        "columns": [
+          1152,
+          128
+        ],
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "viewportWidth": 1440,
+        "columns": [
+          1296,
+          144
+        ],
+        "horizontalOverflow": false,
+        "result": "passed"
+      },
+      {
+        "viewportWidth": 1920,
+        "columns": [
+          1728,
+          192
+        ],
+        "horizontalOverflow": false,
+        "result": "passed"
+      }
+    ],
+    "restoration": [
+      {
+        "scenario": "Stable street position → enter store → reload store → Back to the street",
+        "before": {
+          "scrollY": 4431,
+          "activeDesigner": "Between Reeds"
+        },
+        "after": {
+          "scrollY": 4431,
+          "activeDesigner": "Between Reeds"
+        },
+        "result": "passed"
+      },
+      {
+        "scenario": "Logo visit → designer navigation → enter store → browser Back",
+        "afterFix": {
+          "scrollY": 3185.5,
+          "activeDesigner": "Petal Frequency"
+        },
+        "result": "passed",
+        "fix": "POP navigation restores the current street bookmark even when a previous Logo visit left resetStreet in history state."
+      }
+    ],
+    "shoppingEntryDialogs": [
+      {
+        "name": "Wishlist",
+        "opened": true,
+        "escapeClosed": true,
+        "result": "passed"
+      },
+      {
+        "name": "Account",
+        "opened": true,
+        "escapeClosed": true,
+        "result": "passed"
+      },
+      {
+        "name": "Bag (0)",
+        "opened": true,
+        "escapeClosed": true,
+        "result": "passed"
+      }
+    ],
+    "applicationConsole": {
+      "warnings": 0,
+      "errors": 0,
+      "scope": "Log capture during the completed dialog and desktop checks, before the interruption."
+    },
+    "screenshot": "store-1440.jpg",
+    "samplingNote": {
+      "firstSmoothScrollComparison": {
+        "before": 4316.5,
+        "after": 4431,
+        "delta": 114.5
+      },
+      "interpretation": "The initial sample was taken before smooth scrolling settled. A repeated comparison from a stable position restored 4431 exactly."
+    },
+    "notCompletedAfterInterruption": [
+      "Additional manual upward-scroll regression",
+      "Additional unknown-store route check",
+      "Additional final all-image-loaded check",
+      "Home screenshot"
+    ],
+    "limitation": "Browser connection timed out after the user interruption. Earlier successful observations are preserved; uncompleted supplementary checks are not reported as passed."
+  }
+}

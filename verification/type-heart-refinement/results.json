@@ -1,0 +1,33 @@
+{
+  "smallHeartChecks": {
+    "allCorrect": true,
+    "count": 72
+  },
+  "entryTypeChecks": [
+    {
+      "size": "16px",
+      "weight": "600"
+    },
+    {
+      "size": "16px",
+      "weight": "600"
+    },
+    {
+      "size": "16px",
+      "weight": "600"
+    },
+    {
+      "size": "16px",
+      "weight": "600"
+    },
+    {
+      "size": "16px",
+      "weight": "600"
+    },
+    {
+      "size": "16px",
+      "weight": "600"
+    }
+  ],
+  "label": "sidewalk try on"
+}

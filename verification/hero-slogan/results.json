@@ -1,0 +1,420 @@
+{
+  "hero": {
+    "heading": "Go where your\ntaste takes you.",
+    "menus": [
+      "Walk by category",
+      "Walk by designer"
+    ],
+    "subtitle": "Discover 17 independent fashion labels from Shanghai.",
+    "tiles": 17,
+    "weight": "700",
+    "y": 0
+  },
+  "presence": [
+    {
+      "groups": [
+        {
+          "blockHeight": 2135.8984375,
+          "bottom": 761.796875,
+          "clip": "inset(0px)",
+          "id": "store-01",
+          "storeHeight": 2135.8984375,
+          "top": 406
+        },
+        {
+          "blockHeight": 3010.234375,
+          "bottom": 1971.6953125,
+          "clip": "inset(0px)",
+          "id": "store-02",
+          "storeHeight": 3010.234375,
+          "top": 1615.8984375
+        },
+        {
+          "blockHeight": 3134.359375,
+          "bottom": 4981.9296875,
+          "clip": "inset(0px)",
+          "id": "store-03",
+          "storeHeight": 3134.359375,
+          "top": 4626.1328125
+        },
+        {
+          "blockHeight": 5340.4765625,
+          "bottom": 8116.2890625,
+          "clip": "inset(0px)",
+          "id": "store-04",
+          "storeHeight": 5340.4765625,
+          "top": 7760.4921875
+        },
+        {
+          "blockHeight": 4175,
+          "bottom": 13456.765625,
+          "clip": "inset(0px)",
+          "id": "store-05",
+          "storeHeight": 4175,
+          "top": 13100.96875
+        },
+        {
+          "blockHeight": 4324.3125,
+          "bottom": 17631.765625,
+          "clip": "inset(0px)",
+          "id": "store-06",
+          "storeHeight": 4324.3125,
+          "top": 17275.96875
+        }
+      ],
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 1871
+    },
+    {
+      "label": "within-form",
+      "groups": [
+        {
+          "bottom": 761.796875,
+          "clip": 0,
+          "id": "store-01",
+          "top": 406,
+          "visible": true
+        },
+        {
+          "bottom": 1656.6953125,
+          "clip": 0,
+          "id": "store-02",
+          "top": 1300.8984375,
+          "visible": false
+        },
+        {
+          "bottom": 4666.9296875,
+          "clip": 0,
+          "id": "store-03",
+          "top": 4311.1328125,
+          "visible": false
+        },
+        {
+          "bottom": 8137.2890625,
+          "clip": 0,
+          "id": "store-04",
+          "top": 7781.4921875,
+          "visible": false
+        },
+        {
+          "bottom": 13477.765625,
+          "clip": 0,
+          "id": "store-05",
+          "top": 13121.96875,
+          "visible": false
+        },
+        {
+          "bottom": 17652.765625,
+          "clip": 0,
+          "id": "store-06",
+          "top": 17296.96875,
+          "visible": false
+        }
+      ],
+      "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 2186
+    },
+    {
+      "label": "form-departing",
+      "groups": [
+        {
+          "bottom": 599.8984375,
+          "clip": 161.898,
+          "id": "store-01",
+          "top": 244.1015625,
+          "visible": true
+        },
+        {
+          "bottom": 955.6953125,
+          "clip": 0,
+          "id": "store-02",
+          "top": 599.8984375,
+          "visible": true
+        },
+        {
+          "bottom": 3965.9296875,
+          "clip": 0,
+          "id": "store-03",
+          "top": 3610.1328125,
+          "visible": false
+        },
+        {
+          "bottom": 7436.2890625,
+          "clip": 0,
+          "id": "store-04",
+          "top": 7080.4921875,
+          "visible": false
+        },
+        {
+          "bottom": 12776.765625,
+          "clip": 0,
+          "id": "store-05",
+          "top": 12420.96875,
+          "visible": false
+        },
+        {
+          "bottom": 16951.765625,
+          "clip": 0,
+          "id": "store-06",
+          "top": 16595.96875,
+          "visible": false
+        }
+      ],
+      "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 2887
+    },
+    {
+      "label": "inside-petal",
+      "groups": [
+        {
+          "bottom": 79.8984375,
+          "clip": 681.898,
+          "id": "store-01",
+          "top": -275.8984375,
+          "visible": false
+        },
+        {
+          "bottom": 761.796875,
+          "clip": 0,
+          "id": "store-02",
+          "top": 406,
+          "visible": true
+        },
+        {
+          "bottom": 3445.9296875,
+          "clip": 0,
+          "id": "store-03",
+          "top": 3090.1328125,
+          "visible": false
+        },
+        {
+          "bottom": 6916.2890625,
+          "clip": 0,
+          "id": "store-04",
+          "top": 6560.4921875,
+          "visible": false
+        },
+        {
+          "bottom": 12256.765625,
+          "clip": 0,
+          "id": "store-05",
+          "top": 11900.96875,
+          "visible": false
+        },
+        {
+          "bottom": 16431.765625,
+          "clip": 0,
+          "id": "store-06",
+          "top": 16075.96875,
+          "visible": false
+        }
+      ],
+      "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 3407
+    },
+    {
+      "label": "inside-still-room",
+      "groups": [
+        {
+          "bottom": -7100.6015625,
+          "clip": 7862.4,
+          "id": "store-01",
+          "top": -7456.3984375,
+          "visible": false
+        },
+        {
+          "bottom": -4090.3671875,
+          "clip": 4852.16,
+          "id": "store-02",
+          "top": -4446.1640625,
+          "visible": false
+        },
+        {
+          "bottom": -620.0078125,
+          "clip": 1381.8,
+          "id": "store-03",
+          "top": -975.8046875,
+          "visible": false
+        },
+        {
+          "bottom": 761.796875,
+          "clip": 0,
+          "id": "store-04",
+          "top": 406,
+          "visible": true
+        },
+        {
+          "bottom": 5076.265625,
+          "clip": 0,
+          "id": "store-05",
+          "top": 4720.46875,
+          "visible": false
+        },
+        {
+          "bottom": 9251.265625,
+          "clip": 0,
+          "id": "store-06",
+          "top": 8895.46875,
+          "visible": false
+        }
+      ],
+      "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 10587.5
+    },
+    {
+      "label": "inside-cut-matter",
+      "groups": [
+        {
+          "bottom": -11741.1015625,
+          "clip": 12502.9,
+          "id": "store-01",
+          "top": -12096.8984375,
+          "visible": false
+        },
+        {
+          "bottom": -8730.8671875,
+          "clip": 9492.66,
+          "id": "store-02",
+          "top": -9086.6640625,
+          "visible": false
+        },
+        {
+          "bottom": -5260.5078125,
+          "clip": 6022.3,
+          "id": "store-03",
+          "top": -5616.3046875,
+          "visible": false
+        },
+        {
+          "bottom": 79.96875,
+          "clip": 681.828,
+          "id": "store-04",
+          "top": -275.828125,
+          "visible": false
+        },
+        {
+          "bottom": 761.796875,
+          "clip": 0,
+          "id": "store-05",
+          "top": 406,
+          "visible": true
+        },
+        {
+          "bottom": 4610.765625,
+          "clip": 0,
+          "id": "store-06",
+          "top": 4254.96875,
+          "visible": false
+        }
+      ],
+      "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+      "selfBottom": 406,
+      "selfTop": 80,
+      "y": 15228
+    }
+  ],
+  "narrow": {
+    "headingRect": {
+      "bottom": 455.55859375,
+      "height": 77.515625,
+      "left": 128,
+      "right": 512,
+      "top": 378.04296875,
+      "width": 384,
+      "x": 128,
+      "y": 378.04296875
+    },
+    "headline": "Go where your\ntaste takes you.",
+    "subtitle": "Discover 17 independent fashion labels from Shanghai.",
+    "subtitleRect": {
+      "bottom": 498.55859375,
+      "height": 21,
+      "left": 128,
+      "right": 512,
+      "top": 477.55859375,
+      "width": 384,
+      "x": 128,
+      "y": 477.55859375
+    },
+    "weight": "700",
+    "width": 557,
+    "y": 0
+  },
+  "fade": {
+    "opacity": "0",
+    "y": 681.5
+  },
+  "reverse": {
+    "opacity": "1",
+    "y": 0
+  },
+  "insideStore": {
+    "contentHeight": 1854.359375,
+    "groupHeight": 1854.359375,
+    "groups": 1,
+    "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+    "selfTop": 80,
+    "store": "store-04",
+    "url": "http://127.0.0.1:5173/stores/still-room"
+  },
+  "detailHeight": {
+    "before": 1854.359375,
+    "open": {
+      "content": 2770,
+      "group": 2770,
+      "panels": 1
+    },
+    "closed": {
+      "content": 1854.359375,
+      "group": 1854.359375,
+      "panels": 0
+    }
+  },
+  "narrowPresence": {
+    "contentHeight": 2942.0078125,
+    "groupHeight": 2942.0078125,
+    "overflow": 0,
+    "rail": {
+      "bottom": 1987.0078125,
+      "height": 2942.0078125,
+      "left": 618.296875,
+      "right": 686.9921875,
+      "top": -955,
+      "width": 68.6953125,
+      "x": 618.296875,
+      "y": -955
+    },
+    "selfTop": 80,
+    "width": 687
+  },
+  "finalState": {
+    "bag": "Bag (0)",
+    "wishlist": "Wishlist",
+    "y": 0
+  },
+  "logs": [],
+  "automated": {
+    "typecheck": "pass",
+    "tests": 38,
+    "files": 7,
+    "build": "pass",
+    "modules": 82,
+    "cssKilobytes": 36.76,
+    "appKilobytes": 160.98
+  },
+  "cleanup": {
+    "temporaryQaTab": "closed",
+    "viewportOverride": "reset",
+    "mainPreview": "running",
+    "commerceData": "unchanged"
+  }
+}

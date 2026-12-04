@@ -1,0 +1,43 @@
+{
+  "homepageCards": 36,
+  "homepageHover": true,
+  "colorSelection": "Blue",
+  "storePages": [
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/form-and-fold",
+      "removedText": 0
+    },
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/petal-frequency",
+      "removedText": 0
+    },
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/between-reeds",
+      "removedText": 0
+    },
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/still-room",
+      "removedText": 0
+    },
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/cut-and-matter",
+      "removedText": 0
+    },
+    {
+      "allInside": true,
+      "cards": 8,
+      "path": "/stores/a-small-hem",
+      "removedText": 0
+    }
+  ]
+}

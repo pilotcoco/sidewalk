@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-12-03T06:38:55.404038+00:00",
+  "status": "passed",
+  "brands": 5,
+  "products": 150,
+  "productsPerBrand": {
+    "rarely-alike": 30,
+    "square-circle": 30,
+    "roaringwild": 30,
+    "medium-well": 30,
+    "cdou": 30
+  },
+  "sourceProducts": 91,
+  "generatedConcepts": 59,
+  "skuRecords": 570,
+  "emptySkuProducts": 59,
+  "imageReferences": 1156,
+  "uniqueImageFiles": 1156,
+  "totalImageBytes": 650108530,
+  "rasterDecodeVerified": true,
+  "sha256Verified": true
+}

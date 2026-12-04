@@ -1,0 +1,267 @@
+{
+  "header": [
+    {
+      "background": "rgb(0, 0, 0)",
+      "class": "announcement",
+      "color": "rgb(255, 255, 255)",
+      "height": 30
+    },
+    {
+      "background": "rgba(0, 0, 0, 0)",
+      "class": "main-navigation",
+      "color": "color(srgb 0.945098 0.933333 0.905882)",
+      "height": 50
+    }
+  ],
+  "categoryReturnBefore": {
+    "active": "Cut & Matter",
+    "y": 17712.5
+  },
+  "categoryTarget": {
+    "top": 104.2421875,
+    "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-004"
+  },
+  "categoryReturnAfter": {
+    "active": "Cut & Matter",
+    "y": 17713
+  },
+  "iconPanels": [
+    "Wishlist opened and Escape closed",
+    "Account opened and Escape closed",
+    "Bag opened and Escape closed"
+  ],
+  "lookbook": [
+    {
+      "mask": "inset(0px 0px 0%)",
+      "y": 121.90625
+    },
+    {
+      "mask": "inset(0px 0px 0%)",
+      "y": 321.90625
+    },
+    {
+      "mask": "inset(0px 0px 18%)",
+      "y": 902.3046875
+    },
+    {
+      "mask": "inset(0px 0px 18%)",
+      "y": 1067.3046875
+    },
+    {
+      "mask": "inset(0px 0px 18%)",
+      "y": 1977.390625
+    },
+    {
+      "mask": "inset(0px 0px 18%)",
+      "y": 2007.390625
+    }
+  ],
+  "desktop1280": {
+    "nav": [
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "Form & Fold",
+        "x": 16,
+        "y": 396
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "Petal Frequency",
+        "x": 16,
+        "y": 420
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "Between Reeds",
+        "x": 16,
+        "y": 444
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "Still Room",
+        "x": 16,
+        "y": 468
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "Cut & Matter",
+        "x": 16,
+        "y": 492
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "text": "A Small Hem",
+        "x": 16,
+        "y": 516
+      }
+    ],
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  "desktop1920": {
+    "nav": [
+      {
+        "height": 24,
+        "text": "Form & Fold",
+        "x": 16,
+        "y": 489.59375
+      },
+      {
+        "height": 24,
+        "text": "Petal Frequency",
+        "x": 16,
+        "y": 513.59375
+      },
+      {
+        "height": 24,
+        "text": "Between Reeds",
+        "x": 16,
+        "y": 537.59375
+      },
+      {
+        "height": 24,
+        "text": "Still Room",
+        "x": 16,
+        "y": 561.59375
+      },
+      {
+        "height": 24,
+        "text": "Cut & Matter",
+        "x": 16,
+        "y": 585.59375
+      },
+      {
+        "height": 24,
+        "text": "A Small Hem",
+        "x": 16,
+        "y": 609.59375
+      }
+    ],
+    "scrollWidth": 1920,
+    "width": 1920
+  },
+  "firstStore": {
+    "header": 80,
+    "top": 80
+  },
+  "finalNavigation": {
+    "active": "Petal Frequency",
+    "background": "#EBACCC",
+    "height": 900,
+    "nav": [
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 396
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 420
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 444
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 468
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 492
+      },
+      {
+        "font": "12px",
+        "height": 24,
+        "line": "24px",
+        "x": 16,
+        "y": 516
+      }
+    ],
+    "scrollWidth": 1440,
+    "storeCounts": [
+      {
+        "count": 6,
+        "layout": "architectural-grid"
+      },
+      {
+        "count": 6,
+        "layout": "pattern-stagger"
+      },
+      {
+        "count": 6,
+        "layout": "scrolling-scroll"
+      },
+      {
+        "count": 6,
+        "layout": "gallery-editorial"
+      },
+      {
+        "count": 6,
+        "layout": "experimental-collage"
+      },
+      {
+        "count": 6,
+        "layout": "atelier-notebook"
+      }
+    ],
+    "width": 1440
+  },
+  "carousel": {
+    "active": "Between Reeds",
+    "counter": "02 / 06",
+    "progress": "20",
+    "trackTransform": "matrix(1, 0, 0, 1, -222, 0)"
+  },
+  "console": [
+    {
+      "level": "error",
+      "message": "[vite] Failed to reload /src/features/storefronts/StorefrontPlaceholder.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)",
+      "timestamp": "2026-12-02T07:13:59.050Z",
+      "url": "http://127.0.0.1:5173/@vite/client"
+    }
+  ],
+  "gallery": {
+    "observedStickyTop": 126,
+    "background": "#EAE5D9",
+    "description": "Introduction stayed while selected pieces and editorial notes passed on the right."
+  },
+  "collage": {
+    "observedStableTransform": "matrix(1, 0, 0, 1, 0, 0)",
+    "description": "First three pieces settled into stable positions; off-screen pieces retained their entry transforms."
+  },
+  "automated": {
+    "tests": 17,
+    "testFiles": 4,
+    "result": "TypeScript, Vitest and Vite production build passed",
+    "buildWarning": "Main JS bundle approximately 510 kB; Vite chunk-size advisory."
+  },
+  "reducedMotion": "Implemented; no browser media-preference emulation available, so visual branch not browser-tested.",
+  "consoleAssessment": "One historical Vite HMR error at 07:13:59Z occurred while replacing/deleting StorefrontPlaceholder. Full reloads and the final TypeScript/production build passed afterward; no application runtime errors were captured in this log."
+}

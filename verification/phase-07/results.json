@@ -1,0 +1,1114 @@
+{
+  "baseline": {
+    "bag": "Bag (0)",
+    "wishlist": "Wishlist"
+  },
+  "hero": {
+    "initial": {
+      "announcement": {
+        "background": "rgb(0, 0, 0)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "copyBlocks": 0,
+      "firstTransform": "matrix(0.992546, -0.121869, 0.121869, 0.992546, 43.2, 52.2)",
+      "loaded": 17,
+      "mainNavigationHeight": 50,
+      "mapped": 6,
+      "progress": "0.0000",
+      "stage": "collage",
+      "targets": [
+        "store-01",
+        "store-02",
+        "store-03",
+        "store-04",
+        "store-05",
+        "store-06"
+      ],
+      "tiles": 17,
+      "wordmarkHeight": 28,
+      "y": 0
+    },
+    "middle": {
+      "firstTransform": "matrix(0.557756, -0.034147, 0.034147, 0.557756, 29.6132, 182.973)",
+      "opacity": "1",
+      "progress": "0.4249",
+      "stage": "gathering",
+      "y": 540
+    },
+    "reverse": {
+      "firstTransform": "matrix(0.992546, -0.121869, 0.121869, 0.992546, 43.2, 52.2)",
+      "progress": "0.0000",
+      "y": 0
+    },
+    "end": {
+      "firstTop": 80,
+      "navLinks": 6,
+      "progress": "1.0000",
+      "railLinks": [
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 396
+        },
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 420
+        },
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 444
+        },
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 468
+        },
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 492
+        },
+        {
+          "font": "12px",
+          "height": 24,
+          "x": 16,
+          "y": 516
+        }
+      ],
+      "stage": "street",
+      "visibleTiles": 0,
+      "y": 1271
+    }
+  },
+  "stores": [
+    {
+      "slug": "form-and-fold",
+      "home": {
+        "active": "Form & Fold",
+        "bands": [
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          }
+        ],
+        "layout": "architectural-grid",
+        "pieces": 6,
+        "presence": "24 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "Form & Fold",
+        "url": "http://127.0.0.1:5174/stores/form-and-fold",
+        "firstRow": {
+          "next": "store-01-product-005",
+          "panels": 1,
+          "previous": "store-01-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-01-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    },
+    {
+      "slug": "petal-frequency",
+      "home": {
+        "active": "Petal Frequency",
+        "bands": [
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          }
+        ],
+        "layout": "pattern-stagger",
+        "pieces": 6,
+        "presence": "18 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "Petal Frequency",
+        "url": "http://127.0.0.1:5174/stores/petal-frequency",
+        "firstRow": {
+          "next": "store-02-product-005",
+          "panels": 1,
+          "previous": "store-02-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-02-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    },
+    {
+      "slug": "between-reeds",
+      "home": {
+        "active": "Between Reeds",
+        "bands": [
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          }
+        ],
+        "layout": "scrolling-scroll",
+        "pieces": 6,
+        "presence": "12 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "Between Reeds",
+        "url": "http://127.0.0.1:5174/stores/between-reeds",
+        "firstRow": {
+          "next": "store-03-product-005",
+          "panels": 1,
+          "previous": "store-03-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-03-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    },
+    {
+      "slug": "still-room",
+      "home": {
+        "active": "Still Room",
+        "bands": [
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          }
+        ],
+        "layout": "gallery-editorial",
+        "pieces": 6,
+        "presence": "9 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "Still Room",
+        "url": "http://127.0.0.1:5174/stores/still-room",
+        "firstRow": {
+          "next": "store-04-product-005",
+          "panels": 1,
+          "previous": "store-04-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-04-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    },
+    {
+      "slug": "cut-and-matter",
+      "home": {
+        "active": "Cut & Matter",
+        "bands": [
+          {
+            "height": 92.218017578125,
+            "overlap": 36.43115234375
+          },
+          {
+            "height": 92.218017578125,
+            "overlap": 36.43115234375
+          },
+          {
+            "height": 92.21875,
+            "overlap": 36.431640625
+          },
+          {
+            "height": 84.513671875,
+            "overlap": 28.726806640625
+          },
+          {
+            "height": 92.218017578125,
+            "overlap": 36.43115234375
+          },
+          {
+            "height": 84.513671875,
+            "overlap": 28.726806640625
+          }
+        ],
+        "layout": "experimental-collage",
+        "pieces": 6,
+        "presence": "21 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "Cut & Matter",
+        "url": "http://127.0.0.1:5174/stores/cut-and-matter",
+        "firstRow": {
+          "next": "store-05-product-005",
+          "panels": 1,
+          "previous": "store-05-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-05-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    },
+    {
+      "slug": "a-small-hem",
+      "home": {
+        "active": "A Small Hem",
+        "bands": [
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          },
+          {
+            "height": 56,
+            "overlap": 0
+          }
+        ],
+        "layout": "atelier-notebook",
+        "pieces": 6,
+        "presence": "14 here now",
+        "railX": 16
+      },
+      "inside": {
+        "avatarWidth": 144,
+        "bands": [
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56,
+          56
+        ],
+        "columns": "4",
+        "contentWidth": 1296,
+        "leftRail": false,
+        "pieces": 8,
+        "title": "A Small Hem",
+        "url": "http://127.0.0.1:5174/stores/a-small-hem",
+        "firstRow": {
+          "next": "store-06-product-005",
+          "panels": 1,
+          "previous": "store-06-product-004"
+        },
+        "secondRow": {
+          "next": null,
+          "panels": 1,
+          "previous": "store-06-product-008"
+        },
+        "closed": {
+          "focus": "View Soft-brim hat details",
+          "panels": 0
+        }
+      }
+    }
+  ],
+  "widths": [
+    {
+      "canvas": 640,
+      "color": "Silver",
+      "columns": "2",
+      "contentWidth": 576,
+      "gridWidth": 518.40625,
+      "overflow": 160,
+      "panelNext": "store-01-product-007",
+      "panelPrevious": "store-01-product-006",
+      "panelWidth": 518.40625,
+      "panels": 1,
+      "rail": {
+        "right": 640,
+        "width": 64,
+        "x": 576
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 624,
+      "size": "36",
+      "width": 480
+    },
+    {
+      "canvas": 640,
+      "color": "Silver",
+      "columns": "2",
+      "contentWidth": 576,
+      "gridWidth": 518.40625,
+      "overflow": 0,
+      "panelNext": "store-01-product-007",
+      "panelPrevious": "store-01-product-006",
+      "panelWidth": 518.40625,
+      "panels": 1,
+      "rail": {
+        "right": 640,
+        "width": 64,
+        "x": 576
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 624,
+      "size": "36",
+      "width": 640
+    },
+    {
+      "canvas": 687,
+      "color": "Silver",
+      "columns": "2",
+      "contentWidth": 618.296875,
+      "gridWidth": 556.46875,
+      "overflow": 0,
+      "panelNext": "store-01-product-007",
+      "panelPrevious": "store-01-product-006",
+      "panelWidth": 556.46875,
+      "panels": 1,
+      "rail": {
+        "right": 686.9921875,
+        "width": 68.6953125,
+        "x": 618.296875
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 671,
+      "size": "36",
+      "width": 687
+    },
+    {
+      "canvas": 1024,
+      "color": "Silver",
+      "columns": "2",
+      "contentWidth": 921.59375,
+      "gridWidth": 829.4375,
+      "overflow": 0,
+      "panelNext": "store-01-product-007",
+      "panelPrevious": "store-01-product-006",
+      "panelWidth": 829.4375,
+      "panels": 1,
+      "rail": {
+        "right": 1024,
+        "width": 102.40625,
+        "x": 921.59375
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1008,
+      "size": "36",
+      "width": 1024
+    },
+    {
+      "canvas": 1100,
+      "color": "Silver",
+      "columns": "2",
+      "contentWidth": 990,
+      "gridWidth": 891,
+      "overflow": 0,
+      "panelNext": "store-01-product-007",
+      "panelPrevious": "store-01-product-006",
+      "panelWidth": 891,
+      "panels": 1,
+      "rail": {
+        "right": 1100,
+        "width": 110,
+        "x": 990
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1084,
+      "size": "36",
+      "width": 1100
+    },
+    {
+      "canvas": 1101,
+      "color": "Silver",
+      "columns": "4",
+      "contentWidth": 990.8984375,
+      "gridWidth": 891.8203125,
+      "overflow": 0,
+      "panelNext": null,
+      "panelPrevious": "store-01-product-008",
+      "panelWidth": 891.8203125,
+      "panels": 1,
+      "rail": {
+        "right": 1101,
+        "width": 110.09375,
+        "x": 990.90625
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1065.7734375,
+      "size": "36",
+      "width": 1101
+    },
+    {
+      "canvas": 1280,
+      "color": "Silver",
+      "columns": "4",
+      "contentWidth": 1152,
+      "gridWidth": 1036.8125,
+      "overflow": 0,
+      "panelNext": null,
+      "panelPrevious": "store-01-product-008",
+      "panelWidth": 1036.8125,
+      "panels": 1,
+      "rail": {
+        "right": 1280,
+        "width": 128,
+        "x": 1152
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1239.046875,
+      "size": "36",
+      "width": 1280
+    },
+    {
+      "canvas": 1440,
+      "color": "Silver",
+      "columns": "4",
+      "contentWidth": 1296,
+      "gridWidth": 1166.40625,
+      "overflow": 0,
+      "panelNext": null,
+      "panelPrevious": "store-01-product-008",
+      "panelWidth": 1166.40625,
+      "panels": 1,
+      "rail": {
+        "right": 1440,
+        "width": 144,
+        "x": 1296
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1393.921875,
+      "size": "36",
+      "width": 1440
+    },
+    {
+      "canvas": 1920,
+      "color": "Silver",
+      "columns": "4",
+      "contentWidth": 1728,
+      "gridWidth": 1555.203125,
+      "overflow": 0,
+      "panelNext": null,
+      "panelPrevious": "store-01-product-008",
+      "panelWidth": 1555.203125,
+      "panels": 1,
+      "rail": {
+        "right": 1920,
+        "width": 192,
+        "x": 1728
+      },
+      "railDoesNotCoverContent": true,
+      "shoppingRight": 1858.5625,
+      "size": "36",
+      "width": 1920
+    }
+  ],
+  "keyboard": {
+    "skipFocus": {
+      "text": "Skip to content",
+      "visible": "none"
+    },
+    "skipTarget": "main-content",
+    "ctaFocus": "scroll down to take a walk",
+    "afterCta": {
+      "id": "",
+      "stage": "street",
+      "tag": "BODY",
+      "text": "\n    Skip to contentFree 30-day returns · Free shipping on your first orderSidew",
+      "y": 1271
+    },
+    "nextAfterCta": {
+      "tag": "A",
+      "text": "Form & Fold"
+    },
+    "drawerInitial": "Close Bag",
+    "drawerBackward": "Continue exploring",
+    "drawerForward": "Close Bag",
+    "drawerEscape": {
+      "dialog": false,
+      "focus": "Bag (0)"
+    },
+    "firstColor": "Ink",
+    "skipCorrected": {
+      "focus": "main-content",
+      "url": "http://127.0.0.1:5174/"
+    },
+    "account": "Account\nA little space for your style.\n\nYou’re exploring the Sidewalk demo. No sign-in is required.",
+    "carousel": {
+      "counter": "01 / 06",
+      "focus": "Between Reeds collection. Use left and right arrow keys to browse.",
+      "progress": "4",
+      "track": "matrix(1, 0, 0, 1, -46.5, 0)"
+    },
+    "carouselExit": "Still Room",
+    "carouselBeforeArrow": {
+      "counter": "02 / 06",
+      "progress": "20"
+    },
+    "carouselSettled": {
+      "counter": "03 / 06",
+      "progress": "40",
+      "track": "matrix(1, 0, 0, 1, -442, 0)"
+    }
+  },
+  "commerce": {
+    "wishAfterSave": "Wishlist (1)",
+    "soldOut": true,
+    "beforeKeyboardAdd": {
+      "focus": "M — add to bag",
+      "height": 405.6015625,
+      "y": 2149
+    },
+    "afterKeyboardAdd": {
+      "bag": "Bag (2)",
+      "height": 405.6015625,
+      "outfit": "Your avatar wearing Charcoal shorts, Silver Folded cotton shirt, Basic sneakers",
+      "panels": 0,
+      "y": 2149
+    },
+    "categoryEntry": {
+      "panels": 1,
+      "url": "http://127.0.0.1:5174/stores/petal-frequency#store-02-product-004-detail"
+    },
+    "dressOutfit": "Your avatar wearing Red Gathered day dress, Basic sneakers",
+    "refreshed": {
+      "bag": "Bag (3)",
+      "outfit": "Your avatar wearing Red Gathered day dress, Basic sneakers",
+      "selected": "store-02-product-004",
+      "wishlist": "Wishlist (1)"
+    },
+    "bag": "Bag (3)\n\nFORM & FOLD\n\nFolded cotton shirt\n\nSilver / M\n\n$190\n\n−\n+\nRemove\n\nPETAL FREQUENCY\n\nGathered day dress\n\nRed / S\n\n$180\n\n−\n+\nRemove\nSubtotal\n$370\n\nUSD · Checkout is unavailable in this demo.\n\nContinue exploring",
+    "increased": "Subtotal\n$465",
+    "invalidQuantity": "FORM & FOLD\n\nFolded cotton shirt\n\nSilver / M\n\n$285\n\n−\n+\nRemove\n\nEnter a whole number of 1 or more.",
+    "correctedTotal": "Subtotal\n$370",
+    "wishlistEntry": {
+      "outfit": "Your avatar wearing Red Gathered day dress, Basic sneakers",
+      "saved": "true",
+      "selected": "store-01-product-001",
+      "url": "http://127.0.0.1:5174/stores/form-and-fold#store-01-product-001-detail"
+    },
+    "detailExtras": {
+      "image": "/assets/stores/store-01/products/product-001/detail.svg",
+      "open": 1,
+      "table": "Illustrative measurements\nSize\tMeasurements\nS\tChest 98 cm / Length 64 cm\nM\tChest 102 cm / Length 66 cm\nL\tChest 106 cm / Length 68 cm"
+    },
+    "detailEscape": {
+      "focus": "View Folded cotton shirt details",
+      "panels": 0
+    },
+    "removedDress": "Your avatar wearing Charcoal shorts, Silver Folded cotton shirt, Basic sneakers"
+  },
+  "roundTrip": {
+    "before": {
+      "active": "Form & Fold",
+      "focus": "View Folded cotton shirt details",
+      "y": 2149
+    },
+    "inside": {
+      "focus": "H2",
+      "panels": 1,
+      "selected": "store-01-product-001",
+      "url": "http://127.0.0.1:5174/stores/form-and-fold#store-01-product-001-detail"
+    },
+    "back": {
+      "active": "Form & Fold",
+      "bag": "Bag (2)",
+      "wishlist": "Wishlist (1)",
+      "y": 80
+    },
+    "stableBack": {
+      "active": "Form & Fold",
+      "url": "http://127.0.0.1:5174/?qa=normal#main-content",
+      "y": 80
+    },
+    "correctedBefore": {
+      "active": "Form & Fold",
+      "url": "http://127.0.0.1:5174/?qa=normal#main-content",
+      "y": 2133
+    },
+    "correctedBack": {
+      "active": "Form & Fold",
+      "url": "http://127.0.0.1:5174/?qa=normal#main-content",
+      "y": 2133
+    }
+  },
+  "avatar": {
+    "down": {
+      "direction": "down",
+      "frame": "50% 0%",
+      "motion": "walking"
+    },
+    "stopped": {
+      "animation": "none",
+      "motion": "idle"
+    },
+    "up": {
+      "direction": "up",
+      "frame": "50% 100%",
+      "motion": "walking"
+    }
+  },
+  "cleanup": {
+    "bag": "Bag (0)",
+    "outfit": "Your avatar wearing Charcoal shorts, White T-shirt, Basic sneakers",
+    "wishlist": "Wishlist"
+  },
+  "narrowHero": {
+    "centerDifference": 0.058746337890625,
+    "linkHeight": 36,
+    "linkTop": 360,
+    "progress": "1.0000",
+    "tileHeight": 28.11749267578125,
+    "tileTop": 364,
+    "width": 687,
+    "y": 1271
+  },
+  "narrowStores": [
+    {
+      "active": "Form & Fold",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    },
+    {
+      "active": "Petal Frequency",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    },
+    {
+      "active": "Between Reeds",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    },
+    {
+      "active": "Still Room",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    },
+    {
+      "active": "Cut & Matter",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    },
+    {
+      "active": "A Small Hem",
+      "contentRight": 618.296875,
+      "overflow": 0,
+      "railX": 618.296875,
+      "shoppingRight": 671,
+      "width": 687
+    }
+  ],
+  "shortWindow": {
+    "height": 600,
+    "overflow": 0,
+    "ownBottom": 294.5,
+    "ownTop": 166.5,
+    "railBottom": 600,
+    "shownVisitors": 1
+  },
+  "images": {
+    "slowBefore": {
+      "bandHeight": 56,
+      "cardHeight": 431,
+      "complete": false,
+      "imageHeight": 342,
+      "imageWidth": 273.6015625,
+      "naturalWidth": 0,
+      "source": "/assets/shared/products/shirt-04.webp"
+    },
+    "slowAfter": {
+      "bandHeight": 56,
+      "cardHeight": 431,
+      "complete": true,
+      "imageHeight": 342,
+      "imageWidth": 273.6015625,
+      "naturalWidth": 900
+    },
+    "missing": {
+      "alt": "Folded cotton shirt · illustrative demo photography (image unavailable)",
+      "bandHeight": 56,
+      "cardHeight": 431,
+      "fallback": "true",
+      "imageHeight": 342,
+      "imageWidth": 273.6015625,
+      "src": "/assets/shared/image-unavailable.svg"
+    },
+    "missingDetail": {
+      "fallback": "true",
+      "panels": 1,
+      "src": "/assets/shared/image-unavailable.svg"
+    }
+  },
+  "reduced": {
+    "initial": {
+      "heroHeight": 820,
+      "navVisibility": "hidden",
+      "stagePosition": "relative",
+      "transform": "matrix(0.992546, -0.121869, 0.121869, 0.992546, 43.2, 52.2)"
+    },
+    "scrolled": {
+      "ownAnimation": "none",
+      "ownMotion": "idle",
+      "transform": "matrix(0.992546, -0.121869, 0.121869, 0.992546, 43.2, 52.2)",
+      "y": 360
+    },
+    "street": {
+      "firstTop": 80,
+      "nav": "hidden",
+      "visitorAnimations": [
+        "none",
+        "none",
+        "none"
+      ],
+      "y": 820
+    },
+    "correctedStreet": {
+      "firstTop": 80,
+      "nav": "visible",
+      "stage": "street",
+      "visitorAnimations": [
+        "none",
+        "none",
+        "none"
+      ],
+      "y": 820
+    },
+    "carouselBefore": {
+      "left": 363,
+      "overflow": "auto",
+      "sticky": "static",
+      "track": "none",
+      "y": 6765.5
+    },
+    "carouselAfter": {
+      "left": 726,
+      "track": "none",
+      "y": 6765.5
+    },
+    "purchase": {
+      "animation": "none",
+      "bag": "Bag (1)",
+      "motion": "idle",
+      "outfit": "Your avatar wearing Charcoal shorts, Silver Folded cotton shirt, Basic sneakers"
+    },
+    "cleanup": "Bag (0)"
+  },
+  "notFound": "A TURN OFF THE STREET\n\nThis store isn’t here.\n\nLet’s find your way back to the designers.\n\nBack to the street",
+  "replacement": {
+    "changed": {
+      "alt": "Temporary replacement workflow check — existing local editorial photograph",
+      "bag": "Bag (0)",
+      "caption": "Temporary replacement workflow check — existing local editorial photograph",
+      "source": "/assets/shared/replacement-check.webp",
+      "url": "http://127.0.0.1:5173/stores/form-and-fold#store-01-product-001-detail",
+      "wishlist": "Wishlist"
+    },
+    "restored": {
+      "alt": "Folded cotton shirt · illustrative demo photography",
+      "bag": "Bag (0)",
+      "source": "/assets/shared/products/shirt-04.webp",
+      "wishlist": "Wishlist"
+    }
+  },
+  "finalProduction": {
+    "hero": {
+      "bag": "Bag (0)",
+      "height": 2091,
+      "links": 6,
+      "loaded": 17,
+      "stagePosition": "sticky",
+      "tiles": 17,
+      "wishlist": "Wishlist"
+    },
+    "detail": {
+      "fallback": false,
+      "focus": "H2",
+      "panels": 1,
+      "source": "/assets/shared/products/shirt-04.webp",
+      "top": 103.9609375,
+      "url": "http://127.0.0.1:5174/stores/form-and-fold#store-01-product-001-detail"
+    },
+    "console": []
+  },
+  "automated": {
+    "typecheck": "pass",
+    "tests": 37,
+    "files": 7,
+    "build": "pass",
+    "modules": 80,
+    "cssKilobytes": 36.5,
+    "jsChunksKilobytes": {
+      "app": 159.23,
+      "motion": 113.31,
+      "react": 256.22,
+      "runtime": 0.59
+    },
+    "chunkWarning": false
+  },
+  "notes": [
+    "Production QA server binds only 127.0.0.1:5174; normal, 6-second lazy image delay, missing image and generated reduced branches exercised. No fixture profiles ship in dist.",
+    "Reduced profile maps the generated reduced/no-preference media queries to always/never in served responses. It tests the real branches without changing OS preferences; OS preference switching itself is not certified.",
+    "Initial skip-anchor Back and exact reduced CTA boundary failures were fixed and retested; originals retained in results.",
+    "Keyboard carousel helper initially auto-scrolled the target before clicking; the settled native/keyboard step was 20 to 40 percent.",
+    "Only own QA-origin SKUs/favorite were removed. Main 5173 preview user state was not changed by commerce tests.",
+    "Temporary catalog image replacement was restored byte-for-byte; fixture image removed."
+  ],
+  "homeWidths": [
+    {
+      "avatar": 128,
+      "content": 1024,
+      "nav": 128,
+      "overflow": 0,
+      "width": 1280
+    },
+    {
+      "avatar": 144,
+      "content": 1152,
+      "nav": 144,
+      "overflow": 0,
+      "width": 1440
+    },
+    {
+      "avatar": 192,
+      "content": 1536,
+      "nav": 192,
+      "overflow": 0,
+      "width": 1920
+    }
+  ],
+  "finalLocalPreview": {
+    "bag": "Bag (0)",
+    "heroTiles": 17,
+    "url": "http://127.0.0.1:5173/",
+    "wishlist": "Wishlist",
+    "y": 0,
+    "console": []
+  },
+  "cleanupServices": {
+    "qa5174": "stopped",
+    "daily5173": "kept running",
+    "temporaryTab": "closed",
+    "viewportOverride": "reset"
+  },
+  "assetIntegrity": {
+    "manifestEntries": 327,
+    "missingManifestFiles": 0,
+    "temporaryImageRemoved": true,
+    "productCatalogRestoredByteForByte": true,
+    "masterBriefUnchanged": true
+  },
+  "primaryColorContrastRatios": {
+    "Form & Fold": 14.5,
+    "Petal Frequency": 4.89,
+    "Between Reeds": 6.41,
+    "Still Room": 6.62,
+    "Cut & Matter": 6.24,
+    "A Small Hem": 5.24
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "rarely-alike",
+    "name": "Rarely Alike",
+    "description": "RARELY ALIKE IS A FASHION LABEL BORN IN LONDON, 2021. THE BRAND NAME WAS INSPIRED BY INDIVIDUAL DIFFERENCES. WE HOPE THAT EVERYONE COULD FIND A COMFORTABLE AND SELF EXPRESSION IN THEIR STYLING.\n\nTHE LABEL SEEKS A BALANCE AMONG COMFORT, AESTHETICS AND PLAYFULNESS IN EVERYDAY CLOTHING WHILE CONSTANTLY PUSHING BOUNDARIES. PERSEVERING IN THE FINENESS OF FABRICS AND COLOURS, WE HIGHLIGHT THE BEAUTY IN FEMALE BODY WITH IMPECCABLE DETAILS AND PRECISEPROPORTIONS.\n\nRARELY ALIKE 'S COLLECTIONS FORM A VERSATILE AND EMPOWERING WARDROBE FOR ROMANTIC AND SPONTANEOUS URBAN FEMALES.",
+    "descriptionOrigin": "source",
+    "sourceUrl": "https://rarelyalike.com/collections/ss26",
+    "descriptionSourceUrl": "https://rarelyalike.com/pages/brand-story",
+    "avatar": {
+      "sourceUrl": "https://rarelyalike.com/cdn/shop/files/1.svg?v=1721050032&width=600",
+      "localPath": "/assets/brands/rarely-alike/avatar.svg"
+    },
+    "avatarKind": "official-site-logo"
+  },
+  {
+    "id": "square-circle",
+    "name": "SQUARE CIRCLE",
+    "description": "SQUARE CIRCLE is a Chongqing-based designer womenswear brand established in 2016.\n\nThe brand name embodies our design philosophy: balancing the timeless with the contemporary. We don't chase trends, nor do we seek eccentricity for its own sake. Instead, we apply refined details thoughtfully, creating clothing that is both practical and distinctive. Our work is defined by the interplay of geometric lines, soft textures, and a harmonious tension between individuality and restraint—where conflict and compatibility coexist in every design.",
+    "descriptionOrigin": "source",
+    "sourceUrl": "https://squarecircleoffice.com/collections/new-in",
+    "descriptionSourceUrl": "https://squarecircleoffice.com/pages/contact",
+    "avatar": {
+      "sourceUrl": "https://squarecircleoffice.com/pages/contact",
+      "localPath": "/assets/brands/square-circle/avatar.png"
+    },
+    "avatarKind": "official-wordmark-screenshot"
+  },
+  {
+    "id": "roaringwild",
+    "name": "ROARINGWILD",
+    "description": "Established in 2010, ROARINGWILD transforms within the pulse of the urban core. Moving beyond the confines of street symbolism or gender labels, we adopt a broader contemporary perspective to explore the symbiotic relationship between the individual and space. Through a design language centered on precision cutting, texture-first philosophy, and the fusion of functionality with aesthetics, we create apparel that balances avant-garde consciousness with universal appeal.\n\nOur products are the externalization of a modern spirit — designed for multifaceted individuals who resist the noise of trends and are driven by an inner force. They pursue quality, value meticulous details, and crave authentic expression, seeking apparel solutions that balance aesthetic appeal with practicality in modern life. ROARINGWILD offers them designs that defy definition, where sharp edges hide within minimalist silhouettes, and superior craftsmanship communicates a quiet yet powerful attitude.",
+    "descriptionOrigin": "source",
+    "sourceUrl": "https://roaringwild.com/collections/all-women-products",
+    "descriptionSourceUrl": "https://roaringwild.com/collections/all-women-products",
+    "avatar": {
+      "sourceUrl": "https://roaringwild.com/cdn/shop/files/ROARINGWILD_NEW_Logo-01_360x.png?v=1749093030",
+      "localPath": "/assets/brands/roaringwild/avatar.png"
+    },
+    "avatarKind": "official-site-logo"
+  },
+  {
+    "id": "medium-well",
+    "name": "Medium Well",
+    "description": "在不完美中表达完美\n\n@MEDIUM Wearer",
+    "descriptionOrigin": "source",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+    "descriptionSourceUrl": "https://www.xiaohongshu.com/user/profile/5f749a10000000000101e029",
+    "avatar": {
+      "sourceUrl": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31dr3tvtf0m005nrkj880bo19ig7154o?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+      "localPath": "/assets/brands/medium-well/avatar.webp"
+    },
+    "avatarKind": "official-profile-avatar"
+  },
+  {
+    "id": "cdou",
+    "name": "CDOU",
+    "description": "城中穿梭 向外探索\nCity Dressing Outward Journey\n\n线下空间 @CDOU select 上海\n搭配分享 @CDOU好朋友",
+    "descriptionOrigin": "source",
+    "sourceUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+    "descriptionSourceUrl": "https://www.xiaohongshu.com/user/profile/664b459a000000000303205f",
+    "avatar": {
+      "sourceUrl": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo322mb7pu77k005pib8md0u82vuai6oeg?imageView2/2/w/540/format/webp|imageMogr2/strip2",
+      "localPath": "/assets/brands/cdou/avatar.webp"
+    },
+    "avatarKind": "official-profile-avatar"
+  }
+]

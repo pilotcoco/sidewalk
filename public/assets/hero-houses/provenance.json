@@ -1,0 +1,131 @@
+{
+  "source": "/Users/qixiaoyin/Desktop/Frame 2147224363.png",
+  "sourceSha256": "4f6a520ba5ba52fb9b1585476725d2b38b0777fdc79f5bf87a8a110f795dd6c3",
+  "sourceSize": [
+    5600,
+    1384
+  ],
+  "nontransparentPixels": 3350050,
+  "allArtPixelsPreserved": true,
+  "commonVerticalCanvas": [
+    255,
+    1202
+  ],
+  "method": "Crop only; lossless WebP with exact RGBA verification. No redraw or resampling.",
+  "houses": [
+    {
+      "id": "butcher",
+      "crop": [
+        227,
+        255,
+        947,
+        1202
+      ],
+      "artBounds": [
+        231,
+        317,
+        943,
+        1198
+      ],
+      "path": "/assets/hero-houses/butcher.webp",
+      "sha256": "2ab64f04f2646face8b4d9dc678c9d53cd31ff91a3ca733532f5b78b11aee317",
+      "bytes": 521870,
+      "losslessRgbaVerified": true
+    },
+    {
+      "id": "stationery",
+      "crop": [
+        1006,
+        255,
+        1902,
+        1202
+      ],
+      "artBounds": [
+        1010,
+        420,
+        1898,
+        1069
+      ],
+      "path": "/assets/hero-houses/stationery.webp",
+      "sha256": "ce02283a6d5199d93fb9c3c54b2b7b5cce05f9c704dbbeb74b73caa0327d51cf",
+      "bytes": 555680,
+      "losslessRgbaVerified": true
+    },
+    {
+      "id": "boutique",
+      "crop": [
+        1940,
+        255,
+        2739,
+        1202
+      ],
+      "artBounds": [
+        1944,
+        259,
+        2735,
+        1092
+      ],
+      "path": "/assets/hero-houses/boutique.webp",
+      "sha256": "0253156731175343f2a6a5df2bfbf92ae4f07fa4a4b42d65c562f455619c834c",
+      "bytes": 609936,
+      "losslessRgbaVerified": true
+    },
+    {
+      "id": "gift",
+      "crop": [
+        2783,
+        255,
+        3545,
+        1202
+      ],
+      "artBounds": [
+        2787,
+        262,
+        3541,
+        1125
+      ],
+      "path": "/assets/hero-houses/gift.webp",
+      "sha256": "a90445e50bc77dd70d360fdeee1f09b76e4c3995f0252cb9f69a964ac9010454",
+      "bytes": 538422,
+      "losslessRgbaVerified": true
+    },
+    {
+      "id": "bookstore",
+      "crop": [
+        3647,
+        255,
+        4449,
+        1202
+      ],
+      "artBounds": [
+        3651,
+        268,
+        4445,
+        1083
+      ],
+      "path": "/assets/hero-houses/bookstore.webp",
+      "sha256": "079d10a3bbaf42489ffea3255aee7ed8e782c9f98a219180e356a04a95e2af48",
+      "bytes": 607324,
+      "losslessRgbaVerified": true
+    },
+    {
+      "id": "cafe",
+      "crop": [
+        4506,
+        255,
+        5404,
+        1202
+      ],
+      "artBounds": [
+        4510,
+        390,
+        5400,
+        1108
+      ],
+      "path": "/assets/hero-houses/cafe.webp",
+      "sha256": "0a9180b79c8ffcf45f3b58f381856c1eee03a64fea668da7cd5e8e20a3dfa682",
+      "bytes": 552556,
+      "losslessRgbaVerified": true
+    }
+  ]
+}

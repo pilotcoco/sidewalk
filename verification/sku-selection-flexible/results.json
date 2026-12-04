@@ -1,0 +1,81 @@
+{
+  "initialSizeState": {
+    "colors": [
+      {
+        "disabled": false,
+        "label": "Dusty pink",
+        "pressed": "false"
+      },
+      {
+        "disabled": false,
+        "label": "Sage",
+        "pressed": "false"
+      }
+    ],
+    "sizes": [
+      {
+        "disabled": false,
+        "label": "S — select size"
+      },
+      {
+        "disabled": false,
+        "label": "M — select size"
+      },
+      {
+        "disabled": false,
+        "label": "L — select size"
+      }
+    ]
+  },
+  "sizeFirstState": {
+    "mSelected": "true",
+    "selectedColor": null
+  },
+  "completeSizeFirst": {
+    "mSelected": "true",
+    "plusTitle": "Add to bag",
+    "selectedColor": "Dusty pink"
+  },
+  "soldOutCardState": {
+    "sizes": [
+      {
+        "disabled": false,
+        "label": "S — select size"
+      },
+      {
+        "disabled": false,
+        "label": "M — select size"
+      },
+      {
+        "disabled": true,
+        "label": "L — sold out"
+      }
+    ]
+  },
+  "detailInitialSizes": [
+    {
+      "disabled": false,
+      "label": "S"
+    },
+    {
+      "disabled": false,
+      "label": "M"
+    },
+    {
+      "disabled": false,
+      "label": "L"
+    }
+  ],
+  "detailCompleted": {
+    "addEnabled": true,
+    "bag": "Bag (0)",
+    "sizeM": "true",
+    "soldOutL": true
+  },
+  "homepageSkuDefaults": {
+    "allDisabledColorsSoldOut": true,
+    "cards": 72,
+    "disabledColors": 2,
+    "disabledSizes": 0
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "hoverNames": [
+    {
+      "font": "700 27px / 27.54px Georgia, \"Times New Roman\", serif",
+      "left": 21.52773666381836,
+      "name": "ROARINGWILD",
+      "right": 257.3222007751465,
+      "visible": "1"
+    },
+    {
+      "font": "700 27px / 27.54px Georgia, \"Times New Roman\", serif",
+      "left": 111.99412536621094,
+      "name": "Rarely Alike",
+      "right": 289.880859375,
+      "visible": "1"
+    },
+    {
+      "font": "700 27px / 27.54px Georgia, \"Times New Roman\", serif",
+      "left": 234.06979370117188,
+      "name": "Medium Well",
+      "right": 430.0236206054687,
+      "visible": "1"
+    },
+    {
+      "font": "700 27px / 27.54px Georgia, \"Times New Roman\", serif",
+      "left": 408.3627014160156,
+      "name": "CDOU",
+      "right": 498.730712890625,
+      "visible": "1"
+    },
+    {
+      "font": "700 27px / 27.54px Georgia, \"Times New Roman\", serif",
+      "left": 449.51458740234375,
+      "name": "SQUARE CIRCLE",
+      "right": 701.0166625976562,
+      "visible": "1"
+    }
+  ],
+  "cafe": {
+    "hoverScale": 1.045,
+    "decorative": true,
+    "gatheringX": 502.4681091308594,
+    "finalX": 1.9061279296875
+  },
+  "hero": {
+    "size": [
+      43.008,
+      86.016
+    ],
+    "patrolSeconds": 12,
+    "patrolDistance": 35,
+    "completedHandoffAtProgress": 0.5
+  },
+  "medium": {
+    "patternOpacity": 0.5,
+    "plusColor": "rgb(64, 69, 61)",
+    "disabledPlusOpacity": 1,
+    "ending": "centered button only"
+  },
+  "cdou": {
+    "productCount": 10,
+    "plusColor": "rgb(69, 74, 62)",
+    "removed": [
+      "eyebrow",
+      "visible h2",
+      "designer note",
+      "fabric figure",
+      "studio visit content"
+    ],
+    "ending": "centered button only"
+  },
+  "squareLogo": "text, no image",
+  "footer": {
+    "crowdWidth": "60%",
+    "npcSize": [
+      38.4,
+      76.8
+    ],
+    "userFeet": 737.6328125,
+    "npcFeet": 737.8359375,
+    "userGaze": "left"
+  },
+  "consoleWarnings": [],
+  "consoleErrors": []
+}

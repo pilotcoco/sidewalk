@@ -1,0 +1,147 @@
+{
+  "narrowGrids": {
+    "grids": [
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-01"
+      },
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-02"
+      },
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-03"
+      },
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-04"
+      },
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-05"
+      },
+      {
+        "columnGap": "16px",
+        "columns": 4,
+        "overflow": false,
+        "products": 12,
+        "rowGap": "24px",
+        "rows": 3,
+        "store": "store-06"
+      }
+    ],
+    "pageOverflow": false,
+    "viewport": {
+      "height": 852,
+      "width": 1080
+    }
+  },
+  "narrowStoreMetrics": [
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/form-and-fold",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    },
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/petal-frequency",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    },
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/between-reeds",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    },
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/still-room",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    },
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/cut-and-matter",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    },
+    {
+      "columnGap": "16px",
+      "columns": 4,
+      "heartCount": 12,
+      "path": "/stores/a-small-hem",
+      "products": 12,
+      "rowGap": "24px",
+      "rows": 3
+    }
+  ],
+  "thirdRowDetail": {
+    "columns": "4",
+    "id": "store-06-product-012",
+    "panelCount": 1,
+    "preceding": "store-06-product-012"
+  },
+  "newPurchaseCheck": "store-06-product-012-01-s",
+  "wideStoreCheck": {
+    "columnGap": "16px",
+    "columns": 4,
+    "rowGap": "24px",
+    "viewport": 1440
+  },
+  "wideHomeCheck": {
+    "allFourByThree": true,
+    "viewport": 1440
+  },
+  "finalHeartStyle": {
+    "background": "rgba(255, 255, 255, 0.72)",
+    "fill": "none",
+    "filter": "none",
+    "radius": "50%",
+    "right": "10px",
+    "strokeWidth": "1.5px"
+  },
+  "consoleErrors": []
+}

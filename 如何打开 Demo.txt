@@ -1,0 +1,16 @@
+以后请双击本文件旁边的「打开 Sidewalk Demo.command」。
+
+它会检查并自动启动本机服务，再用 Chrome 打开 Demo。
+服务独立运行，可以关闭启动时出现的终端窗口，也可以关闭 Codex。
+电脑重启后，再双击一次即可自动恢复。
+连续双击会复用已有服务；如果端口被占用，会自动选其他端口。
+服务仅限本机访问，不需要登录网站，也不依赖 Cloudflare。
+
+备用：双击 sidewalk-demo 文件夹内的 Sidewalk-demo.html。
+这是完整的单文件版本，包含字体、视频、语音和本地人物识别模型。
+主相机和 Recapture 都会请求真实摄像头，默认使用前置镜头。
+请允许浏览器的摄像头权限；在 Mac 上也需要允许系统摄像头权限。
+不允许权限或没有可用摄像头时会显示错误提示，不会用示例图片替代。
+
+请保留 sidewalk-local.py、打开 Sidewalk Demo.command 和 sidewalk-demo 文件夹的位置关系。
+在线 chatgpt.site 地址仍可能受 Cloudflare 拦截，请使用上面的固定入口。

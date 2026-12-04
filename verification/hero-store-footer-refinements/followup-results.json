@@ -1,0 +1,28 @@
+{
+  "copy": "INDEPENDENT LABELS. SHANGHAI PERSPECTIVE.",
+  "labelFont": "italic 700 22px Georgia",
+  "cafeLabel": "SQUARE CIRCLE",
+  "heroProfile": "Full side silhouette; leg/arm stride and direction turn",
+  "railHeading": {
+    "lineCount": 1,
+    "weight": 600,
+    "fontAt1019": 9.6805
+  },
+  "tooltip": {
+    "firstArrival": true,
+    "closeTest": 0,
+    "autoDismissTest": 0,
+    "timeoutMilliseconds": 10000,
+    "dockedUserTopAt795": 365
+  },
+  "likes": {
+    "before": 2,
+    "afterTwoNewLikes": 4,
+    "afterRepeatingSameLike": 4,
+    "drawerCount": 4,
+    "afterCleanup": 2
+  },
+  "reducedMotion": "All added profile/leg/patrol animations are none; street handoff works",
+  "consoleWarnings": [],
+  "consoleErrors": []
+}

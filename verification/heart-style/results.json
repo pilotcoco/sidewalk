@@ -1,0 +1,23 @@
+{
+  "heartBefore": {
+    "color": "rgb(23, 23, 23)",
+    "filter": "none",
+    "left": "406.805px",
+    "path": "M20.3 4.8a5.3 5.3 0 0 0-7.5 0l-.8.8-.8-.8a5.3 5.3 0 0 0-7.5 7.5L12 20l8.3-7.7a5.3 5.3 0 0 0 0-7.5ZM18.64 6.04a4.24 4.24 0 0 0-6 0l-.64.64-.64-.64a4.24 4.24 0 0 0-6 6L12 18.2l6.64-6.16a4.24 4.24 0 0 0 0-6Z",
+    "pressed": "false",
+    "right": "10px",
+    "stroke": "none"
+  },
+  "heartAfter": {
+    "bag": "Bag (0)",
+    "color": "rgb(227, 38, 54)",
+    "path": "M20.3 4.8a5.3 5.3 0 0 0-7.5 0l-.8.8-.8-.8a5.3 5.3 0 0 0-7.5 7.5L12 20l8.3-7.7a5.3 5.3 0 0 0 0-7.5Z",
+    "pressed": "true",
+    "stroke": "none"
+  },
+  "allHeartPositions": {
+    "allTopRight": true,
+    "count": 36,
+    "noStrokeOrFilter": true
+  }
+}

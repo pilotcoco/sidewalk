@@ -1,0 +1,11 @@
+@import './layout.css';
+@import './catalog.css';
+@import './hero.css';
+@import './storefronts.css';
+@import './commerce.css';
+/* Detail-specific controls follow the shared commerce rules. */
+@import './store-detail.css';
+@import './avatar.css';
+
+@import './platform.css';
+@import './compact.css';

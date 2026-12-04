@@ -1,0 +1,1093 @@
+[
+  {
+    "author": "CDOU",
+    "commerceControls": [
+      "CDOU·冰川蓝宽松牛仔裤\n入会价\n¥590\n加入会员立减10\n已售22"
+    ],
+    "commerceLinks": [
+      {
+        "text": "CDOU·冰川蓝宽松牛仔裤\n入会价\n¥590\n加入会员立减10\n已售22",
+        "url": "https://www.xiaohongshu.com/pc/goods/675d5402faaaf300017326cd"
+      }
+    ],
+    "description": "#CDOU",
+    "id": "678e0fa4000000001801e344",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031611/5aa001250f00d215a6ca1934080ade53/1040g2sg31csdkp7dgmdg5pib8md0u82v6bv9t78!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031611/0b40183c1987418005b3d68bbb94ff7d/1040g2sg31csdkp7dgme05pib8md0u82v2mpecsg!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031611/5bcdc7d6bccdbb150c28087a9ce5215b/1040g2sg31csdkp7dgmeg5pib8md0u82vopntcho!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.656Z",
+    "title": "CDOU - A4 趣味花絮",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/678e0fa4000000001801e344?xsec_token=ABX_sdcvmyw8JndUzvyIk2eq7fJhcNnPlMBAMAPf5ulR8=&xsec_source=pc_user",
+    "order": 1,
+    "goodsDetail": {
+      "imageCount": 6,
+      "images": [
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6kjni005pib8md0u82v8bpnjp0?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6ld6o005pib8md0u82v73k1h10?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6jnmm005pib8md0u82v3u1meoo?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 0,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6ms6m005pib8md0u82v9kh26g8?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 0
+        },
+        {
+          "height": 0,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6m404005pib8md0u82vuer2kjo?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 0
+        },
+        {
+          "height": 0,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnl6j0ni005pib8md0u82vkcrd958?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 0
+        }
+      ],
+      "options": [
+        {
+          "name": "颜色分类",
+          "values": [
+            {
+              "disabled": false,
+              "label": "蓝色短款（现货）"
+            },
+            {
+              "disabled": false,
+              "label": "蓝色标准款（现货）"
+            },
+            {
+              "disabled": false,
+              "label": "蓝色长款（现货）"
+            }
+          ]
+        },
+        {
+          "name": "尺码",
+          "values": [
+            {
+              "disabled": false,
+              "label": "S(腰围 67)"
+            },
+            {
+              "disabled": false,
+              "label": "M(腰围 71)"
+            },
+            {
+              "disabled": false,
+              "label": "L(腰围 75)"
+            },
+            {
+              "disabled": false,
+              "label": "XL(腰围 79)"
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "class": "",
+          "text": "¥\n590"
+        },
+        {
+          "class": "xhs-goods-info__deal",
+          "text": "入会价\n¥\n580"
+        }
+      ],
+      "readAt": "2026-12-03T08:13:13.535Z",
+      "sourceUrl": "https://www.xiaohongshu.com/pc/goods/675d5402faaaf300017326cd",
+      "title": "CDOU · A4 宽松阔腿喇叭牛仔裤 纯净冰川蓝",
+      "sku": [
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "S(腰围 67)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "S(腰围 67)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "M(腰围 71)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "M(腰围 71)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "L(腰围 75)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "L(腰围 75)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "XL(腰围 79)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "XL(腰围 79)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "S(腰围 67)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "S(腰围 67)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "M(腰围 71)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "M(腰围 71)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "L(腰围 75)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "L(腰围 75)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "XL(腰围 79)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "XL(腰围 79)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "S(腰围 67)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "S(腰围 67)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "M(腰围 71)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "M(腰围 71)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "L(腰围 75)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "L(腰围 75)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "XL(腰围 79)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "XL(腰围 79)"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "秋过冬至，CDOU 带来了一组具复古质感与日常实穿的系列。\n\t\n这一季，我们延续刷蜡牛仔工艺，跳出浓烈的西部叙事，转向内敛平和的都市表达。把蜡质涂层赋予的细腻光泽，融入简约利落的裤型，适配日常通勤、闲逛出行，打造不张扬、自带质感的松弛穿搭。\n\t\n从原生牛仔肌理到蜡膜包裹的温润光泽，保留丹宁的扎实骨感，兼具低调层次与简约廓形，于步履中松弛有度。\n\t\nCDOU | 刷蜡牛仔系列\n现已开启预览\n\t\n#CDOU #CDOU上新",
+    "id": "6b0e9b55000000002c025c62",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/f304181a8722afebd5b7ec41a87c0c14/spectrum/1040g0k03287t41ir6e005pib8md0u82vc3uiu10!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/9fbb8d208e0c14358490dd96f4463621/spectrum/1040g0k03287t41ir6e0g5pib8md0u82v70aos08!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/a8596209893545bff883e4ba97454372/spectrum/1040g0k03287t41ir6e105pib8md0u82v0jcrtbg!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/cc6b561f4cce27dea9860c103dd9e0c8/spectrum/1040g0k03287t41ir6e1g5pib8md0u82vt6kuq8g!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/5b705246979a05dc409f2ab96ab784f6/spectrum/1040g0k03287t41ir6e205pib8md0u82v29q07oo!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/6b08d75f527d2c43defbb01293b48496/spectrum/1040g0k03287t41ir6e2g5pib8md0u82v6754ud8!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/4caa4107576008d984b40c2f37d543f6/spectrum/1040g0k03287t41ir6e305pib8md0u82vualpui0!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.709Z",
+    "title": "CDOU | 刷蜡牛仔系列",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/6b0e9b55000000002c025c62?xsec_token=AB1T1DJWjv3F10pq2ABvPeQlM93-sdSr86dczQuByNzbQ=&xsec_source=pc_user",
+    "order": 2
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "秋过冬至，CDOU 带来了一组具复古质感与日常实穿的系列。\n\t\n这一季，我们参照90年代盛行的复古牛仔版型，呈现沉稳统一的靛蓝基调。从厚重坯布底色与复古水洗层次中汲取灵感，推出全新「馥郁靛蓝」系列。\n\t\n从原生浓郁底色到水洗定型的干净质感，牛仔布保有的复古质感，兼具复古肌理与舒适廓形，在日常里从容自在。\n\t\nCDOU | 90's馥郁靛蓝系列\n现已开启预览\n\t\n#CDOU #CDOU新品",
+    "id": "6b0e9b450000000028038b92",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/193b433a29baef8f52b548c55fa11dda/spectrum/1040g0k03287t2t1s6e005pib8md0u82v3stmf28!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/186bfa682febe35a8bd78ee943d19009/spectrum/1040g0k03287t2t1s6e0g5pib8md0u82v1grh22o!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/ebbc378bf78a12301b82e0c55a377033/spectrum/1040g0k03287t2t1s6e105pib8md0u82vj8sqt70!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/4823aa3cec99817bd76ca1e5e1f5c5e5/spectrum/1040g0k03287t2t1s6e1g5pib8md0u82voa69ac0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/ec7bdc82661e81488dc705cbc305539d/spectrum/1040g0k03287t2t1s6e205pib8md0u82v15giq8o!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/fce435a168bf06c1c995b34c54224ed1/spectrum/1040g0k03287t2t1s6e2g5pib8md0u82v4rr7iho!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/75e61011453bdb31304dc18fd10888e4/spectrum/1040g0k03287t2t1s6e305pib8md0u82vb1urt8o!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/63f074a0247aec1a510f0c389d30757c/spectrum/1040g0k03287t2t1s6e3g5pib8md0u82vs5p9i2o!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.799Z",
+    "title": "CDOU | 90's馥郁靛蓝系列",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/6b0e9b450000000028038b92?xsec_token=AB1T1DJWjv3F10pq2ABvPeQhepvD3Td_6bBzw6c5rRcfc=&xsec_source=pc_user",
+    "order": 3
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "盛夏之际，CDOU 带来了一组适合每天穿着的通勤裤装制服系列。\n\t\n从轻松的短裤到宽松的阔腿裤，每一种版型，都围绕真实的穿着场景而设计。轻松穿着，舒适通勤，在实用与优雅之间，找到恰到好处的平衡。\n\t\n城中穿梭，向外探索。\n\t\nCDOU ｜Daily Uniform 通勤制服系列\n现已开启预览\n\t\n#CDOU #cdou #通勤穿搭\n#不需要思考的搭配",
+    "id": "6a585d9b000000000f011eef",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/d36699e4dd6287702813f7685330ff28/1040g2sg322lvl3ff7u305pib8md0u82vvpjb62o!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/6a4adc6fecebe01b50dbe71d4c23bc15/1040g2sg322lv31op7a4g5pib8md0u82v34dqbo8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/4d544bb0343df43bc4a2b802370b682f/1040g2sg322lvl3ff7u105pib8md0u82v8f7dbeg!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/f0028e5b9d1a23d3447bcc494ce99584/1040g2sg322lv31op7a505pib8md0u82vjhj73eg!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/720ad18d9c59ba43be3df9cb55157d34/1040g2sg322lvl3ff7u1g5pib8md0u82vonupaoo!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/45bd0915ba63165a806dfc0e53868ebf/1040g2sg322lv31op7a5g5pib8md0u82v3oifovo!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/19b66de6939c33def4efcbefef82569b/1040g2sg322lvl3ff7u3g5pib8md0u82vqgee2h0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/bdf7208d37bba82eff8dcc766a6504b8/1040g2sg322lvl3ff7u005pib8md0u82vk6358f8!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/8b4bc33d760bb7b5e85dd298f312f42c/1040g2sg322lv31op7a6g5pib8md0u82vqqai1q0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/7e1efb8712a481e61500d0ba554b703b/1040g2sg322lvl3ff7u2g5pib8md0u82vdvni2co!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/8f740e387cf4d06a9bc7e43cc200fa32/1040g2sg322lvl3ff7u205pib8md0u82vucran6o!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.838Z",
+    "title": "Daily Uniform 通勤制服系列",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/6a585d9b000000000f011eef?xsec_token=ABluZZMcvzKrTyvrMUoU64-P-9x_MBjUzE6lt9bj9lTE8=&xsec_source=pc_user",
+    "order": 4
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "CDOU WASHED WORKSHIRT\n复古水洗牛仔按扣工装衬衫\n\t\n采用100%纯棉轻薄牛仔面料，由浅蓝色复古水洗呈现自然的岁月做旧感，四季皆宜。利落银色金属按扣实现便捷穿脱，配以前胸实用双口袋，层次分明。宽松版型包容身型，是一件兼具自然复古感与工装细节的日常时髦单品。\n\t\n现已开售👖\n\t\n#CDOU #cdou #CDOUselect\n#牛仔衬衫 #春夏牛仔衬衫 #牛仔裤搭配",
+    "id": "69830ab000000000280229ea",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/7a37fc62a8ab7e75db3ba4159c1c3acc/1040g2sg31s5l7h6nlkg05pib8md0u82vn1b12ag!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/f667e298ef8bff190614e07b87baaa2d/1040g2sg31s5l7h6nlkfg5pib8md0u82vdsdm4e8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/af019cd09a35dbb19741f61ba28d532d/1040g2sg31s5l7h6nlke05pib8md0u82vuf58310!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/08d666c33898577ccdbf2424a48b6acb/1040g2sg31s5l7h6nlkf05pib8md0u82v6gpjd88!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/76558f73acf5380bed9f027886e1db93/1040g2sg31s5l7h6nlkeg5pib8md0u82v1s6elig!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.882Z",
+    "title": "WASHED WORKSHIRT 复古牛仔工装衬衫",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/69830ab000000000280229ea?xsec_token=ABNYCijcfgrI9RDCp0xjI-1LLZ6FtiTnAH8H0rmmbeZu4=&xsec_source=pc_user",
+    "order": 5
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "CDOU Drop 6 校园俱乐部系列\n🔴现已开启预览\n\t\n• 不挑腿型，百搭秋冬上装：裤脚收窄，线条优雅利落，显瘦不紧绷。气质复古随性，百搭卫衣、衬衫、风衣等各种宽松单品。\n\t\n• 自然抗皱：精选白色牛仔面料，不易皱（仍存在自然穿着后的褶皱），随性不邋遢。\n\t\n• 适配各类窄款鞋履：优雅小脚口，适配各类芭蕾舞鞋、德训鞋、切尔西靴等等。\n\t\n• 贵气风格：白色干净而不张扬，清爽、利落、带着高级贵气感的“时髦”。\n\t\n#CDOU #CDOU上新 #cdou #时髦单品 #白色系搭配 #ins风穿搭 #通勤穿搭 #冬季高级感 #冬季穿搭 #白色裤子",
+    "id": "68b6a302000000001b03c9dc",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/fcb0cee05eac33b84c9b6b378221b0e2/notes_pre_post/1040g3k831lu1fc155ecg5pib8md0u82vhefmjto!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/198aabe3421a0d9d0938d5efb0ca5cd6/notes_pre_post/1040g3k831lu1fc155ed05pib8md0u82vu461ln0!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/0482bb5fb08f4c915fc3dfa2895f3b4d/notes_pre_post/1040g3k831lu1fc155edg5pib8md0u82vlak74n8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/bc2d519b14a292a37edacc506e7d60de/notes_pre_post/1040g3k831lu1gg3b5u705pib8md0u82vq15lhu0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/7c5b6d2a1993aa11e17ace5eb9ed6fb7/notes_pre_post/1040g3k831lu1gg3b5u7g5pib8md0u82vv542de8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.928Z",
+    "title": "新版型A11 ｜不挑腿型的克制美感—复古锥形裤",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/68b6a302000000001b03c9dc?xsec_token=ABjtxioyVeQYbiV0HoH3ACMSwca_GnYucF0PWexCuGGgY=&xsec_source=pc_user",
+    "order": 6
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "CDOU Drop 5 ｜白色牛仔航海系列 今晚直播开售\n\t\n「超薄凉感的条纹针织开衫」\n是我们为变化准备的“备用计划”：\n包里轻巧一叠，在冷气房、在夜晚的海边、\n在临时决定停下来的地方披上，\n像带了一块帆布，挡住多余的风。\n经典的红白和蓝白配色，自带复古航海氛围。\n\t\n#航海系穿搭 #CDOU #cdou #条纹控 #条纹衫 #空调被 #夏天开衫 #夏天开衫薄 #遮阳 #海滩穿搭 #度假风 #度假穿搭 #海边拍照 #海边日落 #防晒 #白色牛仔裤 #白色系搭配 #简约穿搭 #上衣显瘦 #今日分享 #如果你也喜欢 #白色直筒裤",
+    "id": "680dc167000000001b025ee8",
+    "images": [
+      {
+        "height": 1361,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/baf3dbbac298d64524481f838ebeb4b8/1040g00831i047h897a005pib8md0u82vrvfcmio!nd_dft_wlteh_webp_3",
+        "width": 1021
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/0727f69d234c64a783a86597a5e76e79/1040g2sg31gp3nofcjs9g5pib8md0u82v76bro60!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/cce0bb4b79311321b6b5d00cd282eaf6/1040g2sg31gp3nofcjsa05pib8md0u82v9ii8blo!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/acdca6d99b8c7efb2285fed8437054a8/1040g2sg31gp3nofcjsb05pib8md0u82vqaaa6ag!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/18b5c521a8cef14ca918fce7196e8c5b/1040g2sg31gp3nofcjsbg5pib8md0u82vdf7qnqg!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.965Z",
+    "title": "Drop 5 ｜白色牛仔航海系列",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/680dc167000000001b025ee8?xsec_token=ABUvN9P1zNI5KnEUhvxV5Aezxx_t39x3gvdU2FwasGVeA=&xsec_source=pc_user",
+    "order": 7
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "「摩登西部：\n狂野自由的现代西部风格」\n这⼀季，我们参考了兴起于上世纪60年代的美式公路文化以及时下正盛的 Vintage 复古服饰潮流，将美式西部装束的经典元素融于时髦的现代廓形剪裁，重新构思属于当代都市女性的西部风格。\n一望无际的荒原、破旧的老木屋、轰鸣疾驰的机车、鼓噪的朋克摇滚……想象着在夕阳下狂飙的公路骑士，我们用这个全新系列来放大那种随性不羁的着装态度，唤醒与自由、大胆和激情有关的日常灵感。\n·\n「皮感牛仔：\n皮革与单宁布的大胆重释」\n甄选优质棉料，通过独特刷蜡⼯艺，赋予⽜仔布层次分明的⽪感光泽，既有⽪⾰的⽴体挺括，⼜保持⽜仔的舒适透⽓。⾊泽在光影变换间流露出刚柔并济的美感。\n·\n「两款面料：\n满足不同喜好，应对多元场合」\n除了摩登西部系列的模拟皮感牛仔面料，我们也为这一组版型准备了适合通勤、更日常、更经典的「CDOU 深黑水洗通勤系列 」面料。\n这一组水洗色以经典的深黑色为主，搭配骨位的轻微泛白和金属铆钉。经典简约的同时，赋予裤装表面更多的层次感。在夏日，简单地搭配休闲背心或者T恤，都能营造出随性、有品质感的日常造型。\n﻿#CDOU﻿  ﻿#CDOU上新﻿  ﻿#摩登西部系列﻿  ﻿#刷蜡牛仔裤﻿﻿",
+    "id": "67d94246000000001e002766",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/4b1f7c8eb9d45219bcfebda2f3ff54a6/1040g00831f576na9ma205pib8md0u82vd03q0q8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/44d3ae85c478264cb7d07d7dfb4aa331/1040g00831f576na9ma2g5pib8md0u82v7e0prd8!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1424,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/422f7dcfe1b6d0fb79ba1274fb8df9ce/1040g00831f576na9ma305pib8md0u82v2fdrie0!nd_dft_wlteh_webp_3",
+        "width": 1068
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/bef2a5bcfeb8ad79cdc7941b76b746c7/1040g00831f576na9ma3g5pib8md0u82vh5f2gf0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/0931781d1e8ef833c26dd9ca73401a4f/1040g00831f576na9ma405pib8md0u82v6o727g8!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/2bd9ae6787450a4b5578ad0cb72f5354/1040g00831f576na9ma505pib8md0u82voissn68!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/6745a77ddec8b46a2e3f500351b7f0af/1040g00831f576na9ma605pib8md0u82vjgrej30!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/d66a311cf8054b720d5a9318932dca84/1040g00831f576na9ma5g5pib8md0u82vpr82tr0!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/03d6732c6f04740e12b887f38dadb119/1040g00831f5rijokm62g5pib8md0u82v3bots8g!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/70a23221f5bf4c66b3d31beb3df356b6/1040g00831f5rijokm6205pib8md0u82vgq2lhbo!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/37a95c09c6a73059790b37a3561c2467/1040g00831f576na9ma6g5pib8md0u82vdok4ogo!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/822425b0566ae71bb27d6fef4bb5b010/1040g00831f5rijokm6305pib8md0u82viktb02g!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/7c88efa840650a631f615c780cacb456/1040g00831f5rijokm60g5pib8md0u82v06hnrhg!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/164ddbe5e11fe2915b201f069e003447/1040g00831f5rijokm6105pib8md0u82vhgq8gco!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/b5fbf2eaece4f886c3ae5d0cc43d52e8/1040g00831f5rijokm61g5pib8md0u82vij2on30!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:29.996Z",
+    "title": "模拟皮革质感的刷蜡牛仔",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/67d94246000000001e002766?xsec_token=ABsXu5imqDwSh91wSSqHpgCfXxl43HzbrgjH_kkksf4GA=&xsec_source=pc_user",
+    "order": 8
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [],
+    "commerceLinks": [],
+    "description": "CDOU 以圆满之意，祝愿您在新的一年里，步履坚定，心有所向，所行皆顺，所念皆安。\n\t\n愿生活丰盈而满足，幸福常伴左右。\n\t\n感谢您的相伴与支持！新年快乐❤️\n\t\n#CDOU #新年快乐",
+    "id": "67987be60000000029011c7e",
+    "images": [
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/6352094921cbde4b620161074e0e89fd/1040g2sg31d6i3qgegu1g5pib8md0u82vmut4nfg!nd_dft_wlteh_webp_3",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/bffd006637feef012afc096dab2edf9f/1040g2sg31d6i3qgegu205pib8md0u82vckvc408!nd_dft_wlteh_webp_3",
+        "width": 1080
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:30.050Z",
+    "title": "以圆满之心，度丰盈之年 🧧",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/67987be60000000029011c7e?xsec_token=ABP-vzgp5jwhFmKlEBXa6044ddez-ACVzZx3r7JH0N5BM=&xsec_source=pc_user",
+    "order": 9
+  },
+  {
+    "author": "CDOU",
+    "commerceControls": [
+      "CDOU·冰川蓝宽松筒型裤A7\n入会价\n¥590\n加入会员立减10\n已售100"
+    ],
+    "commerceLinks": [
+      {
+        "text": "CDOU·冰川蓝宽松筒型裤A7\n入会价\n¥590\n加入会员立减10\n已售100",
+        "url": "https://www.xiaohongshu.com/pc/goods/675d583fbe2f68000148a6e9"
+      }
+    ],
+    "description": "品牌/ CDOU\n制片/ Siyan Chen\n制作助理/ Ruochen Mei\n摄影师/ Mauro Maglione\n造型师/ Roberta Console\n造型助理/ Margherita Mazzoletti\n妆发/ Greta Ceccotti\n模特 / Elisa\n\t\n#CDOU #率性漫步都市 #每天一个穿搭灵感 #时尚穿搭灵感 #提升时尚指数 #时髦",
+    "id": "677b5fc1000000001a01ef2c",
+    "images": [
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/3f71d3d7a28b3e5e44aae018cddc0cdd/1040g00831ca55m190u105pib8md0u82vci77pro!nd_dft_wlteh_webp_3",
+        "width": 0
+      },
+      {
+        "height": 0,
+        "src": "https://sns-webpic-qc.xhscdn.com/202612031612/c68644b218115b7621a73ca8e0a0857f/1040g00831ca55m190u1g5pib8md0u82v2nigen8!nd_dft_wlteh_webp_3",
+        "width": 0
+      }
+    ],
+    "isVideo": false,
+    "readAt": "2026-12-03T08:12:30.078Z",
+    "title": "CDOU - A7 柔美粉调",
+    "videoPoster": null,
+    "requestedUrl": "https://www.xiaohongshu.com/explore/677b5fc1000000001a01ef2c?xsec_token=ABsidKxaVI3MLkEnZ1_rcoPkgrAsvZA6cwS0wHnpj72J0=&xsec_source=pc_user",
+    "order": 10,
+    "goodsDetail": {
+      "imageCount": 6,
+      "images": [
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnlds0mo005pib8md0u82vkhl75to?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnldqf6m005pib8md0u82v51i1ir0?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnldsp6o005pib8md0u82vq70i6uo?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 0,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnldpo04005pib8md0u82v8ue9gv8?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 0
+        },
+        {
+          "height": 1440,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnldr87q005pib8md0u82v1tnq97o?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 1080
+        },
+        {
+          "height": 0,
+          "src": "https://mall-i8.xhscdn.com/arkgoods/1040g0o031bcnldp06m005pib8md0u82vt8ar8c0?imageView2/2/w/1080/format/webp/q/80&ap=3&sc=STR_DTL",
+          "width": 0
+        }
+      ],
+      "options": [
+        {
+          "name": "颜色分类",
+          "values": [
+            {
+              "disabled": false,
+              "label": "蓝色短款（现货）"
+            },
+            {
+              "disabled": false,
+              "label": "蓝色标准款（现货）"
+            },
+            {
+              "disabled": false,
+              "label": "蓝色长款（现货）"
+            }
+          ]
+        },
+        {
+          "name": "尺码",
+          "values": [
+            {
+              "disabled": false,
+              "label": "S(24/25)"
+            },
+            {
+              "disabled": false,
+              "label": "M(26/27)"
+            },
+            {
+              "disabled": false,
+              "label": "L(28/29)"
+            },
+            {
+              "disabled": false,
+              "label": "XL(30/31)"
+            }
+          ]
+        }
+      ],
+      "prices": [
+        {
+          "class": "",
+          "text": "¥\n590"
+        },
+        {
+          "class": "xhs-goods-info__deal",
+          "text": "入会价\n¥\n580"
+        }
+      ],
+      "readAt": "2026-12-03T08:13:13.568Z",
+      "sourceUrl": "https://www.xiaohongshu.com/pc/goods/675d583fbe2f68000148a6e9",
+      "title": "CDOU · A7 宽松筒型裤 纯净冰川蓝",
+      "sku": [
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "S(24/25)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "S(24/25)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "M(26/27)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "M(26/27)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "L(28/29)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "L(28/29)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色短款（现货）",
+            "尺码": "XL(30/31)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色短款（现货）",
+            "XL(30/31)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "S(24/25)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "S(24/25)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "M(26/27)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "M(26/27)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "L(28/29)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "L(28/29)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色标准款（现货）",
+            "尺码": "XL(30/31)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色标准款（现货）",
+            "XL(30/31)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "S(24/25)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "S(24/25)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "M(26/27)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "M(26/27)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "L(28/29)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "L(28/29)"
+          ]
+        },
+        {
+          "skuCode": null,
+          "variantId": null,
+          "options": {
+            "颜色分类": "蓝色长款（现货）",
+            "尺码": "XL(30/31)"
+          },
+          "selectable": true,
+          "inventoryQuantity": null,
+          "observedPrices": [
+            "¥\n590",
+            "入会价\n¥\n580"
+          ],
+          "observedSelected": [
+            "蓝色长款（现货）",
+            "XL(30/31)"
+          ]
+        }
+      ]
+    }
+  }
+]

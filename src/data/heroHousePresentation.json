@@ -1,0 +1,44 @@
+{
+  "butcher": {
+    "color": "#913235",
+    "samplePoint": [
+      406,
+      305
+    ]
+  },
+  "stationery": {
+    "color": "#516c7f",
+    "samplePoint": [
+      39,
+      292
+    ]
+  },
+  "boutique": {
+    "color": "#6b4975",
+    "samplePoint": [
+      421,
+      25
+    ]
+  },
+  "gift": {
+    "color": "#406159",
+    "samplePoint": [
+      295,
+      316
+    ]
+  },
+  "bookstore": {
+    "color": "#1f3f49",
+    "samplePoint": [
+      335,
+      130
+    ]
+  },
+  "cafe": {
+    "color": "#7c2f3a",
+    "samplePoint": [
+      179,
+      238
+    ]
+  }
+}

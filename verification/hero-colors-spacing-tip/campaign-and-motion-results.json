@@ -1,0 +1,54 @@
+{
+  "poster": {
+    "path": "/assets/campaigns/cdou.png",
+    "dimensions": [
+      1282,
+      1616
+    ],
+    "byteIdentical": true,
+    "sha256": "70d5d881608af2a2fa06f2047c055ba60e47e20f4dcff9fe75e7afe36cecb56d",
+    "naturalRatio": 0.7933168316831684,
+    "displayRatio": 0.7933265958140445
+  },
+  "horizontal": [
+    {
+      "facing": "none",
+      "progress": "0.1069",
+      "stroll": "paused",
+      "x": 545.3732299804688,
+      "y": 644.2421875
+    },
+    {
+      "facing": "none",
+      "progress": "0.2135",
+      "stroll": "paused",
+      "x": 663.9467163085938,
+      "y": 644.2421875
+    },
+    {
+      "facing": "none",
+      "progress": "0.3204",
+      "stroll": "paused",
+      "x": 877.4702758789062,
+      "y": 644.2421875
+    },
+    {
+      "facing": "none",
+      "progress": "0.4269",
+      "stroll": "paused",
+      "x": 1013.438720703125,
+      "y": 644.2421875
+    }
+  ],
+  "arrivalAt795": {
+    "heroY": 591.9453125,
+    "userY": 591.9453125
+  },
+  "gait": "Same-side arm and leg have opposite angles; far side uses half-cycle phase offset; position and full-body facing share one clock",
+  "footerAt795": {
+    "userFeet": 738.5625,
+    "crowdFeet": 737.765625
+  },
+  "consoleWarnings": [],
+  "consoleErrors": []
+}

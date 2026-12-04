@@ -1,0 +1,64 @@
+/* A quiet companion space; only the outfit reset accepts pointer input. */
+.avatar-rail { pointer-events: none; text-align: center; }
+.avatar-self-track { position: absolute; inset: 0; z-index: 2; }
+.avatar-self { position: sticky; top: var(--header-height); height: calc(100svh - var(--header-height)); padding: 30px 8px 12px; }
+.avatar-self > .eyebrow, .your-avatar-walker { color: var(--rail-foreground, inherit); }
+.store-presence-track { position: absolute; top: 0; left: 0; right: 0; }
+.store-presence-block { position: relative; }
+.store-presence-inner { position: sticky; top: calc(var(--header-height) + 64px); padding: 0 4px 12px; }
+.store-presence-track .mock-presence { margin-top: 0; }
+.your-avatar-stage { position: absolute; top: 64px; bottom: 24px; left: 0; right: 0; }
+.category-layout .avatar-rail[data-presence='none'] .your-avatar-stage { top: 64px; }
+.your-avatar-walker { position: absolute; left: min(68%, calc(100% - 32px)); top: 24px; width: 64px; transform: translate(-50%, var(--walk-offset, 0px)); transition: transform .12s linear; }
+.avatar-reset { position: absolute; left: 50%; top: -24px; transform: translateX(-50%); display: grid; place-items: center; width: 24px; height: 24px; padding: 0; color: inherit; pointer-events: auto; }
+.avatar-reset:hover { opacity: .65; }
+.avatar-reset:focus-visible { outline: 1px solid currentColor; outline-offset: 2px; }
+.pixel-avatar { position: relative; width: 64px; height: 128px; --frame-y: 0%; }
+.your-avatar-walker > .pixel-avatar { width: 44.8px; height: 89.6px; margin: 0 auto; }
+.pixel-layer { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 500% 200%; background-position: 0% var(--frame-y); image-rendering: pixelated; }
+[data-direction='up'] > .pixel-avatar { --frame-y: 100%; }
+[data-motion='walking'] > .pixel-avatar .pixel-layer { animation: pixel-step .64s steps(1, end) infinite; }
+.your-avatar-walker[data-motion='walking'] > .pixel-avatar { animation: user-walk-bob .64s steps(2, end) infinite; }
+.your-avatar-walker[data-changed='true'] > .pixel-avatar { animation: outfit-arrival .4s ease-out; }
+.avatar-you { margin-top: 8px; font: 11px/1.5 Arial, sans-serif; }
+.outfit-feedback { min-height: 32px; max-width: 110px; margin: 5px auto 0; font-size: 10px; line-height: 1.5; }
+.mock-presence { margin-top: 27px; }
+.presence-count { font-size: 12px; line-height: 1.4; }
+.visitor-stage { position: relative; width: 72px; max-width: 100%; height: 128px; }
+.presence-caption { width: min(60px, 45%); margin-top: 6px; }
+.mock-visitor { position: absolute; width: 25.6px; height: 51.2px; animation: visitor-stroll var(--visitor-duration) steps(4, end) infinite; animation-delay: var(--visitor-delay); }
+.mock-visitor .pixel-avatar { width: 25.6px; height: 51.2px; }
+.mock-visitor .pixel-layer { animation: visitor-steps var(--visitor-duration) steps(1, end) infinite; animation-delay: var(--visitor-delay); }
+.visitor-1 { left: 30%; top: 8px; }
+.visitor-2 { left: 0; top: 34px; }
+.visitor-3 { left: 34%; top: 68px; }
+@keyframes pixel-step { 0%, 100% { background-position: 25% var(--frame-y); } 25% { background-position: 50% var(--frame-y); } 50% { background-position: 75% var(--frame-y); } 75% { background-position: 100% var(--frame-y); } }
+@keyframes user-walk-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(2px); } }
+@keyframes outfit-arrival { from { opacity: .5; } to { opacity: 1; } }
+@keyframes visitor-stroll { 0%, 45%, 100% { transform: translate(0, 0); } 15%, 30% { transform: translate(2px, 7px); } 65%, 80% { transform: translate(-2px, -7px); } }
+@keyframes visitor-steps { 0%, 40%, 55%, 90%, 100% { background-position: 0% var(--frame-y); } 5%, 20%, 60%, 75% { background-position: 25% var(--frame-y); } 10%, 25%, 65%, 80% { background-position: 50% var(--frame-y); } 15%, 30%, 70%, 85% { background-position: 75% var(--frame-y); } 35%, 50% { background-position: 100% var(--frame-y); } }
+@media (prefers-reduced-motion: reduce) { .pixel-layer { background-position: 0% 0%; } }
+
+.avatar-try-on-heart { position: absolute; left: 50%; top: 24px; width: 24px; height: 24px; color: #e32636; pointer-events: none; animation: try-on-heart 1.2s ease-out both; }
+.avatar-try-on-heart svg { display: block; width: 100%; height: 100%; }
+@keyframes try-on-heart { 0% { transform: translate(-50%, 0) scale(.4); opacity: 1; } 55% { transform: translate(-50%, -6px) scale(1.8); opacity: .9; } 100% { transform: translate(-50%, -12px) scale(2.8); opacity: 0; } }
+.pixel-profile-head { display: none; position: absolute; inset: 0; width: 100%; height: 100%; }
+.your-avatar-walker[data-gaze='left'] > .pixel-avatar { --frame-y: 0%; }
+.your-avatar-walker[data-gaze='left'] .pixel-layer[data-slot='body'] { clip-path: inset(29% 0 0); }
+.your-avatar-walker[data-gaze='left'] .pixel-layer[data-slot='hair'] { visibility: hidden; }
+.your-avatar-walker[data-gaze='left'] .pixel-profile-head { display: block; animation: glance-left .24s steps(2, end) both; }
+.your-avatar-walker[data-gaze='left'] .pixel-layer[data-slot='headwear'] { z-index: 1; }
+@keyframes glance-left { from { translate: 1px 0; } to { translate: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .avatar-try-on-heart { animation: none; transform: translate(-50%, 0); } }
+
+.avatar-self > .eyebrow { white-space: nowrap; font-weight: 600; font-size: clamp(6px, .8vw, 10px); letter-spacing: 0; width: calc(100% + 32px); margin-left: -32px; text-align: right; }
+.try-on-tip { position: absolute; right: calc(100% + 12px); top: 0; width: 224px; max-width: calc(100vw - 100px); padding: 14px 32px 14px 14px; border: 1px solid #d5d1c8; background: #fff; color: #171717; text-align: left; pointer-events: auto; z-index: 20; opacity: 1; transition: opacity .3s ease; }
+.try-on-tip p { font: 12px/1.5 Arial, sans-serif; }
+.try-on-tip::after { content: ''; position: absolute; right: -6px; top: 22px; width: 10px; height: 10px; background: #fff; border-top: 1px solid #d5d1c8; border-right: 1px solid #d5d1c8; transform: rotate(45deg); }
+.try-on-tip button { position: absolute; right: 3px; top: 3px; width: 26px; height: 26px; display: grid; place-items: center; }
+
+/* Keep the early Hero arrival at the viewport's sidewalk position until the
+   document's street reaches the same point and ordinary sticky takes over. */
+.app-surface[data-hero-walker-docked='true'] .street-layout .avatar-self { position: fixed; top: var(--header-height); right: 0; width: 7%; }
+
+.try-on-tip[data-fading='true'] { opacity: 0; pointer-events: none; }

@@ -1,0 +1,30 @@
+[
+  {
+    "facing": "none",
+    "progress": "0.1069",
+    "stroll": "paused",
+    "x": 545.3732299804688,
+    "y": 644.2421875
+  },
+  {
+    "facing": "none",
+    "progress": "0.2135",
+    "stroll": "paused",
+    "x": 663.9467163085938,
+    "y": 644.2421875
+  },
+  {
+    "facing": "none",
+    "progress": "0.3204",
+    "stroll": "paused",
+    "x": 877.4702758789062,
+    "y": 644.2421875
+  },
+  {
+    "facing": "none",
+    "progress": "0.4269",
+    "stroll": "paused",
+    "x": 1013.438720703125,
+    "y": 644.2421875
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "path": "/assets/campaigns/cdou-denim-placeholder.svg",
+  "status": "temporary_original_placeholder",
+  "source": "Original code-drawn neutral denim twill; not an official CDOU pattern.",
+  "reason": "No explicitly CDOU-owned pattern found in the selected capture, desktop files or prior supplied materials. Medium Well pattern is not reused.",
+  "replacement": "Put the supplied CDOU pattern under public/assets/campaigns/, replace cdou.backgroundPattern and optional backgroundPatternSize in src/data/storefrontPresentation.json, then run python3 scripts/import-brand-capture.py. Normal import preserves the Hero collage."
+}

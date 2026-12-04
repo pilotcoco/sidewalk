@@ -1,0 +1,291 @@
+[
+  {
+    "id": "hero-01",
+    "src": "/assets/brands/roaringwild/9245429530779-01.jpg",
+    "alt": "ROARINGWILD — ROARINGWILD OVERLAY TOP, image 1",
+    "width": 3533,
+    "height": 4711,
+    "storeId": "store-01",
+    "role": "store",
+    "composition": {
+      "x": 9,
+      "y": 21,
+      "width": 12,
+      "aspectRatio": 0.7499469327106771,
+      "rotation": -7,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-02",
+    "src": "/assets/brands/rarely-alike/8205046349860-01.jpg",
+    "alt": "Rarely Alike — “Haze” Satin Mini Skort, image 1",
+    "width": 1440,
+    "height": 1920,
+    "storeId": "store-02",
+    "role": "store",
+    "composition": {
+      "x": 28,
+      "y": 13,
+      "width": 9,
+      "aspectRatio": 0.75,
+      "rotation": 6,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-03",
+    "src": "/assets/brands/cdou/675e5bf4000000000600d3aa-01.webp",
+    "alt": "CDOU — CDOU · A2 弹力合身直筒牛仔裤 纯净冰川蓝, image 1",
+    "width": 1080,
+    "height": 1440,
+    "storeId": "store-03",
+    "role": "store",
+    "composition": {
+      "x": 46,
+      "y": 13,
+      "width": 8,
+      "aspectRatio": 0.75,
+      "rotation": -8,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-04",
+    "src": "/assets/brands/square-circle/10518355378434-01.jpg",
+    "alt": "SQUARE CIRCLE — Wool Cable-Knit Belted Midi Cardigan, image 1",
+    "width": 1500,
+    "height": 2000,
+    "storeId": "store-04",
+    "role": "store",
+    "composition": {
+      "x": 63,
+      "y": 12,
+      "width": 11,
+      "aspectRatio": 0.75,
+      "rotation": 5,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-05",
+    "src": "/assets/brands/medium-well/6ab2144800000000310111eb-01.webp",
+    "alt": "Medium Well — Heirloom Belted Wool Jacket, image 1",
+    "width": 1080,
+    "height": 1441,
+    "storeId": "store-05",
+    "role": "store",
+    "composition": {
+      "x": 81,
+      "y": 18,
+      "width": 10,
+      "aspectRatio": 0.7494795281054824,
+      "rotation": -5,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-06",
+    "src": "/assets/brands/roaringwild/9139186008219-01.jpg",
+    "alt": "ROARINGWILD — ROARINGWILD x HOKOW BLADE RACING SNEAKER, image 1",
+    "width": 3000,
+    "height": 2000,
+    "storeId": null,
+    "role": "store",
+    "composition": {
+      "x": 95,
+      "y": 34,
+      "width": 12,
+      "aspectRatio": 1.5,
+      "rotation": 8,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-07",
+    "src": "/assets/brands/rarely-alike/8204772278308-01.jpg",
+    "alt": "Rarely Alike — “Dandy” Trench Jacket With Detachable Cape, image 1",
+    "width": 1440,
+    "height": 1920,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 89,
+      "y": 68,
+      "width": 12,
+      "aspectRatio": 0.75,
+      "rotation": -4,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-08",
+    "src": "/assets/brands/cdou/6b0e9b55000000002c025c62-01.webp",
+    "alt": "CDOU — Urban Wax-Finish Jeans, image 1",
+    "width": 1080,
+    "height": 1440,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 73,
+      "y": 82,
+      "width": 10,
+      "aspectRatio": 0.75,
+      "rotation": 4,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-09",
+    "src": "/assets/brands/square-circle/10518381592834-01.jpg",
+    "alt": "SQUARE CIRCLE — Wool Paneled Straight Midi Skirt, image 1",
+    "width": 1500,
+    "height": 2000,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 56,
+      "y": 88,
+      "width": 9,
+      "aspectRatio": 0.75,
+      "rotation": -8,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-10",
+    "src": "/assets/brands/medium-well/6a8bb1530000000033022f58-01.webp",
+    "alt": "Medium Well — Patrol Waxed Tie-Waist Jacket, image 1",
+    "width": 1080,
+    "height": 1444,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 40,
+      "y": 85,
+      "width": 11,
+      "aspectRatio": 0.7479224376731302,
+      "rotation": 6,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-11",
+    "src": "/assets/brands/roaringwild/9024359039131-01.jpg",
+    "alt": "ROARINGWILD — ROARINGWILD TIME TRAVELER GRAPHIC T-SHIRT, image 1",
+    "width": 2048,
+    "height": 2048,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 22,
+      "y": 81,
+      "width": 11,
+      "aspectRatio": 1.0,
+      "rotation": -6,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-12",
+    "src": "/assets/brands/rarely-alike/11061131214884-01.jpg",
+    "alt": "Rarely Alike — “Haze” Multi-way Off-shoulder Shirt, image 1",
+    "width": 1440,
+    "height": 1920,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 6,
+      "y": 72,
+      "width": 12,
+      "aspectRatio": 0.75,
+      "rotation": 5,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-13",
+    "src": "/assets/brands/cdou/6b0e9b450000000028038b92-01.webp",
+    "alt": "CDOU — Nineties Deep Indigo Jeans, image 1",
+    "width": 1080,
+    "height": 1440,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 8,
+      "y": 48,
+      "width": 8,
+      "aspectRatio": 0.75,
+      "rotation": -7,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-14",
+    "src": "/assets/brands/square-circle/10452661043458-01.jpg",
+    "alt": "SQUARE CIRCLE — Quilted Fur-Collar Down Jacket, image 1",
+    "width": 750,
+    "height": 1000,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 23,
+      "y": 38,
+      "width": 6,
+      "aspectRatio": 0.75,
+      "rotation": 4,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-15",
+    "src": "/assets/brands/medium-well/6a8829860000000016008170-01.webp",
+    "alt": "Medium Well — City Stroll Drawstring Trench, image 1",
+    "width": 1080,
+    "height": 1444,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 77,
+      "y": 43,
+      "width": 7,
+      "aspectRatio": 0.7479224376731302,
+      "rotation": -6,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-16",
+    "src": "/assets/brands/roaringwild/9196591415451-01.jpg",
+    "alt": "ROARINGWILD — ROARINGWILD WASHED COCOON JEANS, image 1",
+    "width": 3533,
+    "height": 4711,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 22,
+      "y": 62,
+      "width": 7,
+      "aspectRatio": 0.7499469327106771,
+      "rotation": 8,
+      "scale": 1
+    }
+  },
+  {
+    "id": "hero-17",
+    "src": "/assets/brands/rarely-alike/8268468977700-01.jpg",
+    "alt": "Rarely Alike — “Take a Walk” Layered Wide-Leg Pants, image 1",
+    "width": 1440,
+    "height": 1920,
+    "storeId": null,
+    "role": "lookbook",
+    "composition": {
+      "x": 75,
+      "y": 66,
+      "width": 8,
+      "aspectRatio": 0.75,
+      "rotation": -4,
+      "scale": 1
+    }
+  }
+]

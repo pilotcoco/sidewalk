@@ -1,0 +1,288 @@
+{
+  "phase": 2,
+  "date": "2026-12-01",
+  "automated": {
+    "command": "npm run check && npm run build",
+    "tests": 15,
+    "testFiles": 3,
+    "result": "passed"
+  },
+  "browser": [
+    {
+      "test": "Forward/reverse scrub",
+      "initial": {
+        "copyOpacity": "1",
+        "progress": "0.0000",
+        "transform": "translate(43.2px, 48.42px) rotate(-7deg)",
+        "y": 0
+      },
+      "middle": {
+        "copyOpacity": "0.0155",
+        "progress": "0.4344",
+        "transform": "translate3d(28.7144px, 68.9391px, 0px) rotate(-3.2721deg) scale(0.5296, 0.5296)",
+        "y": 540
+      },
+      "reversed": {
+        "copyOpacity": "1",
+        "progress": "0.0000",
+        "transform": "translate(43.2px, 48.42px) rotate(-7deg)",
+        "y": 0
+      },
+      "pass": true
+    },
+    {
+      "test": "CTA and fixed viewport navigation",
+      "entry": {
+        "firstStoreTop": 98.09375,
+        "header": 98,
+        "links": 6,
+        "photosVisible": 0,
+        "rail": {
+          "width": 144,
+          "x": 0,
+          "y": 98
+        },
+        "y": 1243
+      },
+      "after": {
+        "rail": {
+          "width": 144,
+          "x": 0,
+          "y": 98
+        },
+        "y": 1783
+      },
+      "pass": true
+    },
+    {
+      "test": "Full-viewport chapter background",
+      "active": "Petal Frequency",
+      "avatarBackground": "rgba(0, 0, 0, 0)",
+      "color": "rgb(235, 172, 204)",
+      "contentBackground": "rgba(0, 0, 0, 0)",
+      "inset": [
+        "0px",
+        "0px",
+        "0px",
+        "0px"
+      ],
+      "opacity": "1",
+      "position": "fixed",
+      "railBackground": "rgba(0, 0, 0, 0)",
+      "pass": true
+    },
+    {
+      "test": "Store refresh and return preserves street state",
+      "before": {
+        "active": "Petal Frequency",
+        "y": 3115
+      },
+      "after": {
+        "active": "Petal Frequency",
+        "nav": "visible",
+        "progress": "1.0000",
+        "y": 3115
+      },
+      "pass": true
+    },
+    {
+      "test": "Desktop collage and layout",
+      "documentWidth": 1280,
+      "headingRect": {
+        "bottom": 561.96875,
+        "height": 183.734375,
+        "left": 268.80078125,
+        "right": 1011.19921875,
+        "top": 378.234375,
+        "width": 742.3984375,
+        "x": 268.80078125,
+        "y": 378.234375
+      },
+      "loaded": true,
+      "photos": 17,
+      "viewport": 1280,
+      "widths": [
+        128,
+        1024,
+        128
+      ],
+      "pass": true
+    },
+    {
+      "test": "Desktop collage and layout",
+      "documentWidth": 1440,
+      "headingRect": {
+        "bottom": 573.453125,
+        "height": 206.703125,
+        "left": 302.40234375,
+        "right": 1137.59765625,
+        "top": 366.75,
+        "width": 835.1953125,
+        "x": 302.40234375,
+        "y": 366.75
+      },
+      "loaded": true,
+      "photos": 17,
+      "viewport": 1440,
+      "widths": [
+        144,
+        1152,
+        144
+      ],
+      "pass": true
+    },
+    {
+      "test": "Desktop collage and layout",
+      "documentWidth": 1920,
+      "headingRect": {
+        "bottom": 607.90625,
+        "height": 275.609375,
+        "left": 403.203125,
+        "right": 1516.796875,
+        "top": 332.296875,
+        "width": 1113.59375,
+        "x": 403.203125,
+        "y": 332.296875
+      },
+      "loaded": true,
+      "photos": 17,
+      "viewport": 1920,
+      "widths": [
+        192,
+        1536,
+        192
+      ],
+      "pass": true
+    },
+    {
+      "test": "Scroll pause holds animation progress",
+      "before": "0.5792",
+      "after": "0.5792",
+      "pass": true
+    },
+    {
+      "test": "First storefront CTA remains clickable after Hero handoff",
+      "path": "/stores/form-and-fold",
+      "products": 8,
+      "pass": true
+    },
+    {
+      "test": "All six links keep their positions when active designer changes at 1280px",
+      "baseline": [
+        194,
+        247.796875,
+        301.59375,
+        355.390625,
+        409.1875,
+        462.984375
+      ],
+      "details": [
+        {
+          "name": "Form & Fold",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        },
+        {
+          "name": "Petal Frequency",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        },
+        {
+          "name": "Between Reeds",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        },
+        {
+          "name": "Still Room",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        },
+        {
+          "name": "Cut & Matter",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        },
+        {
+          "name": "A Small Hem",
+          "positions": [
+            194,
+            247.796875,
+            301.59375,
+            355.390625,
+            409.1875,
+            462.984375
+          ],
+          "pass": true
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "shopifyReference": {
+    "summer": {
+      "before": {
+        "x": 22,
+        "y": 172.5
+      },
+      "after": {
+        "x": 22,
+        "y": 172.5,
+        "scrollY": 1719
+      }
+    },
+    "fall": {
+      "before": {
+        "position": "static",
+        "scrollY": 25437.5,
+        "x": 8,
+        "y": 237
+      },
+      "after": {
+        "position": "static",
+        "scrollY": 25617,
+        "x": 8,
+        "y": 237
+      }
+    }
+  },
+  "limitations": [
+    "Reduced-motion CSS and GSAP branch implemented; browser media-preference emulation unavailable, so no visual QA of that branch.",
+    "Storefronts still use Phase 01 placeholders; independent store composition belongs to Phase 03."
+  ],
+  "assetProvenance": "/assets/hero/sources.json"
+}
