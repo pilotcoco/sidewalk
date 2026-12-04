@@ -84,4 +84,6 @@ node scripts/qa-preview.mjs
 
 商品直达链接示例：`/stores/roaringwild#roaringwild-9139186008219-detail`。分类页示例：`/categories/tops`。重新生成目录使用 `python3 scripts/import-brand-capture.py`；它只读取本地采集库。原演示目录归档于 `data/demo-catalog-before-capture.json`，不作为当前运行数据。
 
-后续静态托管须将未知路径回退到根 `index.html`，保证品牌页和分类页直接访问/刷新可用。本阶段只提供本地预览，没有发布或复用旧 Demo 的 Sites 配置。
+## Vercel 部署
+
+从 GitHub 仓库 `pilotcoco/sidewalk` 导入项目，使用根目录、Vite 框架、`npm run build` 构建命令和 `dist` 输出目录。无需环境变量。根目录 `vercel.json` 已配置单页应用路由回退，保证品牌页和分类页直接访问及刷新可用。旧 Demo 的 Sites 配置不参与部署。
